@@ -1,0 +1,101 @@
+Date,Product,Quantity,Price,Customer_ID,Region,Total_Sales,Year,Month,Month_Name,Day,Weekday,Quarter,Year_Month,Calc_Total,Order_Size,Revenue_Band,Customer_Key,CustomerID,Tenure,MonthlyCharges,TotalCharges,Contract,PaymentMethod,PaperlessBilling,SeniorCitizen,Churn,Lifetime_Value,Customer_Tier
+2024-01-01,Phone,7,37300,CUST001,East,261100,2024,1,January,1,Monday,1,2024-01,261100,Large (7-9),Q4 High,C00001,C00001,6,64,1540,One year,Credit Card,No,1,0,262640,Gold
+2024-01-02,Headphones,4,15406,CUST002,North,61624,2024,1,January,2,Tuesday,1,2024-01,61624,Medium (4-6),Q2,C00002,C00002,21,113,1753,Month-to-month,Electronic Check,Yes,1,0,63377,Bronze
+2024-01-03,Phone,2,21746,CUST003,West,43492,2024,1,January,3,Wednesday,1,2024-01,43492,Small (1-3),Q2,C00003,C00003,27,31,1455,Two year,Credit Card,No,1,0,44947,Bronze
+2024-01-04,Headphones,1,30895,CUST004,East,30895,2024,1,January,4,Thursday,1,2024-01,30895,Small (1-3),Q1 Low,C00004,C00004,53,29,7150,Month-to-month,Electronic Check,No,1,0,38045,Bronze
+2024-01-05,Laptop,8,39835,CUST005,North,318680,2024,1,January,5,Friday,1,2024-01,318680,Large (7-9),Q4 High,C00005,C00005,16,185,1023,One year,Electronic Check,No,1,0,319703,Gold
+2024-01-06,Laptop,7,40420,CUST006,South,282940,2024,1,January,6,Saturday,1,2024-01,282940,Large (7-9),Q4 High,C00006,C00006,55,44,7538,Two year,Electronic Check,No,0,0,290478,Gold
+2024-01-07,Laptop,9,40430,CUST007,South,363870,2024,1,January,7,Sunday,1,2024-01,363870,Large (7-9),Q4 High,C00007,C00007,66,99,4178,Two year,Bank Transfer,No,1,0,368048,Platinum
+2024-01-08,Laptop,7,7262,CUST008,West,50834,2024,1,January,8,Monday,1,2024-01,50834,Large (7-9),Q2,C00008,C00008,61,128,3088,Month-to-month,Bank Transfer,No,1,0,53922,Bronze
+2024-01-09,Tablet,3,32791,CUST009,North,98373,2024,1,January,9,Tuesday,1,2024-01,98373,Small (1-3),Q3,C00009,C00009,64,124,7973,Month-to-month,Credit Card,No,1,0,106346,Silver
+2024-01-10,Laptop,4,45023,CUST010,West,180092,2024,1,January,10,Wednesday,1,2024-01,180092,Medium (4-6),Q4 High,C00010,C00010,14,120,5844,One year,Bank Transfer,Yes,1,0,185936,Silver
+2024-01-11,Monitor,8,6160,CUST011,West,49280,2024,1,January,11,Thursday,1,2024-01,49280,Large (7-9),Q2,C00011,C00011,59,57,5168,One year,Credit Card,Yes,0,0,54448,Bronze
+2024-01-12,Phone,2,13233,CUST012,West,26466,2024,1,January,12,Friday,1,2024-01,26466,Small (1-3),Q1 Low,C00012,C00012,7,110,7282,Month-to-month,Electronic Check,No,1,1,33748,Bronze
+2024-01-13,Phone,8,20655,CUST013,East,165240,2024,1,January,13,Saturday,1,2024-01,165240,Large (7-9),Q3,C00013,C00013,53,86,3438,Month-to-month,Bank Transfer,Yes,1,0,168678,Silver
+2024-01-14,Headphones,4,4195,CUST014,East,16780,2024,1,January,14,Sunday,1,2024-01,16780,Medium (4-6),Q1 Low,C00014,C00014,8,158,6194,Month-to-month,Credit Card,No,1,1,22974,Bronze
+2024-01-15,Headphones,2,34447,CUST015,West,68894,2024,1,January,15,Monday,1,2024-01,68894,Small (1-3),Q2,C00015,C00015,53,58,768,Month-to-month,Credit Card,Yes,1,0,69662,Bronze
+2024-01-16,Phone,9,41548,CUST016,South,373932,2024,1,January,16,Tuesday,1,2024-01,373932,Large (7-9),Q4 High,C00016,C00016,65,77,4071,Month-to-month,Credit Card,Yes,1,0,378003,Platinum
+2024-01-17,Phone,5,13488,CUST017,South,67440,2024,1,January,17,Wednesday,1,2024-01,67440,Medium (4-6),Q2,C00017,C00017,19,187,4874,Two year,Credit Card,No,0,0,72314,Bronze
+2024-01-18,Tablet,4,19322,CUST018,North,77288,2024,1,January,18,Thursday,1,2024-01,77288,Medium (4-6),Q2,C00018,C00018,42,101,3736,One year,Bank Transfer,Yes,0,0,81024,Bronze
+2024-01-19,Tablet,1,44045,CUST019,West,44045,2024,1,January,19,Friday,1,2024-01,44045,Small (1-3),Q2,C00019,C00019,7,156,5389,One year,Bank Transfer,Yes,0,1,49434,Bronze
+2024-01-20,Laptop,8,41749,CUST020,North,333992,2024,1,January,20,Saturday,1,2024-01,333992,Large (7-9),Q4 High,C00020,C00020,26,105,6868,Month-to-month,Bank Transfer,Yes,1,0,340860,Platinum
+2024-01-21,Laptop,3,36518,CUST021,East,109554,2024,1,January,21,Sunday,1,2024-01,109554,Small (1-3),Q3,C00021,C00021,38,137,1000,Month-to-month,Electronic Check,No,1,0,110554,Silver
+2024-01-22,Tablet,2,6713,CUST022,West,13426,2024,1,January,22,Monday,1,2024-01,13426,Small (1-3),Q1 Low,C00022,C00022,25,120,4855,Two year,Credit Card,Yes,0,0,18281,Bronze
+2024-01-23,Laptop,9,29275,CUST023,North,263475,2024,1,January,23,Tuesday,1,2024-01,263475,Large (7-9),Q4 High,C00023,C00023,60,40,1755,One year,Credit Card,No,1,0,265230,Gold
+2024-01-24,Headphones,1,17838,CUST024,West,17838,2024,1,January,24,Wednesday,1,2024-01,17838,Small (1-3),Q1 Low,C00024,C00024,30,100,3710,Two year,Credit Card,No,1,0,21548,Bronze
+2024-01-25,Monitor,2,9191,CUST025,West,18382,2024,1,January,25,Thursday,1,2024-01,18382,Small (1-3),Q1 Low,C00025,C00025,25,193,7565,Month-to-month,Bank Transfer,No,0,0,25947,Bronze
+2024-01-26,Laptop,3,25948,CUST026,North,77844,2024,1,January,26,Friday,1,2024-01,77844,Small (1-3),Q2,C00026,C00026,47,181,3295,One year,Credit Card,No,1,0,81139,Bronze
+2024-01-27,Tablet,1,38298,CUST027,North,38298,2024,1,January,27,Saturday,1,2024-01,38298,Small (1-3),Q1 Low,C00027,C00027,60,101,3741,Month-to-month,Bank Transfer,No,1,0,42039,Bronze
+2024-01-28,Tablet,7,43495,CUST028,North,304465,2024,1,January,28,Sunday,1,2024-01,304465,Large (7-9),Q4 High,C00028,C00028,20,56,3950,One year,Bank Transfer,No,1,0,308415,Gold
+2024-01-29,Headphones,1,45467,CUST029,North,45467,2024,1,January,29,Monday,1,2024-01,45467,Small (1-3),Q2,C00029,C00029,36,175,3682,One year,Bank Transfer,No,0,0,49149,Bronze
+2024-01-30,Tablet,9,11902,CUST030,North,107118,2024,1,January,30,Tuesday,1,2024-01,107118,Large (7-9),Q3,C00030,C00030,34,190,7540,One year,Bank Transfer,No,1,0,114658,Silver
+2024-01-31,Tablet,6,34900,CUST031,East,209400,2024,1,January,31,Wednesday,1,2024-01,209400,Medium (4-6),Q4 High,C00031,C00031,28,101,4643,One year,Electronic Check,Yes,1,0,214043,Gold
+2024-02-01,Phone,4,16997,CUST032,South,67988,2024,2,February,1,Thursday,1,2024-02,67988,Medium (4-6),Q2,C00032,C00032,10,196,4825,Month-to-month,Credit Card,Yes,0,1,72813,Bronze
+2024-02-02,Tablet,3,20696,CUST033,South,62088,2024,2,February,2,Friday,1,2024-02,62088,Small (1-3),Q2,C00033,C00033,43,182,7129,One year,Electronic Check,Yes,0,0,69217,Bronze
+2024-02-03,Tablet,2,48602,CUST034,East,97204,2024,2,February,3,Saturday,1,2024-02,97204,Small (1-3),Q2,C00034,C00034,32,195,7139,One year,Bank Transfer,Yes,1,0,104343,Bronze
+2024-02-04,Tablet,6,4339,CUST035,South,26034,2024,2,February,4,Sunday,1,2024-02,26034,Medium (4-6),Q1 Low,C00035,C00035,60,44,1302,One year,Credit Card,No,1,0,27336,Bronze
+2024-02-05,Tablet,4,45515,CUST036,East,182060,2024,2,February,5,Monday,1,2024-02,182060,Medium (4-6),Q4 High,C00036,C00036,50,116,690,Month-to-month,Credit Card,No,1,0,182750,Silver
+2024-02-06,Phone,5,40177,CUST037,North,200885,2024,2,February,6,Tuesday,1,2024-02,200885,Medium (4-6),Q4 High,C00037,C00037,37,42,947,Month-to-month,Electronic Check,No,0,0,201832,Silver
+2024-02-07,Monitor,8,19256,CUST038,East,154048,2024,2,February,7,Wednesday,1,2024-02,154048,Large (7-9),Q3,C00038,C00038,62,166,6225,Two year,Electronic Check,Yes,1,0,160273,Silver
+2024-02-08,Monitor,1,39924,CUST039,South,39924,2024,2,February,8,Thursday,1,2024-02,39924,Small (1-3),Q2,C00039,C00039,50,84,858,Month-to-month,Credit Card,No,0,0,40782,Bronze
+2024-02-09,Phone,4,11494,CUST040,South,45976,2024,2,February,9,Friday,1,2024-02,45976,Medium (4-6),Q2,C00040,C00040,26,151,1952,Two year,Electronic Check,No,0,0,47928,Bronze
+2024-02-10,Monitor,1,20083,CUST041,West,20083,2024,2,February,10,Saturday,1,2024-02,20083,Small (1-3),Q1 Low,C00041,C00041,42,20,1950,Two year,Credit Card,Yes,1,0,22033,Bronze
+2024-02-11,Phone,1,18616,CUST042,West,18616,2024,2,February,11,Sunday,1,2024-02,18616,Small (1-3),Q1 Low,C00042,C00042,7,148,2701,Two year,Credit Card,Yes,0,0,21317,Bronze
+2024-02-12,Tablet,6,43350,CUST043,West,260100,2024,2,February,12,Monday,1,2024-02,260100,Medium (4-6),Q4 High,C00043,C00043,63,89,6547,One year,Electronic Check,Yes,0,0,266647,Gold
+2024-02-13,Monitor,4,43428,CUST044,West,173712,2024,2,February,13,Tuesday,1,2024-02,173712,Medium (4-6),Q3,C00044,C00044,42,123,3913,Month-to-month,Credit Card,No,1,0,177625,Silver
+2024-02-14,Phone,2,40244,CUST045,East,80488,2024,2,February,14,Wednesday,1,2024-02,80488,Small (1-3),Q2,C00045,C00045,34,93,3344,Two year,Credit Card,Yes,0,0,83832,Bronze
+2024-02-15,Tablet,2,11032,CUST046,West,22064,2024,2,February,15,Thursday,1,2024-02,22064,Small (1-3),Q1 Low,C00046,C00046,32,170,4773,Two year,Credit Card,No,1,0,26837,Bronze
+2024-02-16,Phone,6,29499,CUST047,North,176994,2024,2,February,16,Friday,1,2024-02,176994,Medium (4-6),Q4 High,C00047,C00047,22,46,7555,Month-to-month,Bank Transfer,No,1,0,184549,Silver
+2024-02-17,Monitor,1,6720,CUST048,West,6720,2024,2,February,17,Saturday,1,2024-02,6720,Small (1-3),Q1 Low,C00048,C00048,37,162,3735,Month-to-month,Electronic Check,Yes,1,0,10455,Bronze
+2024-02-18,Laptop,1,32297,CUST049,South,32297,2024,2,February,18,Sunday,1,2024-02,32297,Small (1-3),Q1 Low,C00049,C00049,56,49,3376,Month-to-month,Bank Transfer,No,0,0,35673,Bronze
+2024-02-19,Laptop,4,43848,CUST050,West,175392,2024,2,February,19,Monday,1,2024-02,175392,Medium (4-6),Q3,C00050,C00050,49,121,5161,One year,Bank Transfer,Yes,0,0,180553,Silver
+2024-02-20,Phone,9,15160,CUST051,West,136440,2024,2,February,20,Tuesday,1,2024-02,136440,Large (7-9),Q3,C00051,C00051,71,172,416,Month-to-month,Electronic Check,No,1,0,136856,Silver
+2024-02-21,Headphones,1,32524,CUST052,West,32524,2024,2,February,21,Wednesday,1,2024-02,32524,Small (1-3),Q1 Low,C00052,C00052,31,154,7537,Two year,Credit Card,Yes,1,0,40061,Bronze
+2024-02-22,Monitor,6,24160,CUST053,North,144960,2024,2,February,22,Thursday,1,2024-02,144960,Medium (4-6),Q3,C00053,C00053,53,48,1497,One year,Credit Card,No,0,0,146457,Silver
+2024-02-23,Tablet,5,1308,CUST054,North,6540,2024,2,February,23,Friday,1,2024-02,6540,Medium (4-6),Q1 Low,C00054,C00054,49,68,2615,Month-to-month,Bank Transfer,Yes,1,0,9155,Bronze
+2024-02-24,Tablet,7,4341,CUST055,South,30387,2024,2,February,24,Saturday,1,2024-02,30387,Large (7-9),Q1 Low,C00055,C00055,9,157,7022,Month-to-month,Bank Transfer,No,0,1,37409,Bronze
+2024-02-25,Phone,3,37135,CUST056,North,111405,2024,2,February,25,Sunday,1,2024-02,111405,Small (1-3),Q3,C00056,C00056,47,54,6827,Two year,Bank Transfer,Yes,0,0,118232,Silver
+2024-02-26,Monitor,6,37055,CUST057,East,222330,2024,2,February,26,Monday,1,2024-02,222330,Medium (4-6),Q4 High,C00057,C00057,58,121,3537,One year,Credit Card,No,1,0,225867,Gold
+2024-02-27,Monitor,2,5272,CUST058,East,10544,2024,2,February,27,Tuesday,1,2024-02,10544,Small (1-3),Q1 Low,C00058,C00058,59,72,7053,Month-to-month,Bank Transfer,Yes,0,0,17597,Bronze
+2024-02-28,Laptop,5,15475,CUST059,South,77375,2024,2,February,28,Wednesday,1,2024-02,77375,Medium (4-6),Q2,C00059,C00059,36,38,3792,One year,Bank Transfer,Yes,1,0,81167,Bronze
+2024-02-29,Headphones,3,13624,CUST060,South,40872,2024,2,February,29,Thursday,1,2024-02,40872,Small (1-3),Q2,C00060,C00060,26,182,7074,Month-to-month,Credit Card,No,0,0,47946,Bronze
+2024-03-01,Tablet,5,29840,CUST061,North,149200,2024,3,March,1,Friday,1,2024-03,149200,Medium (4-6),Q3,C00061,C00061,23,187,5608,Month-to-month,Electronic Check,No,1,0,154808,Silver
+2024-03-02,Laptop,8,19661,CUST062,South,157288,2024,3,March,2,Saturday,1,2024-03,157288,Large (7-9),Q3,C00062,C00062,10,195,4284,Two year,Electronic Check,No,0,1,161572,Silver
+2024-03-03,Monitor,9,24224,CUST063,East,218016,2024,3,March,3,Sunday,1,2024-03,218016,Large (7-9),Q4 High,C00063,C00063,53,128,5803,One year,Bank Transfer,No,0,0,223819,Gold
+2024-03-04,Laptop,5,17924,CUST064,West,89620,2024,3,March,4,Monday,1,2024-03,89620,Medium (4-6),Q2,C00064,C00064,25,176,4496,One year,Bank Transfer,No,1,0,94116,Bronze
+2024-03-05,Phone,7,44652,CUST065,South,312564,2024,3,March,5,Tuesday,1,2024-03,312564,Large (7-9),Q4 High,C00065,C00065,65,180,4142,One year,Credit Card,Yes,0,0,316706,Gold
+2024-03-06,Laptop,8,14381,CUST066,North,115048,2024,3,March,6,Wednesday,1,2024-03,115048,Large (7-9),Q3,C00066,C00066,3,140,2541,One year,Electronic Check,No,1,0,117589,Silver
+2024-03-07,Headphones,2,44487,CUST067,East,88974,2024,3,March,7,Thursday,1,2024-03,88974,Small (1-3),Q2,C00067,C00067,53,61,3631,One year,Bank Transfer,No,0,0,92605,Bronze
+2024-03-08,Laptop,3,34303,CUST068,North,102909,2024,3,March,8,Friday,1,2024-03,102909,Small (1-3),Q3,C00068,C00068,62,62,3016,Two year,Credit Card,Yes,0,0,105925,Silver
+2024-03-09,Tablet,3,23229,CUST069,North,69687,2024,3,March,9,Saturday,1,2024-03,69687,Small (1-3),Q2,C00069,C00069,2,102,1333,Two year,Credit Card,Yes,0,1,71020,Bronze
+2024-03-10,Laptop,9,35418,CUST070,South,318762,2024,3,March,10,Sunday,1,2024-03,318762,Large (7-9),Q4 High,C00070,C00070,53,21,6828,One year,Credit Card,No,0,0,325590,Gold
+2024-03-11,Phone,4,34843,CUST071,West,139372,2024,3,March,11,Monday,1,2024-03,139372,Medium (4-6),Q3,C00071,C00071,69,153,1418,Month-to-month,Electronic Check,No,0,0,140790,Silver
+2024-03-12,Headphones,8,18964,CUST072,East,151712,2024,3,March,12,Tuesday,1,2024-03,151712,Large (7-9),Q3,C00072,C00072,68,153,1930,One year,Electronic Check,Yes,0,0,153642,Silver
+2024-03-13,Headphones,7,49930,CUST073,West,349510,2024,3,March,13,Wednesday,1,2024-03,349510,Large (7-9),Q4 High,C00073,C00073,13,125,3696,Two year,Credit Card,No,1,0,353206,Platinum
+2024-03-14,Tablet,4,17512,CUST074,South,70048,2024,3,March,14,Thursday,1,2024-03,70048,Medium (4-6),Q2,C00074,C00074,2,152,2038,Month-to-month,Bank Transfer,No,0,1,72086,Bronze
+2024-03-15,Monitor,6,23381,CUST075,North,140286,2024,3,March,15,Friday,1,2024-03,140286,Medium (4-6),Q3,C00075,C00075,70,77,7593,Two year,Electronic Check,Yes,0,0,147879,Silver
+2024-03-16,Phone,5,16596,CUST076,South,82980,2024,3,March,16,Saturday,1,2024-03,82980,Medium (4-6),Q2,C00076,C00076,35,170,936,One year,Bank Transfer,Yes,0,0,83916,Bronze
+2024-03-17,Laptop,7,2603,CUST077,South,18221,2024,3,March,17,Sunday,1,2024-03,18221,Large (7-9),Q1 Low,C00077,C00077,4,43,7302,Month-to-month,Credit Card,Yes,0,1,25523,Bronze
+2024-03-18,Tablet,9,26110,CUST078,East,234990,2024,3,March,18,Monday,1,2024-03,234990,Large (7-9),Q4 High,C00078,C00078,41,109,7937,Two year,Bank Transfer,Yes,1,0,242927,Gold
+2024-03-19,Tablet,9,19425,CUST079,North,174825,2024,3,March,19,Tuesday,1,2024-03,174825,Large (7-9),Q3,C00079,C00079,8,95,3792,One year,Bank Transfer,Yes,1,0,178617,Silver
+2024-03-20,Phone,4,49101,CUST080,South,196404,2024,3,March,20,Wednesday,1,2024-03,196404,Medium (4-6),Q4 High,C00080,C00080,47,138,6406,Two year,Credit Card,Yes,0,0,202810,Silver
+2024-03-21,Laptop,4,28098,CUST081,East,112392,2024,3,March,21,Thursday,1,2024-03,112392,Medium (4-6),Q3,C00081,C00081,35,139,5211,Two year,Bank Transfer,No,0,0,117603,Silver
+2024-03-22,Headphones,2,48769,CUST082,South,97538,2024,3,March,22,Friday,1,2024-03,97538,Small (1-3),Q2,C00082,C00082,30,162,3917,One year,Credit Card,No,0,0,101455,Bronze
+2024-03-23,Laptop,8,43861,CUST083,North,350888,2024,3,March,23,Saturday,1,2024-03,350888,Large (7-9),Q4 High,C00083,C00083,27,142,1908,Two year,Bank Transfer,No,1,0,352796,Platinum
+2024-03-24,Phone,8,40518,CUST084,South,324144,2024,3,March,24,Sunday,1,2024-03,324144,Large (7-9),Q4 High,C00084,C00084,50,141,4412,Month-to-month,Credit Card,No,0,0,328556,Gold
+2024-03-25,Laptop,3,7455,CUST085,South,22365,2024,3,March,25,Monday,1,2024-03,22365,Small (1-3),Q1 Low,C00085,C00085,51,136,4725,Two year,Bank Transfer,Yes,1,0,27090,Bronze
+2024-03-26,Monitor,7,11591,CUST086,North,81137,2024,3,March,26,Tuesday,1,2024-03,81137,Large (7-9),Q2,C00086,C00086,63,29,7685,Two year,Credit Card,Yes,1,0,88822,Bronze
+2024-03-27,Tablet,4,3839,CUST087,West,15356,2024,3,March,27,Wednesday,1,2024-03,15356,Medium (4-6),Q1 Low,C00087,C00087,43,103,2856,One year,Electronic Check,No,1,0,18212,Bronze
+2024-03-28,Phone,6,4578,CUST088,West,27468,2024,3,March,28,Thursday,1,2024-03,27468,Medium (4-6),Q1 Low,C00088,C00088,40,108,2650,One year,Electronic Check,No,1,0,30118,Bronze
+2024-03-29,Laptop,6,38037,CUST089,North,228222,2024,3,March,29,Friday,1,2024-03,228222,Medium (4-6),Q4 High,C00089,C00089,41,177,4075,One year,Bank Transfer,Yes,0,0,232297,Gold
+2024-03-30,Monitor,4,9483,CUST090,East,37932,2024,3,March,30,Saturday,1,2024-03,37932,Medium (4-6),Q1 Low,C00090,C00090,21,126,7735,One year,Credit Card,Yes,0,0,45667,Bronze
+2024-03-31,Laptop,1,7148,CUST091,North,7148,2024,3,March,31,Sunday,1,2024-03,7148,Small (1-3),Q1 Low,C00091,C00091,3,188,2422,Two year,Credit Card,No,1,0,9570,Bronze
+2024-04-01,Tablet,5,30531,CUST092,South,152655,2024,4,April,1,Monday,2,2024-04,152655,Medium (4-6),Q3,C00092,C00092,42,122,1294,Two year,Bank Transfer,No,0,0,153949,Silver
+2024-04-02,Headphones,6,42813,CUST093,South,256878,2024,4,April,2,Tuesday,2,2024-04,256878,Medium (4-6),Q4 High,C00093,C00093,18,29,7469,Month-to-month,Electronic Check,Yes,0,0,264347,Gold
+2024-04-03,Laptop,6,16667,CUST094,South,100002,2024,4,April,3,Wednesday,2,2024-04,100002,Medium (4-6),Q3,C00094,C00094,55,193,4344,Two year,Bank Transfer,No,1,0,104346,Silver
+2024-04-04,Tablet,7,19507,CUST095,West,136549,2024,4,April,4,Thursday,2,2024-04,136549,Large (7-9),Q3,C00095,C00095,21,140,3171,One year,Electronic Check,No,1,0,139720,Silver
+2024-04-05,Tablet,8,20770,CUST096,North,166160,2024,4,April,5,Friday,2,2024-04,166160,Large (7-9),Q3,C00096,C00096,20,150,1780,Month-to-month,Electronic Check,Yes,0,0,167940,Silver
+2024-04-06,Headphones,1,7647,CUST097,West,7647,2024,4,April,6,Saturday,2,2024-04,7647,Small (1-3),Q1 Low,C00097,C00097,15,40,510,Month-to-month,Bank Transfer,No,0,0,8157,Bronze
+2024-04-07,Tablet,5,27196,CUST098,East,135980,2024,4,April,7,Sunday,2,2024-04,135980,Medium (4-6),Q3,C00098,C00098,42,172,1168,Month-to-month,Bank Transfer,No,1,0,137148,Silver
+2024-04-08,Monitor,1,30717,CUST099,North,30717,2024,4,April,8,Monday,2,2024-04,30717,Small (1-3),Q1 Low,C00099,C00099,10,143,3353,Two year,Electronic Check,No,1,1,34070,Bronze
+2024-04-09,Headphones,5,23376,CUST100,South,116880,2024,4,April,9,Tuesday,2,2024-04,116880,Medium (4-6),Q3,C00100,C00100,39,84,7566,One year,Electronic Check,No,1,0,124446,Silver
