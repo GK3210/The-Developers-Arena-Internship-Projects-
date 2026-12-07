@@ -1,0 +1,156 @@
+==============================================================================
+HYPOTHESIS TESTS RESULTS - STATISTICAL BUSINESS ANALYSIS
+==============================================================================
+Significance level (alpha): 0.05
+Sales dataset  : business_data.csv (100 orders, 2024-01-01 to 2024-04-09)
+Churn dataset  : customer_churn.csv (500 customers)
+Note: Marketing_Spend is a simulated column (see prepare_data.py); tests T2 and T8 are illustrative.
+
+==============================================================================
+T1: Average order value vs 100,000 target (one-sample t-test)
+==============================================================================
+H0 : Mean Total_Sales = 100,000
+H1 : Mean Total_Sales != 100,000
+Test: One-sample t-test (two-sided)  (n = 100)
+Statistic: t = 2.3612   (df = 99)
+p-value  : 0.0201722   | Holm-adjusted p = 0.0806887
+Effect size: Cohen's d = 0.2361
+Decision at alpha = 0.05 (raw p)        : REJECT H0 (significant)
+Decision at alpha = 0.05 (Holm-adjusted): FAIL TO REJECT H0 (not significant)
+  - Sample mean: 123,650
+  - Benchmark: 100,000
+  - 95% CI of mean: [103,776, 143,525]
+Business interpretation: The average order value of 123,650 differs from the 100,000 target in a way that is statistically significant (p = 0.0202); effect size is small (d = 0.24).
+
+==============================================================================
+T2: Sales: high vs low marketing spend (Welch two-sample t-test)
+==============================================================================
+H0 : Mean sales are equal for high- and low-spend orders
+H1 : Mean sales differ between the two groups
+Test: Welch two-sample t-test (two-sided)  (n = 100)
+Statistic: t = 6.6694   (df = 70.1)
+p-value  : 4.94149e-09   | Holm-adjusted p = 3.45904e-08
+Effect size: Cohen's d = 1.3339
+Decision at alpha = 0.05 (raw p)        : REJECT H0 (significant)
+Decision at alpha = 0.05 (Holm-adjusted): REJECT H0 (significant)
+  - High-spend mean (n=50): 179,334
+  - Low-spend mean (n=50): 67,967
+  - Difference: 111,367
+  - 95% CI of difference: [78,064, 144,669]
+  - Levene p: 1.40e-06
+  - Mann-Whitney p: 4.16e-08
+  - Achieved power: 1.00
+Business interpretation: Orders with above-median marketing spend average 179,334 versus 67,967 for the rest; the difference is statistically significant (p = 4.94e-09) with a large effect (d = 1.33). The Mann-Whitney test agrees (p = 4.16e-08).
+
+==============================================================================
+T3: Sales across the 4 regions (one-way ANOVA)
+==============================================================================
+H0 : Mean Total_Sales is the same in East, North, South and West
+H1 : At least one region mean differs
+Test: One-way ANOVA  (n = 100)
+Statistic: F = 2.1644   (df = 3, 96)
+p-value  : 0.0972368   | Holm-adjusted p = 0.280285
+Effect size: eta-squared = 0.0634
+Decision at alpha = 0.05 (raw p)        : FAIL TO REJECT H0 (not significant)
+Decision at alpha = 0.05 (Holm-adjusted): FAIL TO REJECT H0 (not significant)
+  - Region means: East=132,613, North=142,273, South=138,439, West=81,689
+  - Levene p: 0.448
+  - Kruskal-Wallis p: 0.0303
+  - Tukey pairs p<0.05: none
+Business interpretation: Regional differences in average order value are not statistically significant (p = 0.0972); region explains 6.3% of the variation in order value. Kruskal-Wallis gives p = 0.0303. The two tests disagree, so the evidence is suggestive rather than conclusive.
+
+==============================================================================
+T4: Sales across the 5 products (one-way ANOVA)
+==============================================================================
+H0 : Mean Total_Sales is the same for all five products
+H1 : At least one product mean differs
+Test: One-way ANOVA  (n = 100)
+Statistic: F = 2.0508   (df = 4, 95)
+p-value  : 0.0934282   | Holm-adjusted p = 0.280285
+Effect size: eta-squared = 0.0795
+Decision at alpha = 0.05 (raw p)        : FAIL TO REJECT H0 (not significant)
+Decision at alpha = 0.05 (Holm-adjusted): FAIL TO REJECT H0 (not significant)
+  - Product means: Headphones=92,269, Laptop=162,050, Monitor=89,871, Phone=142,970, Tablet=110,936
+  - Levene p: 0.411
+  - Kruskal-Wallis p: 0.1082
+  - Tukey pairs p<0.05: none
+Business interpretation: Differences in average order value between products are not statistically significant (p = 0.0934); product explains 7.9% of the variation. Kruskal-Wallis gives p = 0.1082.
+
+==============================================================================
+T5: Monthly charges: churned vs retained customers (Welch t-test)
+==============================================================================
+H0 : Mean monthly charges are equal for churned and retained customers
+H1 : Mean monthly charges differ
+Test: Welch two-sample t-test (two-sided)  (n = 500)
+Statistic: t = 2.6464   (df = 68.6)
+p-value  : 0.0100792   | Holm-adjusted p = 0.050396
+Effect size: Cohen's d = 0.3502
+Decision at alpha = 0.05 (raw p)        : REJECT H0 (significant)
+Decision at alpha = 0.05 (Holm-adjusted): FAIL TO REJECT H0 (not significant)
+  - Churned mean (n=53): 129.77
+  - Retained mean (n=447): 111.72
+  - 95% CI of difference: [4.44, 31.66]
+  - Mann-Whitney p: 0.0183
+Business interpretation: Churned customers pay 129.8 per month on average versus 111.7 for retained customers; the difference is statistically significant (p = 0.0101) with a small effect (d = 0.35).
+
+==============================================================================
+T6: Contract type vs churn (chi-square test of independence)
+==============================================================================
+H0 : Churn is independent of contract type
+H1 : Churn rate depends on contract type
+Test: Chi-square test of independence  (n = 500)
+Statistic: chi2 = 27.7153   (df = 2)
+p-value  : 9.58735e-07   | Holm-adjusted p = 5.75241e-06
+Effect size: Cramer's V = 0.2354
+Decision at alpha = 0.05 (raw p)        : REJECT H0 (significant)
+Decision at alpha = 0.05 (Holm-adjusted): REJECT H0 (significant)
+  - Churn rates: Month-to-month=20.6%, One year=4.3%, Two year=6.9%
+  - Min expected count: 15.3
+Business interpretation: Churn rate differs by contract type in a way that is statistically significant (p = 9.59e-07); Month-to-month customers churn at 20.6% versus 4.3% (one year) and 6.9% (two year). Cramer's V = 0.24.
+
+==============================================================================
+T7: Monthly charges across contract types (one-way ANOVA)
+==============================================================================
+H0 : Mean monthly charges are the same for all contract types
+H1 : At least one contract type has a different mean
+Test: One-way ANOVA  (n = 500)
+Statistic: F = 0.0313   (df = 2, 497)
+p-value  : 0.969212   | Holm-adjusted p = 0.969212
+Effect size: eta-squared = 0.0001
+Decision at alpha = 0.05 (raw p)        : FAIL TO REJECT H0 (not significant)
+Decision at alpha = 0.05 (Holm-adjusted): FAIL TO REJECT H0 (not significant)
+  - Contract means: Month-to-month=112.8, One year=114.0, Two year=114.1
+  - Levene p: 0.562
+  - Kruskal-Wallis p: 0.9570
+Business interpretation: Differences in average monthly charges across the three contract types are not statistically significant (p = 0.9692); contract type explains only 0.01% of the variation in charges. Churn differences by contract (T6) are therefore not a pricing artefact.
+
+==============================================================================
+T8: Marketing spend vs sales (Pearson correlation test)
+==============================================================================
+H0 : No linear correlation between Marketing_Spend and Total_Sales (rho = 0)
+H1 : rho != 0
+Test: Pearson correlation test (two-sided)  (n = 100)
+Statistic: r = 0.7484   (df = 98)
+p-value  : 3.55801e-19   | Holm-adjusted p = 2.84641e-18
+Effect size: R-squared = 0.5601
+Decision at alpha = 0.05 (raw p)        : REJECT H0 (significant)
+Decision at alpha = 0.05 (Holm-adjusted): REJECT H0 (significant)
+  - 95% CI of r (Fisher z): [0.647, 0.824]
+  - Spearman rho: 0.677
+Business interpretation: Marketing spend and sales show a strong positive correlation (r = 0.748) that is statistically significant (p = 3.56e-19); spend is linearly associated with 56.0% of the variation in sales.
+
+==============================================================================
+SUMMARY (Holm correction across the 8 tests)
+==============================================================================
+ID           Raw p        Holm p   Decision
+T1       0.0201722     0.0806887   Fail to reject H0
+T2     4.94149e-09   3.45904e-08   Reject H0
+T3       0.0972368      0.280285   Fail to reject H0
+T4       0.0934282      0.280285   Fail to reject H0
+T5       0.0100792      0.050396   Fail to reject H0
+T6     9.58735e-07   5.75241e-06   Reject H0
+T7        0.969212      0.969212   Fail to reject H0
+T8     3.55801e-19   2.84641e-18   Reject H0
+
+Tests significant at 5% before correction: 5 of 8
+Tests significant at 5% after Holm correction: 3 of 8

@@ -1,0 +1,1302 @@
+{
+ "desc": {
+  "Quantity": {
+   "Count": 100.0,
+   "Mean": 4.78,
+   "Median": 5.0,
+   "Mode": 4.0,
+   "Std Dev": 2.5882,
+   "Variance": 6.6986,
+   "Min": 1.0,
+   "Q1 (25%)": 2.75,
+   "Q3 (75%)": 7.0,
+   "Max": 9.0,
+   "Range": 8.0,
+   "IQR": 4.25,
+   "Skewness": 0.073,
+   "Kurtosis (excess)": -1.2,
+   "CV (%)": 54.1457,
+   "Std Error": 0.2588
+  },
+  "Price": {
+   "Count": 100.0,
+   "Mean": 25808.51,
+   "Median": 24192.0,
+   "Mode": 1308.0,
+   "Std Dev": 13917.6302,
+   "Variance": 193700431.5454,
+   "Min": 1308.0,
+   "Q1 (25%)": 14965.25,
+   "Q3 (75%)": 38682.25,
+   "Max": 49930.0,
+   "Range": 48622.0,
+   "IQR": 23717.0,
+   "Skewness": -0.0058,
+   "Kurtosis (excess)": -1.2591,
+   "CV (%)": 53.9265,
+   "Std Error": 1391.763
+  },
+  "Total_Sales": {
+   "Count": 100.0,
+   "Mean": 123650.48,
+   "Median": 97955.5,
+   "Mode": 6540.0,
+   "Std Dev": 100161.0853,
+   "Variance": 10032243003.4642,
+   "Min": 6540.0,
+   "Q1 (25%)": 39517.5,
+   "Q3 (75%)": 175792.5,
+   "Max": 373932.0,
+   "Range": 367392.0,
+   "IQR": 136275.0,
+   "Skewness": 0.8785,
+   "Kurtosis (excess)": -0.1828,
+   "CV (%)": 81.0034,
+   "Std Error": 10016.1085
+  },
+  "Marketing_Spend": {
+   "Count": 100.0,
+   "Mean": 12179.8,
+   "Median": 11255.0,
+   "Mode": 1500.0,
+   "Std Dev": 6756.4133,
+   "Variance": 45649121.1717,
+   "Min": 1500.0,
+   "Q1 (25%)": 6845.0,
+   "Q3 (75%)": 15465.0,
+   "Max": 30410.0,
+   "Range": 28910.0,
+   "IQR": 8620.0,
+   "Skewness": 0.6246,
+   "Kurtosis (excess)": -0.0962,
+   "CV (%)": 55.4723,
+   "Std Error": 675.6413
+  }
+ },
+ "modal_class_total_sales": "(0, 50000]",
+ "n_orders": 100,
+ "by_product": [
+  {
+   "Product": "Laptop",
+   "Orders": 24,
+   "Mean": 162050.4167,
+   "Median": 113720.0,
+   "Std": 116569.8942,
+   "Revenue": 3889210,
+   "Revenue share %": 31.4533
+  },
+  {
+   "Product": "Tablet",
+   "Orders": 26,
+   "Mean": 110936.1538,
+   "Median": 97788.5,
+   "Std": 82366.534,
+   "Revenue": 2884340,
+   "Revenue share %": 23.3266
+  },
+  {
+   "Product": "Phone",
+   "Orders": 20,
+   "Mean": 142969.7,
+   "Median": 123922.5,
+   "Std": 107191.552,
+   "Revenue": 2859394,
+   "Revenue share %": 23.1248
+  },
+  {
+   "Product": "Headphones",
+   "Orders": 15,
+   "Mean": 92268.8667,
+   "Median": 61624.0,
+   "Std": 96176.9612,
+   "Revenue": 1384033,
+   "Revenue share %": 11.1931
+  },
+  {
+   "Product": "Monitor",
+   "Orders": 15,
+   "Mean": 89871.4,
+   "Median": 49280.0,
+   "Std": 77595.2744,
+   "Revenue": 1348071,
+   "Revenue share %": 10.9023
+  }
+ ],
+ "by_region": [
+  {
+   "Region": "North",
+   "Orders": 28,
+   "Mean": 142272.6786,
+   "Median": 113226.5,
+   "Std": 99202.3847,
+   "Revenue": 3983635,
+   "Revenue share %": 32.2169
+  },
+  {
+   "Region": "South",
+   "Orders": 27,
+   "Mean": 138438.963,
+   "Median": 82980.0,
+   "Std": 118423.9955,
+   "Revenue": 3737852,
+   "Revenue share %": 30.2292
+  },
+  {
+   "Region": "East",
+   "Orders": 19,
+   "Mean": 132612.5789,
+   "Median": 135980.0,
+   "Std": 77107.0898,
+   "Revenue": 2519639,
+   "Revenue share %": 20.3771
+  },
+  {
+   "Region": "West",
+   "Orders": 26,
+   "Mean": 81689.3077,
+   "Median": 43768.5,
+   "Std": 87843.5958,
+   "Revenue": 2123922,
+   "Revenue share %": 17.1768
+  }
+ ],
+ "churn_rate": 0.106,
+ "by_contract": [
+  {
+   "Contract": "Month-to-month",
+   "Customers": 170,
+   "Churned": 35,
+   "Churn_rate": 0.2059
+  },
+  {
+   "Contract": "One year",
+   "Customers": 186,
+   "Churned": 8,
+   "Churn_rate": 0.043
+  },
+  {
+   "Contract": "Two year",
+   "Customers": 144,
+   "Churned": 10,
+   "Churn_rate": 0.0694
+  }
+ ],
+ "churn_desc": [
+  {
+   "index": "Tenure",
+   "count": 500.0,
+   "mean": 36.532,
+   "std": 20.667,
+   "min": 1.0,
+   "25%": 19.0,
+   "50%": 37.0,
+   "75%": 54.0,
+   "max": 71.0,
+   "median": 37.0
+  },
+  {
+   "index": "MonthlyCharges",
+   "count": 500.0,
+   "mean": 113.636,
+   "std": 51.8,
+   "min": 20.0,
+   "25%": 67.0,
+   "50%": 115.0,
+   "75%": 158.0,
+   "max": 199.0,
+   "median": 115.0
+  },
+  {
+   "index": "TotalCharges",
+   "count": 500.0,
+   "mean": 4237.882,
+   "std": 2260.62,
+   "min": 159.0,
+   "25%": 2237.25,
+   "50%": 4182.5,
+   "75%": 6266.75,
+   "max": 7992.0,
+   "median": 4182.5
+  }
+ ],
+ "normality": [
+  {
+   "Variable": "Quantity",
+   "Shapiro W": 0.93045,
+   "Shapiro p": 5e-05,
+   "D'Agostino K2": 33.72018,
+   "D'Agostino p": 0.0,
+   "Skew": 0.07298,
+   "Normal at 5%?": "No"
+  },
+  {
+   "Variable": "Price",
+   "Shapiro W": 0.94751,
+   "Shapiro p": 0.00057,
+   "D'Agostino K2": 43.99015,
+   "D'Agostino p": 0.0,
+   "Skew": -0.00583,
+   "Normal at 5%?": "No"
+  },
+  {
+   "Variable": "Total_Sales",
+   "Shapiro W": 0.89893,
+   "Shapiro p": 0.0,
+   "D'Agostino K2": 11.24332,
+   "D'Agostino p": 0.00362,
+   "Skew": 0.87849,
+   "Normal at 5%?": "No"
+  },
+  {
+   "Variable": "Marketing_Spend",
+   "Shapiro W": 0.95902,
+   "Shapiro p": 0.00342,
+   "D'Agostino K2": 6.25995,
+   "D'Agostino p": 0.04372,
+   "Skew": 0.62461,
+   "Normal at 5%?": "No"
+  },
+  {
+   "Variable": "Log_Total_Sales",
+   "Shapiro W": 0.95131,
+   "Shapiro p": 0.00101,
+   "D'Agostino K2": 6.52863,
+   "D'Agostino p": 0.03822,
+   "Skew": -0.58528,
+   "Normal at 5%?": "No"
+  }
+ ],
+ "dist_fits": [
+  {
+   "Distribution": "Weibull",
+   "Log-likelihood": -1270.03732,
+   "AIC": 2544.07464,
+   "KS statistic": 0.06422,
+   "KS p-value": 0.77957
+  },
+  {
+   "Distribution": "Gamma",
+   "Log-likelihood": -1270.26234,
+   "AIC": 2544.52467,
+   "KS statistic": 0.06614,
+   "KS p-value": 0.74885
+  },
+  {
+   "Distribution": "Exponential",
+   "Log-likelihood": -1272.52142,
+   "AIC": 2547.04283,
+   "KS statistic": 0.07703,
+   "KS p-value": 0.5665
+  },
+  {
+   "Distribution": "Log-normal",
+   "Log-likelihood": -1275.30376,
+   "AIC": 2554.60753,
+   "KS statistic": 0.10202,
+   "KS p-value": 0.23261
+  },
+  {
+   "Distribution": "Normal",
+   "Log-likelihood": -1292.84484,
+   "AIC": 2589.68968,
+   "KS statistic": 0.11998,
+   "KS p-value": 0.10343
+  }
+ ],
+ "prob": {
+  "threshold": 200000,
+  "empirical": 0.21,
+  "normal": 0.22180618184072953,
+  "lognormal": 0.19066371090769518,
+  "quantity_chi2": 3.1400000000000006,
+  "quantity_p": 0.9252668361346452,
+  "binom_mean": 5.3,
+  "binom_sd": 2.1767406827640263,
+  "binom_ge8": 0.15511272790693986,
+  "binom_le2": 0.08908257730121331,
+  "clt_pop_skew": 0.8652595519128179,
+  "clt_means_skew": 0.16255445517049494,
+  "clt_mean_of_means": 123346.93263333334,
+  "clt_sd_of_means": 18182.057357765716,
+  "clt_theory_se": 18286.828596437237
+ },
+ "pearson": {
+  "Quantity": {
+   "Quantity": 1.0,
+   "Price": 0.008,
+   "Marketing_Spend": 0.5006,
+   "Total_Sales": 0.6881
+  },
+  "Price": {
+   "Quantity": 0.008,
+   "Price": 1.0,
+   "Marketing_Spend": 0.4878,
+   "Total_Sales": 0.6461
+  },
+  "Marketing_Spend": {
+   "Quantity": 0.5006,
+   "Price": 0.4878,
+   "Marketing_Spend": 1.0,
+   "Total_Sales": 0.7484
+  },
+  "Total_Sales": {
+   "Quantity": 0.6881,
+   "Price": 0.6461,
+   "Marketing_Spend": 0.7484,
+   "Total_Sales": 1.0
+  }
+ },
+ "spearman": {
+  "Quantity": {
+   "Quantity": 1.0,
+   "Price": 0.0109,
+   "Marketing_Spend": 0.4705,
+   "Total_Sales": 0.6914
+  },
+  "Price": {
+   "Quantity": 0.0109,
+   "Price": 1.0,
+   "Marketing_Spend": 0.4644,
+   "Total_Sales": 0.6798
+  },
+  "Marketing_Spend": {
+   "Quantity": 0.4705,
+   "Price": 0.4644,
+   "Marketing_Spend": 1.0,
+   "Total_Sales": 0.6771
+  },
+  "Total_Sales": {
+   "Quantity": 0.6914,
+   "Price": 0.6798,
+   "Marketing_Spend": 0.6771,
+   "Total_Sales": 1.0
+  }
+ },
+ "pearson_p": {
+  "Quantity": {
+   "Quantity": 1.0,
+   "Price": 0.9369227735514816,
+   "Marketing_Spend": 1.1357701378026991e-07,
+   "Total_Sales": 2.580513799627743e-15
+  },
+  "Price": {
+   "Quantity": 0.9369227735514816,
+   "Price": 1.0,
+   "Marketing_Spend": 2.641058625207947e-07,
+   "Total_Sales": 3.8821632176368916e-13
+  },
+  "Marketing_Spend": {
+   "Quantity": 1.1357701378026991e-07,
+   "Price": 2.641058625207947e-07,
+   "Marketing_Spend": 1.0,
+   "Total_Sales": 3.558014574984239e-19
+  },
+  "Total_Sales": {
+   "Quantity": 2.580513799627743e-15,
+   "Price": 3.8821632176368916e-13,
+   "Marketing_Spend": 3.558014574984239e-19,
+   "Total_Sales": 1.0
+  }
+ },
+ "cov": {
+  "Quantity": {
+   "Quantity": 6.7,
+   "Price": 288.7,
+   "Marketing_Spend": 8753.4,
+   "Total_Sales": 178380.3
+  },
+  "Price": {
+   "Quantity": 288.7,
+   "Price": 193700431.5,
+   "Marketing_Spend": 45867629.5,
+   "Total_Sales": 900709746.3
+  },
+  "Marketing_Spend": {
+   "Quantity": 8753.4,
+   "Price": 45867629.5,
+   "Marketing_Spend": 45649121.2,
+   "Total_Sales": 506471458.5
+  },
+  "Total_Sales": {
+   "Quantity": 178380.3,
+   "Price": 900709746.3,
+   "Marketing_Spend": 506471458.5,
+   "Total_Sales": 10032243003.5
+  }
+ },
+ "corr_ms": {
+  "r": 0.7484102799338993,
+  "p": 3.558014574984239e-19,
+  "ci_lo": 0.6471174857540413,
+  "ci_hi": 0.8237390090619757,
+  "rho": 0.6770997725880834,
+  "p_rho": 1.0406679295814211e-14,
+  "r2": 0.5601179471107375,
+  "strength": "Strong"
+ },
+ "churn_corr": {
+  "Tenure": {
+   "Tenure": 1.0,
+   "MonthlyCharges": -0.0597,
+   "TotalCharges": -0.0057,
+   "Churn": -0.5092
+  },
+  "MonthlyCharges": {
+   "Tenure": -0.0597,
+   "MonthlyCharges": 1.0,
+   "TotalCharges": -0.0423,
+   "Churn": 0.1074
+  },
+  "TotalCharges": {
+   "Tenure": -0.0057,
+   "MonthlyCharges": -0.0423,
+   "TotalCharges": 1.0,
+   "Churn": 0.0042
+  },
+  "Churn": {
+   "Tenure": -0.5092,
+   "MonthlyCharges": 0.1074,
+   "TotalCharges": 0.0042,
+   "Churn": 1.0
+  }
+ },
+ "t2_groups": {
+  "median_spend": 11255.0,
+  "hi_mean": 179333.74,
+  "lo_mean": 67967.22,
+  "hi_n": 50,
+  "lo_n": 50,
+  "diff_ci": [
+   78064.16843402392,
+   144668.87156597606
+  ],
+  "power": 0.9999982830710097
+ },
+ "anova_region": {
+  "names": [
+   "East",
+   "North",
+   "South",
+   "West"
+  ],
+  "means": [
+   132612.57894736843,
+   142272.67857142858,
+   138438.96296296295,
+   81689.30769230769
+  ],
+  "ns": [
+   19,
+   28,
+   27,
+   26
+  ],
+  "F": 2.164363429897842,
+  "p": 0.09723678084979993,
+  "dfb": 3,
+  "dfw": 96,
+  "eta2": 0.06335149297714614,
+  "omega2": 0.033751917929166216,
+  "levene_p": 0.44805051784094296,
+  "kw_H": 8.92684526115994,
+  "kw_p": 0.030279497629647826,
+  "pairs": [
+   {
+    "pair": "East vs North",
+    "mean_diff": -9660.099624060153,
+    "p_tukey": 0.9875084185513328
+   },
+   {
+    "pair": "East vs South",
+    "mean_diff": -5826.384015594522,
+    "p_tukey": 0.9972466983169171
+   },
+   {
+    "pair": "East vs West",
+    "mean_diff": 50923.27125506074,
+    "p_tukey": 0.3221303482128899
+   },
+   {
+    "pair": "North vs South",
+    "mean_diff": 3833.715608465631,
+    "p_tukey": 0.9989191458625397
+   },
+   {
+    "pair": "North vs West",
+    "mean_diff": 60583.37087912089,
+    "p_tukey": 0.1149019043717584
+   },
+   {
+    "pair": "South vs West",
+    "mean_diff": 56749.65527065526,
+    "p_tukey": 0.16109884092178772
+   }
+  ]
+ },
+ "anova_product": {
+  "names": [
+   "Headphones",
+   "Laptop",
+   "Monitor",
+   "Phone",
+   "Tablet"
+  ],
+  "means": [
+   92268.86666666667,
+   162050.41666666666,
+   89871.4,
+   142969.7,
+   110936.15384615384
+  ],
+  "ns": [
+   15,
+   24,
+   15,
+   20,
+   26
+  ],
+  "F": 2.0507910094792132,
+  "p": 0.09342819607538902,
+  "dfb": 4,
+  "dfw": 95,
+  "eta2": 0.07948558665219806,
+  "omega2": 0.040336241962743345,
+  "levene_p": 0.41051625472457487,
+  "kw_H": 7.58006397562832,
+  "kw_p": 0.10823019354809656,
+  "pairs": [
+   {
+    "pair": "Headphones vs Laptop",
+    "mean_diff": -69781.54999999999,
+    "p_tukey": 0.20356772617936425
+   },
+   {
+    "pair": "Headphones vs Monitor",
+    "mean_diff": 2397.4666666666744,
+    "p_tukey": 0.9999953683058244
+   },
+   {
+    "pair": "Headphones vs Phone",
+    "mean_diff": -50700.83333333334,
+    "p_tukey": 0.5566205600420819
+   },
+   {
+    "pair": "Headphones vs Tablet",
+    "mean_diff": -18667.287179487175,
+    "p_tukey": 0.9767304994310322
+   },
+   {
+    "pair": "Laptop vs Monitor",
+    "mean_diff": 72179.01666666666,
+    "p_tukey": 0.17577740980139134
+   },
+   {
+    "pair": "Laptop vs Phone",
+    "mean_diff": 19080.716666666645,
+    "p_tukey": 0.9676472061599198
+   },
+   {
+    "pair": "Laptop vs Tablet",
+    "mean_diff": 51114.26282051281,
+    "p_tukey": 0.3566790994357578
+   },
+   {
+    "pair": "Monitor vs Phone",
+    "mean_diff": -53098.30000000002,
+    "p_tukey": 0.5108457069243753
+   },
+   {
+    "pair": "Monitor vs Tablet",
+    "mean_diff": -21064.75384615385,
+    "p_tukey": 0.9639023692557281
+   },
+   {
+    "pair": "Phone vs Tablet",
+    "mean_diff": 32033.546153846168,
+    "p_tukey": 0.8072157227722372
+   }
+  ]
+ },
+ "t5": {
+  "churned_mean": 129.77358490566039,
+  "retained_mean": 111.72259507829978,
+  "n1": 53,
+  "n0": 447,
+  "ci": [
+   4.442429335778325,
+   31.659550318942895
+  ]
+ },
+ "t6": {
+  "chi2": 27.715301368568205,
+  "p": 9.587354270923881e-07,
+  "V": 0.23543704622921263,
+  "rates": {
+   "Month-to-month": 0.20588235294117646,
+   "One year": 0.043010752688172046,
+   "Two year": 0.06944444444444445
+  }
+ },
+ "anova_contract_charges": {
+  "names": [
+   "Month-to-month",
+   "One year",
+   "Two year"
+  ],
+  "means": [
+   112.82941176470588,
+   114.00537634408602,
+   114.11111111111111
+  ],
+  "ns": [
+   170,
+   186,
+   144
+  ],
+  "F": 0.031273512548331085,
+  "p": 0.9692123527253533,
+  "dfb": 2,
+  "dfw": 497,
+  "eta2": 0.0001258333090493423,
+  "omega2": 0,
+  "levene_p": 0.562244667101855,
+  "kw_H": 0.08786686217448454,
+  "kw_p": 0.9570176629779344,
+  "pairs": [
+   {
+    "pair": "Month-to-month vs One year",
+    "mean_diff": -1.1759645793801354,
+    "p_tukey": 0.9751770769466664
+   },
+   {
+    "pair": "Month-to-month vs Two year",
+    "mean_diff": -1.281699346405233,
+    "p_tukey": 0.9741314567447545
+   },
+   {
+    "pair": "One year vs Two year",
+    "mean_diff": -0.10573476702509765,
+    "p_tukey": 0.9998142966766814
+   }
+  ]
+ },
+ "tests": [
+  {
+   "id": "T1",
+   "title": "Average order value vs 100,000 target (one-sample t-test)",
+   "h0": "Mean Total_Sales = 100,000",
+   "h1": "Mean Total_Sales != 100,000",
+   "test": "One-sample t-test (two-sided)",
+   "stat_label": "t",
+   "stat": 2.36124438299242,
+   "dof": "99",
+   "p": 0.020172184232462653,
+   "effect_label": "Cohen's d",
+   "effect": 0.23612443829924204,
+   "n": 100,
+   "extra": {
+    "Sample mean": "123,650",
+    "Benchmark": "100,000",
+    "95% CI of mean": "[103,776, 143,525]"
+   },
+   "interpretation": "The average order value of 123,650 differs from the 100,000 target in a way that is statistically significant (p = 0.0202); effect size is small (d = 0.24).",
+   "p_holm": 0.08068873692985061,
+   "sig_raw": true,
+   "sig_holm": false
+  },
+  {
+   "id": "T2",
+   "title": "Sales: high vs low marketing spend (Welch two-sample t-test)",
+   "h0": "Mean sales are equal for high- and low-spend orders",
+   "h1": "Mean sales differ between the two groups",
+   "test": "Welch two-sample t-test (two-sided)",
+   "stat_label": "t",
+   "stat": 6.669390813201004,
+   "dof": "70.1",
+   "p": 4.941487822837953e-09,
+   "effect_label": "Cohen's d",
+   "effect": 1.3338781626402008,
+   "n": 100,
+   "extra": {
+    "High-spend mean (n=50)": "179,334",
+    "Low-spend mean (n=50)": "67,967",
+    "Difference": "111,367",
+    "95% CI of difference": "[78,064, 144,669]",
+    "Levene p": "1.40e-06",
+    "Mann-Whitney p": "4.16e-08",
+    "Achieved power": "1.00"
+   },
+   "interpretation": "Orders with above-median marketing spend average 179,334 versus 67,967 for the rest; the difference is statistically significant (p = 4.94e-09) with a large effect (d = 1.33). The Mann-Whitney test agrees (p = 4.16e-08).",
+   "p_holm": 3.4590414759865674e-08,
+   "sig_raw": true,
+   "sig_holm": true
+  },
+  {
+   "id": "T3",
+   "title": "Sales across the 4 regions (one-way ANOVA)",
+   "h0": "Mean Total_Sales is the same in East, North, South and West",
+   "h1": "At least one region mean differs",
+   "test": "One-way ANOVA",
+   "stat_label": "F",
+   "stat": 2.164363429897842,
+   "dof": "3, 96",
+   "p": 0.09723678084979993,
+   "effect_label": "eta-squared",
+   "effect": 0.06335149297714614,
+   "n": 100,
+   "extra": {
+    "Region means": "East=132,613, North=142,273, South=138,439, West=81,689",
+    "Levene p": "0.448",
+    "Kruskal-Wallis p": "0.0303",
+    "Tukey pairs p<0.05": "none"
+   },
+   "interpretation": "Regional differences in average order value are not statistically significant (p = 0.0972); region explains 6.3% of the variation in order value. Kruskal-Wallis gives p = 0.0303. The two tests disagree, so the evidence is suggestive rather than conclusive.",
+   "p_holm": 0.2802845882261671,
+   "sig_raw": false,
+   "sig_holm": false
+  },
+  {
+   "id": "T4",
+   "title": "Sales across the 5 products (one-way ANOVA)",
+   "h0": "Mean Total_Sales is the same for all five products",
+   "h1": "At least one product mean differs",
+   "test": "One-way ANOVA",
+   "stat_label": "F",
+   "stat": 2.0507910094792132,
+   "dof": "4, 95",
+   "p": 0.09342819607538902,
+   "effect_label": "eta-squared",
+   "effect": 0.07948558665219806,
+   "n": 100,
+   "extra": {
+    "Product means": "Headphones=92,269, Laptop=162,050, Monitor=89,871, Phone=142,970, Tablet=110,936",
+    "Levene p": "0.411",
+    "Kruskal-Wallis p": "0.1082",
+    "Tukey pairs p<0.05": "none"
+   },
+   "interpretation": "Differences in average order value between products are not statistically significant (p = 0.0934); product explains 7.9% of the variation. Kruskal-Wallis gives p = 0.1082.",
+   "p_holm": 0.2802845882261671,
+   "sig_raw": false,
+   "sig_holm": false
+  },
+  {
+   "id": "T5",
+   "title": "Monthly charges: churned vs retained customers (Welch t-test)",
+   "h0": "Mean monthly charges are equal for churned and retained customers",
+   "h1": "Mean monthly charges differ",
+   "test": "Welch two-sample t-test (two-sided)",
+   "stat_label": "t",
+   "stat": 2.646439327283195,
+   "dof": "68.6",
+   "p": 0.010079197699533072,
+   "effect_label": "Cohen's d",
+   "effect": 0.3501506101203484,
+   "n": 500,
+   "extra": {
+    "Churned mean (n=53)": "129.77",
+    "Retained mean (n=447)": "111.72",
+    "95% CI of difference": "[4.44, 31.66]",
+    "Mann-Whitney p": "0.0183"
+   },
+   "interpretation": "Churned customers pay 129.8 per month on average versus 111.7 for retained customers; the difference is statistically significant (p = 0.0101) with a small effect (d = 0.35).",
+   "p_holm": 0.050395988497665356,
+   "sig_raw": true,
+   "sig_holm": false
+  },
+  {
+   "id": "T6",
+   "title": "Contract type vs churn (chi-square test of independence)",
+   "h0": "Churn is independent of contract type",
+   "h1": "Churn rate depends on contract type",
+   "test": "Chi-square test of independence",
+   "stat_label": "chi2",
+   "stat": 27.715301368568205,
+   "dof": "2",
+   "p": 9.587354270923881e-07,
+   "effect_label": "Cramer's V",
+   "effect": 0.23543704622921263,
+   "n": 500,
+   "extra": {
+    "Churn rates": "Month-to-month=20.6%, One year=4.3%, Two year=6.9%",
+    "Min expected count": "15.3"
+   },
+   "interpretation": "Churn rate differs by contract type in a way that is statistically significant (p = 9.59e-07); Month-to-month customers churn at 20.6% versus 4.3% (one year) and 6.9% (two year). Cramer's V = 0.24.",
+   "p_holm": 5.752412562554329e-06,
+   "sig_raw": true,
+   "sig_holm": true
+  },
+  {
+   "id": "T7",
+   "title": "Monthly charges across contract types (one-way ANOVA)",
+   "h0": "Mean monthly charges are the same for all contract types",
+   "h1": "At least one contract type has a different mean",
+   "test": "One-way ANOVA",
+   "stat_label": "F",
+   "stat": 0.031273512548331085,
+   "dof": "2, 497",
+   "p": 0.9692123527253533,
+   "effect_label": "eta-squared",
+   "effect": 0.0001258333090493423,
+   "n": 500,
+   "extra": {
+    "Contract means": "Month-to-month=112.8, One year=114.0, Two year=114.1",
+    "Levene p": "0.562",
+    "Kruskal-Wallis p": "0.9570"
+   },
+   "interpretation": "Differences in average monthly charges across the three contract types are not statistically significant (p = 0.9692); contract type explains only 0.01% of the variation in charges. Churn differences by contract (T6) are therefore not a pricing artefact.",
+   "p_holm": 0.9692123527253533,
+   "sig_raw": false,
+   "sig_holm": false
+  },
+  {
+   "id": "T8",
+   "title": "Marketing spend vs sales (Pearson correlation test)",
+   "h0": "No linear correlation between Marketing_Spend and Total_Sales (rho = 0)",
+   "h1": "rho != 0",
+   "test": "Pearson correlation test (two-sided)",
+   "stat_label": "r",
+   "stat": 0.7484102799338993,
+   "dof": "98",
+   "p": 3.558014574984239e-19,
+   "effect_label": "R-squared",
+   "effect": 0.5601179471107375,
+   "n": 100,
+   "extra": {
+    "95% CI of r (Fisher z)": "[0.647, 0.824]",
+    "Spearman rho": "0.677"
+   },
+   "interpretation": "Marketing spend and sales show a strong positive correlation (r = 0.748) that is statistically significant (p = 3.56e-19); spend is linearly associated with 56.0% of the variation in sales.",
+   "p_holm": 2.8464116599873913e-18,
+   "sig_raw": true,
+   "sig_holm": true
+  }
+ ],
+ "ci_table": [
+  {
+   "Metric": "Total_Sales",
+   "Mean": 123650.48,
+   "95% CI lower": 103776.348,
+   "95% CI upper": 143524.612,
+   "Margin of error": 19874.132,
+   "MOE as % of mean": 16.073
+  },
+  {
+   "Metric": "Marketing_Spend",
+   "Mean": 12179.8,
+   "95% CI lower": 10839.181,
+   "95% CI upper": 13520.419,
+   "Margin of error": 1340.619,
+   "MOE as % of mean": 11.007
+  },
+  {
+   "Metric": "Quantity",
+   "Mean": 4.78,
+   "95% CI lower": 4.266,
+   "95% CI upper": 5.294,
+   "Margin of error": 0.514,
+   "MOE as % of mean": 10.744
+  },
+  {
+   "Metric": "Price",
+   "Mean": 25808.51,
+   "95% CI lower": 23046.95,
+   "95% CI upper": 28570.07,
+   "Margin of error": 2761.56,
+   "MOE as % of mean": 10.7
+  }
+ ],
+ "ci_levels": [
+  {
+   "Confidence": "90%",
+   "Lower": 107019.8,
+   "Upper": 140281.1,
+   "MOE": 16630.7
+  },
+  {
+   "Confidence": "95%",
+   "Lower": 103776.3,
+   "Upper": 143524.6,
+   "MOE": 19874.1
+  },
+  {
+   "Confidence": "99%",
+   "Lower": 97344.1,
+   "Upper": 149956.8,
+   "MOE": 26306.4
+  }
+ ],
+ "boot": {
+  "mean_ci": [
+   104514.843,
+   143763.056
+  ],
+  "median_ci": [
+   74672.37500000001,
+   126660.0
+  ],
+  "B": 10000,
+  "median": 97955.5
+ },
+ "ci_product": [
+  {
+   "Product": "Monitor",
+   "n": 15,
+   "Mean": 89871.4,
+   "Lower": 46900.6,
+   "Upper": 132842.2,
+   "MOE": 42970.8
+  },
+  {
+   "Product": "Headphones",
+   "n": 15,
+   "Mean": 92268.9,
+   "Lower": 39007.8,
+   "Upper": 145529.9,
+   "MOE": 53261.0
+  },
+  {
+   "Product": "Tablet",
+   "n": 26,
+   "Mean": 110936.2,
+   "Lower": 77667.6,
+   "Upper": 144204.7,
+   "MOE": 33268.6
+  },
+  {
+   "Product": "Phone",
+   "n": 20,
+   "Mean": 142969.7,
+   "Lower": 92802.5,
+   "Upper": 193136.9,
+   "MOE": 50167.2
+  },
+  {
+   "Product": "Laptop",
+   "n": 24,
+   "Mean": 162050.4,
+   "Lower": 112827.3,
+   "Upper": 211273.6,
+   "MOE": 49223.1
+  }
+ ],
+ "ci_region": [
+  {
+   "Region": "West",
+   "n": 26,
+   "Mean": 81689.3,
+   "Lower": 46208.5,
+   "Upper": 117170.1,
+   "MOE": 35480.8
+  },
+  {
+   "Region": "East",
+   "n": 19,
+   "Mean": 132612.6,
+   "Lower": 95448.2,
+   "Upper": 169777.0,
+   "MOE": 37164.4
+  },
+  {
+   "Region": "South",
+   "n": 27,
+   "Mean": 138439.0,
+   "Lower": 91592.0,
+   "Upper": 185285.9,
+   "MOE": 46847.0
+  },
+  {
+   "Region": "North",
+   "n": 28,
+   "Mean": 142272.7,
+   "Lower": 103806.0,
+   "Upper": 180739.3,
+   "MOE": 38466.7
+  }
+ ],
+ "churn_ci": {
+  "k": 53,
+  "n": 500,
+  "rate": 0.106,
+  "lo": 0.08195705027297033,
+  "hi": 0.13605093001073282,
+  "wald_moe": 0.026983157057690638
+ },
+ "churn_ci_contract": [
+  {
+   "Contract": "Month-to-month",
+   "n": 170,
+   "Churn rate": 0.20588,
+   "Wilson lower": 0.15192,
+   "Wilson upper": 0.27284
+  },
+  {
+   "Contract": "One year",
+   "n": 186,
+   "Churn rate": 0.04301,
+   "Wilson lower": 0.02195,
+   "Wilson upper": 0.08256
+  },
+  {
+   "Contract": "Two year",
+   "n": 144,
+   "Churn rate": 0.06944,
+   "Wilson lower": 0.03816,
+   "Wilson upper": 0.12311
+  }
+ ],
+ "n_needed": {
+  "20000": 97,
+  "10000": 386,
+  "5000": 1542
+ },
+ "m1": {
+  "coef": [
+   {
+    "index": "Intercept",
+    "Coef": -11482.92261,
+    "Std Err": 13817.30806,
+    "t": -0.83105,
+    "p-value": 0.40796,
+    "CI lower": -38902.92077,
+    "CI upper": 15937.07555
+   },
+   {
+    "index": "Marketing_Spend",
+    "Coef": 11.09488,
+    "Std Err": 0.9932,
+    "t": 11.17081,
+    "p-value": 0.0,
+    "CI lower": 9.1239,
+    "CI upper": 13.06586
+   }
+  ],
+  "r2": 0.5601179471107375,
+  "adj_r2": 0.5556293547343164,
+  "F": 124.78699336858573,
+  "pF": 3.5580145749842897e-19,
+  "dfm": 1,
+  "dfr": 98,
+  "rmse": 66768.51276546113,
+  "mae": 53541.545513327605
+ },
+ "diag1": {
+  "shapiro_W": 0.9828555854782058,
+  "shapiro_p": 0.22039327646089413,
+  "dw": 1.9105384850746125,
+  "bp_lm": 2.260329391720939,
+  "bp_p": 0.132725827548207,
+  "n_influential": 7,
+  "max_cook": 0.1514360056269456
+ },
+ "pred": [
+  {
+   "Marketing spend": 5000,
+   "Predicted sales": 43991.5,
+   "95% CI (mean) low": 24605.4,
+   "95% CI (mean) high": 63377.5,
+   "95% PI (single order) low": -89919.1,
+   "95% PI (single order) high": 177902.1
+  },
+  {
+   "Marketing spend": 10000,
+   "Predicted sales": 99465.9,
+   "95% CI (mean) low": 85536.7,
+   "95% CI (mean) high": 113395.0,
+   "95% PI (single order) low": -33764.2,
+   "95% PI (single order) high": 232695.9
+  },
+  {
+   "Marketing spend": 15000,
+   "Predicted sales": 154940.3,
+   "95% CI (mean) low": 140571.5,
+   "95% CI (mean) high": 169309.0,
+   "95% PI (single order) low": 21663.5,
+   "95% PI (single order) high": 288217.0
+  },
+  {
+   "Marketing spend": 20000,
+   "Predicted sales": 210414.6,
+   "95% CI (mean) low": 190088.9,
+   "95% CI (mean) high": 230740.4,
+   "95% PI (single order) low": 76364.8,
+   "95% PI (single order) high": 344464.5
+  },
+  {
+   "Marketing spend": 25000,
+   "Predicted sales": 265889.0,
+   "95% CI (mean) low": 237357.5,
+   "95% CI (mean) high": 294420.6,
+   "95% PI (single order) low": 130352.0,
+   "95% PI (single order) high": 401426.1
+  },
+  {
+   "Marketing spend": 30000,
+   "Predicted sales": 321363.4,
+   "95% CI (mean) low": 283824.1,
+   "95% CI (mean) high": 358902.8,
+   "95% PI (single order) low": 183648.4,
+   "95% PI (single order) high": 459078.5
+  }
+ ],
+ "m2": {
+  "coef": [
+   {
+    "index": "Intercept",
+    "Coef": -121466.95191,
+    "Std Err": 8971.88419,
+    "t": -13.53862,
+    "p-value": 0.0,
+    "CI lower": -139276.00128,
+    "CI upper": -103657.90254
+   },
+   {
+    "index": "Marketing_Spend",
+    "Coef": 2.70476,
+    "Std Err": 0.66292,
+    "t": 4.08006,
+    "p-value": 9e-05,
+    "CI lower": 1.38887,
+    "CI upper": 4.02065
+   },
+   {
+    "index": "Quantity",
+    "Coef": 22923.76464,
+    "Std Err": 1510.77142,
+    "t": 15.17355,
+    "p-value": 0.0,
+    "CI lower": 19924.90707,
+    "CI upper": 25922.6222
+   },
+   {
+    "index": "Price",
+    "Coef": 3.97537,
+    "Std Err": 0.27861,
+    "t": 14.26874,
+    "p-value": 0.0,
+    "CI lower": 3.42234,
+    "CI upper": 4.5284
+   }
+  ],
+  "r2": 0.9010634034771539,
+  "adj_r2": 0.8979716348358149,
+  "F": 291.4394665336064,
+  "pF": 4.481702914324811e-48,
+  "rmse": 31993.33293943115,
+  "std_beta": [
+   0.1824510030297832,
+   0.5923501235049793,
+   0.5523874801623593
+  ],
+  "vif": [
+   1.9403238785230337,
+   1.47875719921701,
+   1.4542214591240907
+  ]
+ },
+ "m3": {
+  "coef": [
+   {
+    "index": "Intercept",
+    "Coef": 2.59849,
+    "Std Err": 1.14605,
+    "t": 2.26734,
+    "p-value": 0.02557,
+    "CI lower": 0.32419,
+    "CI upper": 4.87279
+   },
+   {
+    "index": "ln(Marketing_Spend)",
+    "Coef": 0.9439,
+    "Std Err": 0.12396,
+    "t": 7.61473,
+    "p-value": 0.0,
+    "CI lower": 0.69791,
+    "CI upper": 1.18989
+   }
+  ],
+  "r2": 0.37173096445581144,
+  "elasticity": 0.9438973941162481
+ },
+ "validation": {
+  "holdout_r2": 0.7307570799311349,
+  "holdout_rmse": 59005.13642270486,
+  "cv1_mean": 0.44294118539250943,
+  "cv1_sd": 0.1959308036207269,
+  "cv2_mean": 0.8572617179140479,
+  "cv2_sd": 0.07513734926365662,
+  "n_train": 80,
+  "n_test": 20
+ },
+ "spend_quartiles": [
+  {
+   "Spend_Quartile": "Q1 (lowest)",
+   "Orders": 25,
+   "Avg_Spend": 4361.2,
+   "Avg_Sales": 62871.84,
+   "Sales per unit of spend": 14.42
+  },
+  {
+   "Spend_Quartile": "Q2",
+   "Orders": 25,
+   "Avg_Spend": 9434.8,
+   "Avg_Sales": 73062.6,
+   "Sales per unit of spend": 7.74
+  },
+  {
+   "Spend_Quartile": "Q3",
+   "Orders": 25,
+   "Avg_Spend": 13362.0,
+   "Avg_Sales": 103245.32,
+   "Sales per unit of spend": 7.73
+  },
+  {
+   "Spend_Quartile": "Q4 (highest)",
+   "Orders": 25,
+   "Avg_Spend": 21561.2,
+   "Avg_Sales": 255422.16,
+   "Sales per unit of spend": 11.85
+  }
+ ],
+ "monthly": [
+  {
+   "Month": "2024-01",
+   "Orders": 31,
+   "Avg_Order_Value": 132920.1,
+   "Avg_Spend": 13485.8
+  },
+  {
+   "Month": "2024-02",
+   "Orders": 29,
+   "Avg_Order_Value": 91587.9,
+   "Avg_Spend": 10757.9
+  },
+  {
+   "Month": "2024-03",
+   "Orders": 31,
+   "Avg_Order_Value": 144677.6,
+   "Avg_Spend": 13294.2
+  },
+  {
+   "Month": "2024-04",
+   "Orders": 9,
+   "Avg_Order_Value": 122607.6,
+   "Avg_Spend": 8424.4
+  }
+ ],
+ "headline": {
+  "mean": 123650.48,
+  "moe": 19874.132329193206,
+  "ci": [
+   103776.34767080679,
+   143524.61232919322
+  ],
+  "r": 0.7484102799338993,
+  "p": 3.558014574984239e-19,
+  "slope": 11.094878619363264,
+  "slope_ci": [
+   9.123900170267719,
+   13.06585706845881
+  ],
+  "intercept": -11482.922608120714
+ }
+}
