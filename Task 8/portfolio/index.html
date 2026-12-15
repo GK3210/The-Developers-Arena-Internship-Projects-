@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Churn & Retention | Portfolio Project | Gautam Kurpatwar</title>
+<style>
+:root{--navy:#1F3A5F;--teal:#2A9D8F;--red:#E4572E;--bg:#fff;--card:#F1F4F8;--ink:#22303F;--mute:#667085}
+@media (prefers-color-scheme:dark){:root{--bg:#121A26;--card:#1B2636;--ink:#E6EBF2;--mute:#98A4B6;--navy:#9CC0F0}}
+*{box-sizing:border-box}body{margin:0;font-family:Calibri,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:#1F3A5F;color:#fff;padding:56px 20px}header .w,main{max-width:980px;margin:0 auto;padding:0 20px}
+h1{font-family:Georgia,serif;font-size:2.3rem;margin:0 0 8px}h2{font-family:Georgia,serif;color:var(--navy);margin-top:42px}
+header p{color:#CADCFC;font-size:1.1rem;max-width:720px}.tags span{display:inline-block;background:#2A9D8F;color:#fff;padding:2px 10px;border-radius:12px;font-size:.85rem;margin:4px 6px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}.stat{background:var(--card);padding:16px;border-radius:8px;text-align:center}
+.stat b{display:block;font-family:Georgia,serif;font-size:2rem;color:var(--red)}.stat span{color:var(--mute);font-size:.9rem}
+figure{margin:18px 0;background:var(--card);padding:12px;border-radius:8px}figure img{max-width:100%;height:auto;display:block;margin:auto;background:#fff;border-radius:4px}
+figcaption{color:var(--mute);font-size:.9rem;margin-top:6px;text-align:center}
+.links a{display:inline-block;margin:6px 8px 0 0;padding:8px 14px;background:var(--teal);color:#fff;border-radius:6px;text-decoration:none}
+ul{padding-left:20px}footer{margin:50px 0;text-align:center;color:var(--mute);font-size:.9rem}
+</style></head><body>
+<header><div class="w"><h1>Customer Churn & Retention Analysis</h1>
+<p>End-to-end business analysis of 500 subscription customers: who leaves, when, why, and what to do about it.</p>
+<div class="tags"><span>Python</span><span>pandas</span><span>SciPy</span><span>scikit-learn</span><span>statsmodels</span><span>Hypothesis testing</span><span>Logistic regression</span><span>Storytelling</span></div></div></header>
+<main>
+<h2>Headline</h2>
+<p>Every customer who churned left within the first 12 months, and every first-year customer on a month-to-month contract churned (35 of 35). Retention effort belongs in the first year, aimed at new month-to-month customers with higher bills.</p>
+<div class="grid"><div class="stat"><b>10.6%</b><span>overall churn</span></div><div class="stat"><b>12.1%</b><span>of monthly revenue lost</span></div><div class="stat"><b>63%</b><span>first-year churn (0% after)</span></div><div class="stat"><b>0.99</b><span>hold-out ROC-AUC</span></div></div>
+<h2>My role and approach</h2>
+<ul><li><b>Framed</b> the business problem, objectives and success metrics before touching the data.</li>
+<li><b>Audited</b> data quality and found that TotalCharges does not reconcile with tenure and monthly bill, so it was excluded from models.</li>
+<li><b>Explored</b> the data with 12 visualisations; <b>tested</b> drivers with chi-square and Mann-Whitney tests, effect sizes and confidence intervals.</li>
+<li><b>Modelled</b> churn with logistic regression and a decision tree; reported the limits of a very high AUC honestly.</li>
+<li><b>Recommended</b> six actions with owners, a 24-week roadmap, KPIs, risks, and ROI scenarios.</li></ul>
+<h2>Selected visuals</h2>
+<figure><img src="../figures/fig03_tenure.png" alt="Tenure distribution and churn by tenure band"><figcaption>All churn happens before month 12.</figcaption></figure>
+<figure><img src="../figures/fig07_heatmap_first_year.png" alt="Heatmap of first-year churn by contract and charge band" style="max-width:640px"><figcaption>Among first-year customers, month-to-month is the trigger; for contracted customers the bill decides.</figcaption></figure>
+<figure><img src="../figures/fig11_segments.png" alt="Churn and lost revenue by action segment"><figcaption>Three action segments: new month-to-month, new contracted, established.</figcaption></figure>
+<h2>Recommendations</h2>
+<ul><li>12-month onboarding programme with check-ins at months 1, 3, 6 and 9</li><li>Move new month-to-month customers to 1-year contracts with an incentive</li><li>Month-2 bill-fit review for new customers on high plans</li><li>Weekly churn-risk score for retention agents</li><li>No spend on payment-method, paperless or senior-specific campaigns (not significant)</li><li>Repair the TotalCharges billing feed</li></ul>
+<p>Illustrative impact: a 30% churn reduction protects about 24,917 of annual revenue for about 11,803 of cost (roughly 1.1x return), subject to a pilot with a control group.</p>
+<h2>Project materials</h2>
+<div class="links"><a href="../README.md">README</a><a href="../reports/executive_summary.pdf">Executive summary (PDF)</a><a href="../reports/technical_report.pdf">Technical report (PDF)</a><a href="../presentation/business_presentation.pptx">Presentation (PPTX)</a><a href="../capstone_analysis.ipynb">Notebook</a><a href="https://github.com/GK3210">GitHub</a></div>
+<footer>Gautam Kurpatwar | Complete Business Analysis Project (Capstone)</footer>
+</main></body></html>

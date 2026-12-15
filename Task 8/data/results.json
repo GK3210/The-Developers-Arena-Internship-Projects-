@@ -1,0 +1,191 @@
+{
+  "dq_within10": 0.064,
+  "dq_corr": -0.03668145154034019,
+  "n_customers": 500,
+  "n_churned": 53,
+  "churn_rate": 0.106,
+  "total_mrr": 56818.0,
+  "churned_mrr": 6878.0,
+  "mrr_lost_pct": 0.12105318737019959,
+  "audit": {
+    "rows": 500,
+    "columns": 9,
+    "missing_cells": 0,
+    "duplicate_rows": 0,
+    "duplicate_customer_ids": 0,
+    "negative_or_zero_tenure": 0,
+    "churn_not_0_1": 0
+  },
+  "outliers": {
+    "Tenure": 0,
+    "MonthlyCharges": 0
+  },
+  "tests": [
+    {
+      "Variable": "Contract",
+      "Test": "Chi-square",
+      "Statistic": 27.72,
+      "p_value": "9.59e-07",
+      "Effect_size": 0.235,
+      "Significant (a=0.05)": "YES"
+    },
+    {
+      "Variable": "PaymentMethod",
+      "Test": "Chi-square",
+      "Statistic": 3.87,
+      "p_value": "1.44e-01",
+      "Effect_size": 0.088,
+      "Significant (a=0.05)": "no"
+    },
+    {
+      "Variable": "PaperlessBilling",
+      "Test": "Chi-square",
+      "Statistic": 0.05,
+      "p_value": "8.29e-01",
+      "Effect_size": 0.01,
+      "Significant (a=0.05)": "no"
+    },
+    {
+      "Variable": "SeniorCitizen",
+      "Test": "Chi-square",
+      "Statistic": 0.07,
+      "p_value": "7.95e-01",
+      "Effect_size": 0.012,
+      "Significant (a=0.05)": "no"
+    },
+    {
+      "Variable": "Tenure",
+      "Test": "Mann-Whitney U",
+      "Statistic": 848.5,
+      "p_value": "2.00e-28",
+      "Effect_size": 0.928,
+      "Significant (a=0.05)": "YES"
+    },
+    {
+      "Variable": "MonthlyCharges",
+      "Test": "Mann-Whitney U",
+      "Statistic": 14193.5,
+      "p_value": "1.83e-02",
+      "Effect_size": 0.198,
+      "Significant (a=0.05)": "YES"
+    }
+  ],
+  "first_year_n": 84,
+  "first_year_churn": 0.6309523809523809,
+  "first_year_ci": [
+    0.5241523990768391,
+    0.7262988149097975
+  ],
+  "overall_ci": [
+    0.08,
+    0.134
+  ],
+  "mtm_fy_rate": 1.0,
+  "contracted_fy_rate": 0.3673469387755102,
+  "mtm_fy_n": 35,
+  "mtm_fy_churned": 35,
+  "fy_chi2_p": 1.568684821041509e-08,
+  "lr_cv_auc": 0.9801441380093067,
+  "lr_cv_sd": 0.009321566950488476,
+  "lr_test_auc": 0.9883241758241758,
+  "lr_precision": 0.5909090909090909,
+  "lr_recall": 1.0,
+  "lr_f1": 0.7428571428571429,
+  "tree_cv_auc": 0.9839020542503688,
+  "tree_test_auc": 0.9927884615384616,
+  "tree_precision": 0.7222222222222222,
+  "tree_recall": 1.0,
+  "coef": {
+    "Tenure": -3.73,
+    "Contract_One year": -1.001,
+    "Contract_Two year": -0.622,
+    "SeniorCitizen": -0.161,
+    "PaperlessBilling_Yes": 0.039,
+    "PaymentMethod_Credit Card": 0.193,
+    "PaymentMethod_Electronic Check": 0.289,
+    "MonthlyCharges": 0.497
+  },
+  "test_n": 125,
+  "test_churners": 13,
+  "segments": [
+    {
+      "Segment": "A: New + month-to-month",
+      "customers": 35,
+      "churned": 35,
+      "churn_rate": 1.0,
+      "mrr": 4233,
+      "churned_mrr": 4233
+    },
+    {
+      "Segment": "B: New + 1/2-year contract",
+      "customers": 49,
+      "churned": 18,
+      "churn_rate": 0.367,
+      "mrr": 5470,
+      "churned_mrr": 2645
+    },
+    {
+      "Segment": "C: Established (13+ months)",
+      "customers": 416,
+      "churned": 0,
+      "churn_rate": 0.0,
+      "mrr": 47115,
+      "churned_mrr": 0
+    }
+  ],
+  "risk_tiers": [
+    {
+      "RiskTier": "Low",
+      "customers": 367,
+      "actual_churn_rate": 0.0,
+      "mrr": 40483,
+      "churned": 0
+    },
+    {
+      "RiskTier": "Medium",
+      "customers": 52,
+      "actual_churn_rate": 0.019,
+      "mrr": 5738,
+      "churned": 1
+    },
+    {
+      "RiskTier": "High",
+      "customers": 81,
+      "actual_churn_rate": 0.642,
+      "mrr": 10597,
+      "churned": 52
+    }
+  ],
+  "avg_mrr_churner": 129.77358490566039,
+  "annual_loss": 82536.0,
+  "cost_incentive": 9703.0,
+  "cost_fixed": 2100.0,
+  "scenarios": [
+    {
+      "Scenario": "Conservative (-15% churn)",
+      "Customers retained": 8,
+      "Annual revenue saved": 12458.264150943396,
+      "Programme cost": 11803.0,
+      "Net benefit": 655.2641509433961,
+      "ROI": 0.06
+    },
+    {
+      "Scenario": "Target (-30% churn)",
+      "Customers retained": 16,
+      "Annual revenue saved": 24916.528301886792,
+      "Programme cost": 11803.0,
+      "Net benefit": 13113.528301886792,
+      "ROI": 1.11
+    },
+    {
+      "Scenario": "Stretch (-45% churn)",
+      "Customers retained": 24,
+      "Annual revenue saved": 37374.79245283019,
+      "Programme cost": 11803.0,
+      "Net benefit": 25571.79245283019,
+      "ROI": 2.17
+    }
+  ],
+  "live_fy_mtm": 35,
+  "live_fy_mtm_mrr": 4233.0
+}

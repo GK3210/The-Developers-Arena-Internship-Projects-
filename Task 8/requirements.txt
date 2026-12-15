@@ -1,0 +1,17 @@
+# Core analysis (tested with these versions)
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+statsmodels>=0.14
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+# Notebook execution
+jupyter
+nbconvert
+nbformat
+ipykernel
+# Report generation (src/build_reports.py)
+reportlab>=4.0
+pillow>=10.0
+# Presentation generation (src/build_presentation.js) additionally needs Node.js and: npm install pptxgenjs
