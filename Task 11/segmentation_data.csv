@@ -1,0 +1,501 @@
+CustomerID,Tenure,MonthlyCharges,TotalCharges,Contract,PaymentMethod,PaperlessBilling,SeniorCitizen,Churn,Segment,Segment_ID,Hierarchical_Cluster,DBSCAN_Cluster,Churn_Risk_OOF_global,Churn_Risk_OOF_segment,Risk_Tier
+C00001,6,64,1540,One year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.4281,0.3714,Medium
+C00002,21,113,1753,Month-to-month,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.0895,0.1208,Low
+C00003,27,31,1455,Two year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.0754,0.0392,Low
+C00004,53,29,7150,Month-to-month,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.1537,0.0987,Low
+C00005,16,185,1023,One year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.094,0.0854,Low
+C00006,55,44,7538,Two year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,-1,0.0722,0.0285,Low
+C00007,66,99,4178,Two year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0689,0.0187,Low
+C00008,61,128,3088,Month-to-month,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.1047,0.1288,Low
+C00009,64,124,7973,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.2031,0.1275,Low
+C00010,14,120,5844,One year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0815,0.0512,Low
+C00011,59,57,5168,One year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.0398,0.0432,Low
+C00012,7,110,7282,Month-to-month,Electronic Check,No,1,1,Electronic-Check Payers,1,0,2,0.8443,0.7957,High
+C00013,53,86,3438,Month-to-month,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.1384,0.0542,Low
+C00014,8,158,6194,Month-to-month,Credit Card,No,1,1,Paper-Billed Card Users,2,1,0,0.9169,0.8115,High
+C00015,53,58,768,Month-to-month,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.2077,0.214,Low
+C00016,65,77,4071,Month-to-month,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.1161,0.1653,Low
+C00017,19,187,4874,Two year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.1473,0.1869,Low
+C00018,42,101,3736,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0207,0.0271,Low
+C00019,7,156,5389,One year,Bank Transfer,Yes,0,1,Bank-Transfer Regulars,0,2,4,0.4266,0.247,Medium
+C00020,26,105,6868,Month-to-month,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0991,0.0615,Low
+C00021,38,137,1000,Month-to-month,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.1244,0.1216,Low
+C00022,25,120,4855,Two year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.1375,0.0971,Low
+C00023,60,40,1755,One year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.0251,0.0061,Low
+C00024,30,100,3710,Two year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.0479,0.0261,Low
+C00025,25,193,7565,Month-to-month,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.1708,0.2114,Low
+C00026,47,181,3295,One year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.1138,0.0571,Low
+C00027,60,101,3741,Month-to-month,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.1374,0.0553,Low
+C00028,20,56,3950,One year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0052,0.0033,Low
+C00029,36,175,3682,One year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.071,0.0076,Low
+C00030,34,190,7540,One year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0709,0.0166,Low
+C00031,28,101,4643,One year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.061,0.0627,Low
+C00032,10,196,4825,Month-to-month,Credit Card,Yes,0,1,Digital Card Users,3,3,-1,0.8608,0.7163,High
+C00033,43,182,7129,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.102,0.1088,Low
+C00034,32,195,7139,One year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,-1,0.1036,0.0533,Low
+C00035,60,44,1302,One year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.0456,0.0254,Low
+C00036,50,116,690,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.1026,0.038,Low
+C00037,37,42,947,Month-to-month,Electronic Check,No,0,0,Electronic-Check Payers,1,0,-1,0.1747,0.1664,Low
+C00038,62,166,6225,Two year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.0771,0.0286,Low
+C00039,50,84,858,Month-to-month,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.181,0.0993,Low
+C00040,26,151,1952,Two year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.0728,0.1052,Low
+C00041,42,20,1950,Two year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.0931,0.0744,Low
+C00042,7,148,2701,Two year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.7765,0.6628,High
+C00043,63,89,6547,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,-1,0.0271,0.0546,Low
+C00044,42,123,3913,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.2674,0.1092,Medium
+C00045,34,93,3344,Two year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.0986,0.0891,Low
+C00046,32,170,4773,Two year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.1168,0.0562,Low
+C00047,22,46,7555,Month-to-month,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0921,0.0556,Low
+C00048,37,162,3735,Month-to-month,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.0944,0.0331,Low
+C00049,56,49,3376,Month-to-month,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,-1,0.0675,0.0958,Low
+C00050,49,121,5161,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0581,0.0497,Low
+C00051,71,172,416,Month-to-month,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.1768,0.0796,Low
+C00052,31,154,7537,Two year,Credit Card,Yes,1,0,Digital Card Users,3,3,-1,0.1579,0.0946,Low
+C00053,53,48,1497,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,10,0.0519,0.0324,Low
+C00054,49,68,2615,Month-to-month,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.1137,0.0303,Low
+C00055,9,157,7022,Month-to-month,Bank Transfer,No,0,1,Bank-Transfer Regulars,0,2,8,0.8541,0.7904,High
+C00056,47,54,6827,Two year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0955,0.0565,Low
+C00057,58,121,3537,One year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.0399,0.0207,Low
+C00058,59,72,7053,Month-to-month,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0821,0.0186,Low
+C00059,36,38,3792,One year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0004,0.0122,Low
+C00060,26,182,7074,Month-to-month,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.2117,0.1357,Low
+C00061,23,187,5608,Month-to-month,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.2029,0.1005,Low
+C00062,10,195,4284,Two year,Electronic Check,No,0,1,Electronic-Check Payers,1,0,7,0.5907,0.3875,Medium
+C00063,53,128,5803,One year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.0443,0.0,Low
+C00064,25,176,4496,One year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.061,0.0,Low
+C00065,65,180,4142,One year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.1372,0.0718,Low
+C00066,3,140,2541,One year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.5525,0.5234,Medium
+C00067,53,61,3631,One year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,-1,0.0277,0.0081,Low
+C00068,62,62,3016,Two year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.0557,0.0535,Low
+C00069,2,102,1333,Two year,Credit Card,Yes,0,1,Digital Card Users,3,3,5,0.4381,0.4598,Medium
+C00070,53,21,6828,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,10,0.0607,0.0957,Low
+C00071,69,153,1418,Month-to-month,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.2011,0.2021,Low
+C00072,68,153,1930,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.1524,0.1452,Low
+C00073,13,125,3696,Two year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.084,0.0698,Low
+C00074,2,152,2038,Month-to-month,Bank Transfer,No,0,1,Bank-Transfer Regulars,0,2,8,0.8202,0.8009,High
+C00075,70,77,7593,Two year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,-1,0.0698,0.0529,Low
+C00076,35,170,936,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0511,0.0183,Low
+C00077,4,43,7302,Month-to-month,Credit Card,Yes,0,1,Digital Card Users,3,3,5,0.8656,0.8437,High
+C00078,41,109,7937,Two year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0945,0.0476,Low
+C00079,8,95,3792,One year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.2907,0.2469,Medium
+C00080,47,138,6406,Two year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.145,0.0251,Low
+C00081,35,139,5211,Two year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.0195,0.057,Low
+C00082,30,162,3917,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.0902,0.0147,Low
+C00083,27,142,1908,Two year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0965,0.0488,Low
+C00084,50,141,4412,Month-to-month,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.213,0.1579,Low
+C00085,51,136,4725,Two year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0996,0.0795,Low
+C00086,63,29,7685,Two year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.0912,0.0687,Low
+C00087,43,103,2856,One year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.0884,0.0483,Low
+C00088,40,108,2650,One year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.1283,0.0717,Low
+C00089,41,177,4075,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.1457,0.0312,Low
+C00090,21,126,7735,One year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.1036,0.0436,Low
+C00091,3,188,2422,Two year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.7194,0.4581,High
+C00092,42,122,1294,Two year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.0959,0.043,Low
+C00093,18,29,7469,Month-to-month,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,-1,0.1211,0.1068,Low
+C00094,55,193,4344,Two year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.1193,0.0581,Low
+C00095,21,140,3171,One year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.1092,0.0953,Low
+C00096,20,150,1780,Month-to-month,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.1371,0.2289,Low
+C00097,15,40,510,Month-to-month,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,-1,0.1014,0.1457,Low
+C00098,42,172,1168,Month-to-month,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.1367,0.1394,Low
+C00099,10,143,3353,Two year,Electronic Check,No,1,1,Electronic-Check Payers,1,0,2,0.6023,0.4757,High
+C00100,39,84,7566,One year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.038,0.0201,Low
+C00101,66,170,1059,Month-to-month,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.1935,0.0624,Low
+C00102,50,130,1087,One year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.2029,0.209,Low
+C00103,44,78,6369,One year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0216,0.0,Low
+C00104,7,39,6651,One year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.4104,0.4852,Medium
+C00105,3,115,5547,Two year,Bank Transfer,No,0,1,Bank-Transfer Regulars,0,2,8,0.3223,0.2922,Medium
+C00106,21,75,7026,Two year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0414,0.0193,Low
+C00107,3,59,7111,Month-to-month,Credit Card,Yes,1,1,Digital Card Users,3,3,3,0.8422,0.8068,High
+C00108,18,56,7925,One year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,-1,0.0627,0.0205,Low
+C00109,48,152,4042,One year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.1187,0.1677,Low
+C00110,32,24,2939,Two year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.091,0.0171,Low
+C00111,41,88,3461,One year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0463,0.0119,Low
+C00112,55,87,3353,Two year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.0418,0.02,Low
+C00113,15,102,1746,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.2624,0.1757,Medium
+C00114,31,111,2539,Month-to-month,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.0741,0.1122,Low
+C00115,33,160,2315,One year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.0835,0.0326,Low
+C00116,70,164,5320,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.1134,0.0494,Low
+C00117,14,187,2225,Two year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.1972,0.1286,Low
+C00118,35,98,4023,Two year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0541,0.0403,Low
+C00119,56,83,562,Month-to-month,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0689,0.007,Low
+C00120,62,75,2451,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,10,0.0386,0.0427,Low
+C00121,30,107,6906,One year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.055,0.0232,Low
+C00122,15,147,2687,One year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.0985,0.0685,Low
+C00123,41,114,2419,Two year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0697,0.0612,Low
+C00124,27,50,2751,Two year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.0455,0.0236,Low
+C00125,4,177,950,Month-to-month,Credit Card,Yes,0,1,Digital Card Users,3,3,5,0.8929,0.82,High
+C00126,62,183,7208,Two year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.1454,0.1175,Low
+C00127,31,62,5887,One year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0119,0.0023,Low
+C00128,13,137,7128,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.1312,0.0608,Low
+C00129,20,179,2692,Month-to-month,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.1008,0.0868,Low
+C00130,8,174,3979,Two year,Credit Card,Yes,0,1,Digital Card Users,3,3,5,0.6705,0.4499,High
+C00131,2,125,7858,Month-to-month,Electronic Check,No,1,1,Electronic-Check Payers,1,0,2,0.8087,0.8068,High
+C00132,3,79,891,Month-to-month,Credit Card,No,1,1,Paper-Billed Card Users,2,1,0,0.7754,0.5579,High
+C00133,48,92,5908,Two year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0345,0.016,Low
+C00134,15,28,6569,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.2197,0.1733,Low
+C00135,64,101,5706,Month-to-month,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.033,0.0132,Low
+C00136,52,152,4318,Two year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.1745,0.0803,Low
+C00137,10,134,4476,Month-to-month,Electronic Check,No,0,1,Electronic-Check Payers,1,0,7,0.8701,0.8643,High
+C00138,30,188,4095,Two year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.1541,0.1351,Low
+C00139,27,67,3567,Month-to-month,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.2555,0.2329,Medium
+C00140,2,184,5021,One year,Electronic Check,Yes,1,1,Electronic-Check Payers,1,0,-1,0.605,0.6113,High
+C00141,46,112,6817,Two year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.0823,0.1012,Low
+C00142,11,115,1713,Two year,Bank Transfer,Yes,1,1,Bank-Transfer Regulars,0,2,1,0.4094,0.1533,Medium
+C00143,64,167,3677,Month-to-month,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.2084,0.1989,Low
+C00144,65,47,5540,One year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0204,0.0212,Low
+C00145,21,173,7651,Two year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.1356,0.0857,Low
+C00146,29,42,2058,One year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.0308,0.0232,Low
+C00147,6,133,7448,One year,Credit Card,No,0,1,Paper-Billed Card Users,2,1,9,0.5897,0.5323,Medium
+C00148,34,24,2004,Two year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0428,0.0083,Low
+C00149,20,114,1250,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0488,0.0384,Low
+C00150,42,132,3139,Month-to-month,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.2739,0.1077,Medium
+C00151,5,105,5965,One year,Credit Card,No,0,1,Paper-Billed Card Users,2,1,9,0.4653,0.3906,Medium
+C00152,45,139,7654,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.068,0.1688,Low
+C00153,21,156,6366,Two year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.0668,0.0449,Low
+C00154,37,158,3355,Two year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.206,0.0958,Low
+C00155,68,40,5920,Month-to-month,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0895,0.0627,Low
+C00156,26,148,4601,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0829,0.0432,Low
+C00157,26,78,5632,Two year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.0091,0.0364,Low
+C00158,1,86,7217,Two year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.3822,0.3493,Medium
+C00159,47,182,3250,One year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.0627,0.0632,Low
+C00160,30,154,4096,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.108,0.134,Low
+C00161,51,78,984,Month-to-month,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.1332,0.1545,Low
+C00162,13,90,347,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,-1,0.0872,0.1997,Low
+C00163,64,185,3916,One year,Credit Card,Yes,1,0,Digital Card Users,3,3,-1,0.1324,0.1891,Low
+C00164,60,171,220,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.1991,0.0979,Low
+C00165,69,48,3419,One year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0327,0.0157,Low
+C00166,40,105,791,One year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.0452,0.0336,Low
+C00167,23,110,6723,Two year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.133,0.0264,Low
+C00168,42,80,5832,One year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.0222,0.0146,Low
+C00169,13,99,2938,Month-to-month,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.1609,0.1617,Low
+C00170,24,84,6882,One year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.0648,0.0226,Low
+C00171,22,61,5363,Two year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0037,0.0295,Low
+C00172,10,115,3717,One year,Electronic Check,Yes,0,1,Electronic-Check Payers,1,0,6,0.5486,0.4721,Medium
+C00173,62,160,1811,Month-to-month,Credit Card,Yes,1,0,Digital Card Users,3,3,-1,0.1094,0.1247,Low
+C00174,5,145,1090,Month-to-month,Credit Card,No,1,1,Paper-Billed Card Users,2,1,0,0.8907,0.8213,High
+C00175,20,76,6396,Two year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.1447,0.0796,Low
+C00176,68,67,1797,Two year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.0417,0.0375,Low
+C00177,42,50,279,One year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,-1,0.0244,0.0147,Low
+C00178,3,180,3232,One year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.4892,0.3164,Medium
+C00179,68,193,3285,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.0694,0.056,Low
+C00180,52,39,3233,Two year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.1316,0.0423,Low
+C00181,4,135,4742,Month-to-month,Credit Card,No,1,1,Paper-Billed Card Users,2,1,0,0.8667,0.769,High
+C00182,13,64,4297,Month-to-month,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.1581,0.1715,Low
+C00183,56,151,735,Two year,Credit Card,Yes,1,0,Digital Card Users,3,3,-1,0.1565,0.1235,Low
+C00184,61,29,2290,One year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.0407,0.0635,Low
+C00185,47,130,2289,Month-to-month,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.1444,0.0551,Low
+C00186,59,93,7342,Month-to-month,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,-1,0.0992,0.0229,Low
+C00187,47,199,6905,Two year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.0857,0.1333,Low
+C00188,49,163,3776,One year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.0417,0.0301,Low
+C00189,31,100,4971,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,-1,0.0608,0.0795,Low
+C00190,52,185,7330,Two year,Credit Card,Yes,0,0,Digital Card Users,3,3,-1,0.178,0.2113,Low
+C00191,46,51,466,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0238,0.0345,Low
+C00192,43,31,7992,Month-to-month,Credit Card,No,0,0,Paper-Billed Card Users,2,1,10,0.053,0.0967,Low
+C00193,65,158,3712,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.1321,0.1023,Low
+C00194,71,138,6231,Month-to-month,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.1925,0.2128,Low
+C00195,27,121,4317,One year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.071,0.0356,Low
+C00196,30,133,3029,Month-to-month,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.1689,0.1729,Low
+C00197,37,152,2750,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.0518,0.1181,Low
+C00198,37,34,6987,Month-to-month,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.1063,0.0634,Low
+C00199,3,63,1535,Two year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,-1,0.4763,0.3714,Medium
+C00200,42,143,7310,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.092,0.1449,Low
+C00201,50,170,3185,Two year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.1481,0.1198,Low
+C00202,50,169,159,One year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.0814,0.0439,Low
+C00203,29,189,5035,One year,Credit Card,Yes,1,0,Digital Card Users,3,3,-1,0.0979,0.1988,Low
+C00204,15,55,5421,Two year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,10,0.0732,0.1416,Low
+C00205,69,40,3396,Month-to-month,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.1926,0.2529,Low
+C00206,69,94,5765,Month-to-month,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,-1,0.1944,0.1942,Low
+C00207,57,32,4351,One year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,-1,0.0277,0.0233,Low
+C00208,70,171,4801,Month-to-month,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.1929,0.1376,Low
+C00209,46,199,4023,Month-to-month,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.129,0.1208,Low
+C00210,65,82,7742,Two year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.1049,0.0805,Low
+C00211,65,113,2956,Month-to-month,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.0907,0.1618,Low
+C00212,51,160,4278,Two year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.0975,0.1341,Low
+C00213,44,59,1893,Month-to-month,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.1381,0.2079,Low
+C00214,7,142,3099,Month-to-month,Bank Transfer,No,1,1,Bank-Transfer Regulars,0,2,-1,0.8819,0.8397,High
+C00215,59,29,1393,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,-1,0.0588,0.0569,Low
+C00216,8,102,2161,One year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.4073,0.3362,Medium
+C00217,10,152,5250,Month-to-month,Credit Card,Yes,1,1,Digital Card Users,3,3,-1,0.8886,0.7101,High
+C00218,67,182,6193,Two year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.1116,0.026,Low
+C00219,45,177,3091,One year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.0429,0.0191,Low
+C00220,33,198,2226,Two year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.1495,0.0521,Low
+C00221,57,118,5412,Two year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.0132,0.018,Low
+C00222,67,37,1247,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.233,0.0415,Low
+C00223,31,70,1256,Month-to-month,Credit Card,No,0,0,Paper-Billed Card Users,2,1,10,0.1139,0.0805,Low
+C00224,19,43,6118,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,-1,0.0427,0.0268,Low
+C00225,40,156,7024,One year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.0955,0.0034,Low
+C00226,24,142,7012,One year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.0671,0.0438,Low
+C00227,57,123,5830,Month-to-month,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0333,0.0846,Low
+C00228,53,183,4023,Two year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.1585,0.1416,Low
+C00229,24,32,1635,One year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0207,0.0053,Low
+C00230,32,149,5477,Two year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0741,0.0912,Low
+C00231,33,99,3225,One year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.066,0.0594,Low
+C00232,20,151,2681,One year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.1119,0.1548,Low
+C00233,12,52,7459,Two year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,-1,0.2596,0.1994,Medium
+C00234,61,24,217,One year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.0181,0.0186,Low
+C00235,65,94,7183,One year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0257,0.0054,Low
+C00236,13,115,6305,Two year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.0947,0.1087,Low
+C00237,61,51,810,One year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,-1,0.016,0.0109,Low
+C00238,33,151,6705,Month-to-month,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.2642,0.26,Medium
+C00239,21,138,6404,Two year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.098,0.1229,Low
+C00240,56,108,6378,Two year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.1058,0.0068,Low
+C00241,69,121,7669,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.1045,0.0611,Low
+C00242,16,196,7704,Two year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.0974,0.1587,Low
+C00243,28,33,1099,Two year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.0778,0.052,Low
+C00244,53,123,4561,One year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0456,0.0182,Low
+C00245,23,104,2991,Two year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.0603,0.0158,Low
+C00246,15,60,3032,Month-to-month,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.1536,0.1369,Low
+C00247,43,130,6856,One year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.0231,0.031,Low
+C00248,60,48,4747,One year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0152,0.0023,Low
+C00249,48,79,3083,One year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0175,0.0108,Low
+C00250,58,90,3841,Two year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.0482,0.0742,Low
+C00251,24,48,1639,Month-to-month,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,-1,0.1831,0.1097,Low
+C00252,9,138,515,Two year,Credit Card,No,0,1,Paper-Billed Card Users,2,1,9,0.6803,0.5724,High
+C00253,55,71,1965,Two year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.0877,0.0326,Low
+C00254,26,182,3882,Month-to-month,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.1667,0.1498,Low
+C00255,31,88,4230,Two year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.0479,0.0512,Low
+C00256,29,178,7961,Two year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.0993,0.056,Low
+C00257,65,30,6769,Month-to-month,Credit Card,No,0,0,Paper-Billed Card Users,2,1,10,0.1637,0.0769,Low
+C00258,50,120,1839,Two year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.1675,0.1145,Low
+C00259,54,191,6674,Two year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.0627,0.0347,Low
+C00260,31,85,1935,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,-1,0.0795,0.0639,Low
+C00261,49,41,7108,Two year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0654,0.0085,Low
+C00262,44,176,4069,Two year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.0421,0.0345,Low
+C00263,1,39,2429,Month-to-month,Credit Card,Yes,1,1,Digital Card Users,3,3,3,0.8156,0.8228,High
+C00264,71,156,812,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.1174,0.0512,Low
+C00265,34,172,1619,Two year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.1266,0.1124,Low
+C00266,6,115,1677,Two year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.6773,0.6411,High
+C00267,29,92,1792,Month-to-month,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.2041,0.1665,Low
+C00268,69,177,2153,Two year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.092,0.0067,Low
+C00269,19,63,1186,Two year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.046,0.0455,Low
+C00270,43,81,7187,Two year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.0399,0.0187,Low
+C00271,8,160,7182,Month-to-month,Bank Transfer,No,1,1,Bank-Transfer Regulars,0,2,-1,0.8443,0.8089,High
+C00272,43,85,6192,One year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.0126,0.061,Low
+C00273,29,64,6131,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,-1,0.0376,0.0581,Low
+C00274,67,142,1008,Month-to-month,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.1868,0.1407,Low
+C00275,66,196,2989,Month-to-month,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.1983,0.1692,Low
+C00276,49,94,4521,One year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0196,0.0,Low
+C00277,58,174,1493,Two year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.1805,0.1231,Low
+C00278,3,72,4282,One year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.483,0.3825,Medium
+C00279,66,128,7087,One year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.1161,0.0365,Low
+C00280,57,43,6209,Two year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0261,0.018,Low
+C00281,17,25,7759,Two year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.0688,0.0277,Low
+C00282,18,158,7475,Two year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.1366,0.151,Low
+C00283,2,56,7493,Month-to-month,Electronic Check,No,1,1,Electronic-Check Payers,1,0,2,0.7339,0.5365,High
+C00284,13,94,261,Month-to-month,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.1594,0.1184,Low
+C00285,26,171,6538,Two year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.12,0.2421,Low
+C00286,48,80,6186,Month-to-month,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.1834,0.1823,Low
+C00287,11,60,627,One year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,-1,0.2017,0.2829,Low
+C00288,42,83,1173,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0435,0.0246,Low
+C00289,22,58,6472,One year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.0313,0.0076,Low
+C00290,57,123,5518,One year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.0573,0.0469,Low
+C00291,63,177,5573,One year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.104,0.0984,Low
+C00292,65,59,6420,Two year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,10,0.0782,0.0506,Low
+C00293,13,140,727,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.1179,0.1619,Low
+C00294,70,128,5423,Month-to-month,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.1046,0.0647,Low
+C00295,6,59,6657,Two year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,10,0.5366,0.4437,Medium
+C00296,66,44,1995,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,-1,0.0512,0.0333,Low
+C00297,15,163,4659,Month-to-month,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.1722,0.1893,Low
+C00298,66,136,7139,Month-to-month,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.1948,0.1768,Low
+C00299,47,193,5219,Two year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.1181,0.0239,Low
+C00300,26,93,3151,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,-1,0.0632,0.044,Low
+C00301,14,176,5655,One year,Credit Card,Yes,1,0,Digital Card Users,3,3,-1,0.0921,0.2919,Low
+C00302,65,84,1193,Month-to-month,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.1544,0.1715,Low
+C00303,58,128,7204,Month-to-month,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.1564,0.0192,Low
+C00304,21,179,840,One year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0253,0.0,Low
+C00305,61,61,7474,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.1677,0.0017,Low
+C00306,11,88,7410,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.2917,0.4153,Medium
+C00307,20,107,2288,Two year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0532,0.018,Low
+C00308,55,169,1513,Two year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.1058,0.0711,Low
+C00309,9,149,1431,Month-to-month,Electronic Check,No,0,1,Electronic-Check Payers,1,0,7,0.9048,0.8641,High
+C00310,41,98,7631,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.046,0.0246,Low
+C00311,58,72,6062,Month-to-month,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,-1,0.2072,0.0943,Low
+C00312,61,177,5838,Month-to-month,Credit Card,Yes,1,0,Digital Card Users,3,3,-1,0.1237,0.2306,Low
+C00313,32,100,7901,One year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.0666,0.0182,Low
+C00314,46,192,169,Month-to-month,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.1214,0.0887,Low
+C00315,28,185,4320,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.0881,0.1249,Low
+C00316,39,166,805,One year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.059,0.0409,Low
+C00317,61,99,6541,Month-to-month,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.1564,0.1969,Low
+C00318,38,63,5531,Month-to-month,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.1296,0.0485,Low
+C00319,34,90,7911,Month-to-month,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.1708,0.2032,Low
+C00320,43,63,4351,Two year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0349,0.024,Low
+C00321,25,156,3381,One year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.1088,0.0559,Low
+C00322,52,60,2095,Two year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0499,0.0018,Low
+C00323,18,147,2845,Month-to-month,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.1724,0.1253,Low
+C00324,9,55,4064,Month-to-month,Bank Transfer,Yes,0,1,Bank-Transfer Regulars,0,2,4,0.6879,0.3862,High
+C00325,57,80,177,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,10,0.0847,0.0087,Low
+C00326,45,125,5533,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.1489,0.1542,Low
+C00327,51,98,6795,Two year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.0477,0.0511,Low
+C00328,57,115,7867,Month-to-month,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.1334,0.1493,Low
+C00329,29,90,2039,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.0598,0.0334,Low
+C00330,50,151,3525,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.1419,0.1456,Low
+C00331,25,180,6676,Two year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.1419,0.0717,Low
+C00332,55,84,4026,Month-to-month,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.1964,0.0831,Low
+C00333,31,40,7644,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,10,0.0383,0.0179,Low
+C00334,11,185,7387,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.4895,0.3623,Medium
+C00335,43,70,1690,Month-to-month,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0029,0.0384,Low
+C00336,18,188,2878,Month-to-month,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.2689,0.2115,Medium
+C00337,9,24,3090,Two year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.4217,0.371,Medium
+C00338,6,161,458,Month-to-month,Electronic Check,Yes,0,1,Electronic-Check Payers,1,0,6,0.881,0.8034,High
+C00339,28,95,6110,One year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.0306,0.0327,Low
+C00340,4,20,5182,Two year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.2832,0.3736,Medium
+C00341,68,46,7768,Month-to-month,Electronic Check,No,0,0,Electronic-Check Payers,1,0,-1,0.168,0.0512,Low
+C00342,58,142,1452,One year,Credit Card,Yes,1,0,Digital Card Users,3,3,-1,0.1836,0.0798,Low
+C00343,67,67,1052,Month-to-month,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.1729,0.1226,Low
+C00344,32,80,2998,Two year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.0785,0.0618,Low
+C00345,65,29,3138,One year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0,0.0,Low
+C00346,10,89,6631,Month-to-month,Electronic Check,No,0,1,Electronic-Check Payers,1,0,-1,0.7142,0.6246,High
+C00347,65,178,4809,One year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.0069,0.0097,Low
+C00348,3,129,7607,Month-to-month,Bank Transfer,No,1,1,Bank-Transfer Regulars,0,2,-1,0.7704,0.7562,High
+C00349,32,138,714,One year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.0555,0.0745,Low
+C00350,54,181,6354,Month-to-month,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.1716,0.1186,Low
+C00351,57,187,774,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0722,0.0908,Low
+C00352,34,38,7888,Month-to-month,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.2639,0.268,Medium
+C00353,6,137,4804,One year,Electronic Check,Yes,0,1,Electronic-Check Payers,1,0,6,0.6066,0.6107,High
+C00354,7,54,1631,One year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.3473,0.3165,Medium
+C00355,39,170,4762,Month-to-month,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.1015,0.0914,Low
+C00356,44,68,1931,Two year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0602,0.0275,Low
+C00357,47,46,7361,One year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.0125,0.083,Low
+C00358,66,184,1534,Month-to-month,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.1913,0.1658,Low
+C00359,46,119,656,Month-to-month,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.2404,0.1019,Low
+C00360,49,168,4471,Two year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0767,0.0821,Low
+C00361,45,118,4416,Two year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.1094,0.1025,Low
+C00362,5,134,3651,One year,Credit Card,Yes,1,1,Digital Card Users,3,3,3,0.4203,0.2192,Medium
+C00363,30,138,1585,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0403,0.0484,Low
+C00364,48,53,7371,Two year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,10,0.0153,0.0537,Low
+C00365,17,24,1389,One year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,-1,0.0351,0.0388,Low
+C00366,17,124,1196,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.2125,0.2001,Low
+C00367,33,101,2979,Two year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.068,0.0943,Low
+C00368,10,81,5158,One year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.3999,0.4479,Medium
+C00369,37,58,5083,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.1613,0.0145,Low
+C00370,32,148,2526,Two year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.1156,0.1076,Low
+C00371,20,49,5058,One year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.0226,0.0172,Low
+C00372,14,27,2388,Two year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,-1,0.0717,0.1069,Low
+C00373,57,126,1514,Month-to-month,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.1569,0.0268,Low
+C00374,40,130,5612,One year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.056,0.0882,Low
+C00375,29,20,4628,One year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0441,0.0077,Low
+C00376,33,196,2107,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.1123,0.053,Low
+C00377,36,192,3483,One year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.1093,0.0597,Low
+C00378,31,181,4712,Two year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0156,0.0013,Low
+C00379,41,76,4187,Two year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0345,0.0189,Low
+C00380,21,180,3061,One year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.0868,0.0286,Low
+C00381,68,67,2144,Two year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.0897,0.0608,Low
+C00382,67,64,5558,One year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.0592,0.013,Low
+C00383,24,185,1550,Two year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.1137,0.1495,Low
+C00384,47,187,4343,One year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.1216,0.04,Low
+C00385,1,188,7165,Month-to-month,Bank Transfer,No,0,1,Bank-Transfer Regulars,0,2,8,0.8121,0.7996,High
+C00386,25,90,1649,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.176,0.0837,Low
+C00387,70,168,2375,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0886,0.0278,Low
+C00388,42,156,2302,Two year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.1514,0.1502,Low
+C00389,42,126,5532,Month-to-month,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.1783,0.0432,Low
+C00390,4,105,2534,Month-to-month,Electronic Check,Yes,0,1,Electronic-Check Payers,1,0,-1,0.8134,0.71,High
+C00391,3,79,1299,One year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.3328,0.4071,Medium
+C00392,56,147,253,Month-to-month,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.301,0.1227,Medium
+C00393,6,63,2156,Month-to-month,Credit Card,Yes,1,1,Digital Card Users,3,3,3,0.7933,0.8323,High
+C00394,22,65,1947,Month-to-month,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0569,0.0644,Low
+C00395,61,116,6302,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.1683,0.1594,Low
+C00396,57,134,2241,Month-to-month,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.1145,0.0662,Low
+C00397,5,39,3370,Month-to-month,Credit Card,Yes,0,1,Digital Card Users,3,3,5,0.8549,0.8056,High
+C00398,59,95,7232,Two year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.0465,0.0742,Low
+C00399,62,159,446,One year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.0817,0.0238,Low
+C00400,53,27,4429,Two year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,-1,0.0636,0.0536,Low
+C00401,6,198,6427,Month-to-month,Credit Card,No,1,1,Paper-Billed Card Users,2,1,0,0.8073,0.7292,High
+C00402,45,199,7564,Month-to-month,Credit Card,Yes,0,0,Digital Card Users,3,3,-1,0.2927,0.2743,Medium
+C00403,69,115,4730,One year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.1114,0.0382,Low
+C00404,20,37,4631,Month-to-month,Electronic Check,No,0,0,Electronic-Check Payers,1,0,-1,0.0493,0.1135,Low
+C00405,25,184,7662,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.1299,0.111,Low
+C00406,45,104,2541,Month-to-month,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.2038,0.1887,Low
+C00407,3,75,3048,One year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,-1,0.2436,0.302,Low
+C00408,5,44,7840,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,10,0.3621,0.3935,Medium
+C00409,48,46,6056,Month-to-month,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,-1,0.2051,0.1256,Low
+C00410,48,149,7690,Month-to-month,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.1087,0.0813,Low
+C00411,23,134,4413,One year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.1499,0.0404,Low
+C00412,48,95,1168,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0516,0.0256,Low
+C00413,64,131,3127,Two year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.161,0.076,Low
+C00414,2,158,3460,Two year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.64,0.5336,High
+C00415,48,87,6197,One year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.065,0.0551,Low
+C00416,48,151,530,Two year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.1435,0.0876,Low
+C00417,51,83,7409,Two year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.0607,0.0246,Low
+C00418,59,183,4605,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.121,0.1605,Low
+C00419,35,113,6754,Month-to-month,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.2243,0.0792,Low
+C00420,18,53,6260,Month-to-month,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.1858,0.1521,Low
+C00421,39,146,3886,One year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.1355,0.0506,Low
+C00422,14,158,1718,One year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0122,0.0363,Low
+C00423,5,172,2066,One year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.5419,0.3788,Medium
+C00424,5,93,3720,Month-to-month,Credit Card,Yes,0,1,Digital Card Users,3,3,5,0.8141,0.7878,High
+C00425,52,47,7270,Two year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,-1,0.0387,0.0292,Low
+C00426,54,61,1714,Month-to-month,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.1365,0.0498,Low
+C00427,34,191,4220,One year,Bank Transfer,Yes,0,0,Bank-Transfer Regulars,0,2,4,0.1105,0.0544,Low
+C00428,3,178,1423,Month-to-month,Credit Card,Yes,1,1,Digital Card Users,3,3,-1,0.8896,0.8272,High
+C00429,36,169,7102,One year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.0708,0.0445,Low
+C00430,10,21,4968,One year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,-1,0.2182,0.175,Low
+C00431,70,156,2011,Two year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.0959,0.1201,Low
+C00432,62,116,2103,One year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.0773,0.0468,Low
+C00433,14,162,325,Two year,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.2427,0.3846,Low
+C00434,67,21,5850,Two year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,-1,0.0694,0.0181,Low
+C00435,8,152,499,Month-to-month,Electronic Check,No,0,1,Electronic-Check Payers,1,0,7,0.91,0.8196,High
+C00436,29,151,1329,Month-to-month,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.1019,0.1447,Low
+C00437,30,100,3098,Month-to-month,Electronic Check,No,0,0,Electronic-Check Payers,1,0,7,0.1494,0.1536,Low
+C00438,68,93,3075,Month-to-month,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.1392,0.1213,Low
+C00439,46,76,5865,One year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.0003,0.0,Low
+C00440,60,47,6373,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.1094,0.0838,Low
+C00441,61,26,3471,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,10,0.0498,0.0424,Low
+C00442,52,70,5784,Two year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,-1,0.0464,0.0351,Low
+C00443,29,85,5965,Two year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.1456,0.0534,Low
+C00444,59,126,6287,One year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.0613,0.0764,Low
+C00445,58,150,5290,One year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.0551,0.056,Low
+C00446,8,168,7608,Two year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.7682,0.6669,High
+C00447,13,190,6568,Month-to-month,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.2035,0.3514,Low
+C00448,50,190,6770,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.1325,0.1444,Low
+C00449,59,165,7758,One year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.0847,0.1118,Low
+C00450,15,113,6537,Two year,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.0874,0.0969,Low
+C00451,64,57,5241,One year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,-1,0.0428,0.0195,Low
+C00452,19,192,2908,One year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.0954,0.0878,Low
+C00453,36,67,4566,Month-to-month,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.2266,0.1327,Low
+C00454,68,24,3316,One year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,-1,0.0274,0.0188,Low
+C00455,10,34,5589,Month-to-month,Credit Card,No,0,1,Paper-Billed Card Users,2,1,10,0.6462,0.3461,High
+C00456,1,30,6242,Two year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,-1,0.3331,0.4097,Medium
+C00457,31,160,5208,One year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.1605,0.0815,Low
+C00458,1,186,622,Two year,Electronic Check,Yes,1,1,Electronic-Check Payers,1,0,-1,0.6469,0.5344,High
+C00459,53,102,7501,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.1619,0.0212,Low
+C00460,28,187,3207,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.1386,0.1176,Low
+C00461,49,80,3534,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.1975,0.1049,Low
+C00462,40,158,4093,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.1135,0.1175,Low
+C00463,56,143,6530,One year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.026,0.0137,Low
+C00464,10,168,5667,One year,Electronic Check,Yes,1,1,Electronic-Check Payers,1,0,-1,0.4984,0.5056,Medium
+C00465,63,125,6204,Month-to-month,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.1818,0.1595,Low
+C00466,38,59,3970,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,10,0.0365,0.0,Low
+C00467,46,37,5635,Two year,Electronic Check,No,0,0,Electronic-Check Payers,1,0,-1,0.0381,0.0236,Low
+C00468,23,23,4012,One year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.0662,0.0812,Low
+C00469,53,146,6760,One year,Bank Transfer,Yes,1,0,Bank-Transfer Regulars,0,2,1,0.0916,0.0433,Low
+C00470,6,115,4534,Month-to-month,Bank Transfer,Yes,1,1,Bank-Transfer Regulars,0,2,1,0.7158,0.5384,High
+C00471,2,194,5397,Month-to-month,Electronic Check,Yes,0,1,Electronic-Check Payers,1,0,6,0.8237,0.6974,High
+C00472,52,55,2628,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.1849,0.0475,Low
+C00473,45,187,1946,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.1551,0.1521,Low
+C00474,13,106,5999,Two year,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.1624,0.139,Low
+C00475,19,82,7583,Month-to-month,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.2709,0.2676,Medium
+C00476,44,24,6003,Two year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.0523,0.0682,Low
+C00477,14,131,903,Two year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.153,0.1501,Low
+C00478,29,117,3187,Two year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.1114,0.0653,Low
+C00479,32,59,4807,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.1095,0.0673,Low
+C00480,11,160,4666,Two year,Credit Card,No,0,1,Paper-Billed Card Users,2,1,9,0.5572,0.4443,Medium
+C00481,69,58,3105,One year,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,-1,0.0658,0.0754,Low
+C00482,32,199,5789,Month-to-month,Electronic Check,Yes,0,0,Electronic-Check Payers,1,0,6,0.2186,0.0997,Low
+C00483,13,189,6302,Two year,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.1704,0.1834,Low
+C00484,27,147,7103,Two year,Credit Card,Yes,1,0,Digital Card Users,3,3,-1,0.1121,0.1342,Low
+C00485,50,74,7599,Month-to-month,Credit Card,No,1,0,Paper-Billed Card Users,2,1,0,0.1635,0.0395,Low
+C00486,66,67,6774,Month-to-month,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.0854,0.0086,Low
+C00487,57,165,5425,Month-to-month,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.2645,0.0497,Medium
+C00488,9,72,2417,Month-to-month,Electronic Check,Yes,1,1,Electronic-Check Payers,1,0,-1,0.7082,0.4946,High
+C00489,66,156,677,Month-to-month,Credit Card,Yes,0,0,Digital Card Users,3,3,5,0.2104,0.183,Low
+C00490,56,52,4061,One year,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.0613,0.0564,Low
+C00491,44,30,4695,One year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.0703,0.0929,Low
+C00492,54,123,7652,Month-to-month,Electronic Check,No,1,0,Electronic-Check Payers,1,0,2,0.1801,0.1401,Low
+C00493,2,114,5468,One year,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.6488,0.5184,High
+C00494,68,128,2102,Month-to-month,Electronic Check,Yes,1,0,Electronic-Check Payers,1,0,-1,0.1894,0.2353,Low
+C00495,22,164,2339,One year,Credit Card,No,0,0,Paper-Billed Card Users,2,1,9,0.0717,0.0943,Low
+C00496,50,128,6970,Month-to-month,Credit Card,Yes,1,0,Digital Card Users,3,3,3,0.2078,0.1685,Low
+C00497,2,49,5917,Two year,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.3091,0.2373,Medium
+C00498,46,198,2158,Month-to-month,Bank Transfer,No,0,0,Bank-Transfer Regulars,0,2,8,0.1039,0.1347,Low
+C00499,1,185,5755,Two year,Credit Card,Yes,1,1,Digital Card Users,3,3,-1,0.6215,0.5399,High
+C00500,27,181,4292,Month-to-month,Bank Transfer,No,1,0,Bank-Transfer Regulars,0,2,-1,0.1514,0.2188,Low

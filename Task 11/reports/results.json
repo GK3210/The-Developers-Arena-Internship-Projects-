@@ -1,0 +1,1791 @@
+{
+  "n_rows": 500,
+  "n_churned": 53,
+  "churn_rate": 0.106,
+  "missing": 0,
+  "duplicates": 0,
+  "tenure_demo": [
+    {
+      "index": 0,
+      "customers": 147,
+      "churners": 0,
+      "mean_tenure": 50.6,
+      "churn_rate": 0.0
+    },
+    {
+      "index": 1,
+      "customers": 185,
+      "churners": 53,
+      "mean_tenure": 14.2,
+      "churn_rate": 0.286
+    },
+    {
+      "index": 2,
+      "customers": 168,
+      "churners": 0,
+      "mean_tenure": 48.8,
+      "churn_rate": 0.0
+    }
+  ],
+  "k_selection": [
+    {
+      "k": 2,
+      "inertia": 2495.2362,
+      "silhouette": 0.2888,
+      "davies_bouldin": 1.5683,
+      "calinski_harabasz": 200.5311,
+      "stability_ARI": 1.0,
+      "min_size": 243,
+      "min_churners": 26,
+      "sizes": [
+        257,
+        243
+      ]
+    },
+    {
+      "k": 3,
+      "inertia": 1990.7577,
+      "silhouette": 0.3545,
+      "davies_bouldin": 1.3229,
+      "calinski_harabasz": 188.394,
+      "stability_ARI": 0.9428,
+      "min_size": 159,
+      "min_churners": 11,
+      "sizes": [
+        159,
+        163,
+        178
+      ]
+    },
+    {
+      "k": 4,
+      "inertia": 1636.1977,
+      "silhouette": 0.3446,
+      "davies_bouldin": 1.166,
+      "calinski_harabasz": 188.3322,
+      "stability_ARI": 0.8546,
+      "min_size": 82,
+      "min_churners": 10,
+      "sizes": [
+        159,
+        163,
+        96,
+        82
+      ]
+    },
+    {
+      "k": 5,
+      "inertia": 1310.196,
+      "silhouette": 0.4127,
+      "davies_bouldin": 1.0099,
+      "calinski_harabasz": 206.8303,
+      "stability_ARI": 0.8893,
+      "min_size": 75,
+      "min_churners": 9,
+      "sizes": [
+        96,
+        75,
+        159,
+        88,
+        82
+      ]
+    },
+    {
+      "k": 6,
+      "inertia": 993.5956,
+      "silhouette": 0.4809,
+      "davies_bouldin": 0.9713,
+      "calinski_harabasz": 249.2289,
+      "stability_ARI": 1.0,
+      "min_size": 73,
+      "min_churners": 4,
+      "sizes": [
+        73,
+        75,
+        96,
+        82,
+        86,
+        88
+      ]
+    },
+    {
+      "k": 7,
+      "inertia": 898.5778,
+      "silhouette": 0.4733,
+      "davies_bouldin": 0.9427,
+      "calinski_harabasz": 237.8761,
+      "stability_ARI": 0.9134,
+      "min_size": 43,
+      "min_churners": 4,
+      "sizes": [
+        73,
+        82,
+        53,
+        75,
+        88,
+        43,
+        86
+      ]
+    },
+    {
+      "k": 8,
+      "inertia": 807.7982,
+      "silhouette": 0.476,
+      "davies_bouldin": 0.8789,
+      "calinski_harabasz": 234.2458,
+      "stability_ARI": 0.8468,
+      "min_size": 43,
+      "min_churners": 2,
+      "sizes": [
+        53,
+        43,
+        82,
+        88,
+        75,
+        73,
+        43,
+        43
+      ]
+    }
+  ],
+  "K": 4,
+  "kmeans": {
+    "silhouette": 0.3445730085943154,
+    "davies_bouldin": 1.1659868050502877,
+    "calinski_harabasz": 188.33216113784198
+  },
+  "linkage_table": [
+    {
+      "linkage": "ward",
+      "silhouette": 0.3446,
+      "ARI_vs_KMeans": 1.0,
+      "smallest_cluster": 82,
+      "sizes": [
+        163,
+        96,
+        159,
+        82
+      ]
+    },
+    {
+      "linkage": "complete",
+      "silhouette": 0.2888,
+      "ARI_vs_KMeans": 0.7349,
+      "smallest_cluster": 50,
+      "sizes": [
+        163,
+        109,
+        178,
+        50
+      ]
+    },
+    {
+      "linkage": "average",
+      "silhouette": 0.3412,
+      "ARI_vs_KMeans": 0.709,
+      "smallest_cluster": 75,
+      "sizes": [
+        178,
+        159,
+        75,
+        88
+      ]
+    },
+    {
+      "linkage": "single",
+      "silhouette": 0.3392,
+      "ARI_vs_KMeans": 0.7163,
+      "smallest_cluster": 73,
+      "sizes": [
+        163,
+        86,
+        178,
+        73
+      ]
+    }
+  ],
+  "dbscan_grid": [
+    {
+      "eps": 0.8,
+      "min_samples": 5,
+      "clusters": 12,
+      "noise_pct": 0.0,
+      "silhouette": 0.5257
+    },
+    {
+      "eps": 0.8,
+      "min_samples": 10,
+      "clusters": 12,
+      "noise_pct": 0.0,
+      "silhouette": 0.5257
+    },
+    {
+      "eps": 0.8,
+      "min_samples": 20,
+      "clusters": 11,
+      "noise_pct": 0.26,
+      "silhouette": 0.6044
+    },
+    {
+      "eps": 1.0,
+      "min_samples": 5,
+      "clusters": 12,
+      "noise_pct": 0.0,
+      "silhouette": 0.5257
+    },
+    {
+      "eps": 1.0,
+      "min_samples": 10,
+      "clusters": 12,
+      "noise_pct": 0.0,
+      "silhouette": 0.5257
+    },
+    {
+      "eps": 1.0,
+      "min_samples": 20,
+      "clusters": 12,
+      "noise_pct": 0.032,
+      "silhouette": 0.5432
+    },
+    {
+      "eps": 1.5,
+      "min_samples": 5,
+      "clusters": 12,
+      "noise_pct": 0.0,
+      "silhouette": 0.5257
+    },
+    {
+      "eps": 1.5,
+      "min_samples": 10,
+      "clusters": 12,
+      "noise_pct": 0.0,
+      "silhouette": 0.5257
+    },
+    {
+      "eps": 1.5,
+      "min_samples": 20,
+      "clusters": 12,
+      "noise_pct": 0.0,
+      "silhouette": 0.5257
+    },
+    {
+      "eps": 2.0,
+      "min_samples": 5,
+      "clusters": 12,
+      "noise_pct": 0.0,
+      "silhouette": 0.5257
+    },
+    {
+      "eps": 2.0,
+      "min_samples": 10,
+      "clusters": 12,
+      "noise_pct": 0.0,
+      "silhouette": 0.5257
+    },
+    {
+      "eps": 2.0,
+      "min_samples": 20,
+      "clusters": 12,
+      "noise_pct": 0.0,
+      "silhouette": 0.5257
+    },
+    {
+      "eps": 2.5,
+      "min_samples": 5,
+      "clusters": 6,
+      "noise_pct": 0.0,
+      "silhouette": 0.4809
+    },
+    {
+      "eps": 2.5,
+      "min_samples": 10,
+      "clusters": 6,
+      "noise_pct": 0.0,
+      "silhouette": 0.4809
+    },
+    {
+      "eps": 2.5,
+      "min_samples": 20,
+      "clusters": 6,
+      "noise_pct": 0.0,
+      "silhouette": 0.4809
+    },
+    {
+      "eps": 3.0,
+      "min_samples": 5,
+      "clusters": 1,
+      "noise_pct": 0.0,
+      "silhouette": NaN
+    },
+    {
+      "eps": 3.0,
+      "min_samples": 10,
+      "clusters": 1,
+      "noise_pct": 0.0,
+      "silhouette": NaN
+    },
+    {
+      "eps": 3.0,
+      "min_samples": 20,
+      "clusters": 1,
+      "noise_pct": 0.0,
+      "silhouette": NaN
+    }
+  ],
+  "algorithm_comparison": [
+    {
+      "Algorithm": "K-Means (k=4)",
+      "clusters": 4,
+      "noise_pct": 0.0,
+      "silhouette": 0.3446,
+      "davies_bouldin": 1.166,
+      "calinski_harabasz": 188.3322,
+      "ARI_vs_KMeans": 1.0,
+      "smallest_cluster": 82,
+      "min_churners": 10
+    },
+    {
+      "Algorithm": "Hierarchical, Ward (k=4)",
+      "clusters": 4,
+      "noise_pct": 0.0,
+      "silhouette": 0.3446,
+      "davies_bouldin": 1.166,
+      "calinski_harabasz": 188.3322,
+      "ARI_vs_KMeans": 1.0,
+      "smallest_cluster": 82,
+      "min_churners": 10
+    },
+    {
+      "Algorithm": "DBSCAN (eps=0.8, min_samples=20)",
+      "clusters": 11,
+      "noise_pct": 0.26,
+      "silhouette": 0.6044,
+      "davies_bouldin": 0.5786,
+      "calinski_harabasz": 364.7776,
+      "ARI_vs_KMeans": 0.4761,
+      "smallest_cluster": 16,
+      "min_churners": 1
+    }
+  ],
+  "dbscan_best": {
+    "eps": 0.8,
+    "min_samples": 20.0,
+    "clusters": 11.0,
+    "noise_pct": 0.26,
+    "silhouette": 0.6044
+  },
+  "dbscan_usable_settings": 3,
+  "kmeans_vs_ward_ari": 1.0,
+  "profiles": [
+    {
+      "Segment": "Electronic-Check Payers",
+      "Customers": 163.0,
+      "Share_%": 32.6,
+      "Avg_monthly_charge": 117.442,
+      "Avg_tenure_months": 36.233,
+      "Senior_%": 46.626,
+      "Paperless_%": 46.012,
+      "Bank_transfer_%": 0.0,
+      "Credit_card_%": 0.0,
+      "Electronic_check_%": 100.0,
+      "Month_to_month_%": 33.129,
+      "One_year_%": 38.037,
+      "Two_year_%": 28.834,
+      "Churners": 18.0,
+      "Churn_rate_%": 11.043,
+      "MRR": 19143.0,
+      "Churned_MRR": 2475.0,
+      "MRR_share_%": 33.692,
+      "Churned_MRR_share_%": 35.984
+    },
+    {
+      "Segment": "Bank-Transfer Regulars",
+      "Customers": 159.0,
+      "Share_%": 31.8,
+      "Avg_monthly_charge": 114.792,
+      "Avg_tenure_months": 37.013,
+      "Senior_%": 49.686,
+      "Paperless_%": 54.088,
+      "Bank_transfer_%": 100.0,
+      "Credit_card_%": 0.0,
+      "Electronic_check_%": 0.0,
+      "Month_to_month_%": 32.075,
+      "One_year_%": 40.881,
+      "Two_year_%": 27.044,
+      "Churners": 11.0,
+      "Churn_rate_%": 6.918,
+      "MRR": 18252.0,
+      "Churned_MRR": 1484.0,
+      "MRR_share_%": 32.124,
+      "Churned_MRR_share_%": 21.576
+    },
+    {
+      "Segment": "Paper-Billed Card Users",
+      "Customers": 96.0,
+      "Share_%": 19.2,
+      "Avg_monthly_charge": 109.365,
+      "Avg_tenure_months": 35.594,
+      "Senior_%": 55.208,
+      "Paperless_%": 0.0,
+      "Bank_transfer_%": 0.0,
+      "Credit_card_%": 100.0,
+      "Electronic_check_%": 0.0,
+      "Month_to_month_%": 38.542,
+      "One_year_%": 35.417,
+      "Two_year_%": 26.042,
+      "Churners": 10.0,
+      "Churn_rate_%": 10.417,
+      "MRR": 10499.0,
+      "Churned_MRR": 1285.0,
+      "MRR_share_%": 18.478,
+      "Churned_MRR_share_%": 18.683
+    },
+    {
+      "Segment": "Digital Card Users",
+      "Customers": 82.0,
+      "Share_%": 16.4,
+      "Avg_monthly_charge": 108.829,
+      "Avg_tenure_months": 37.293,
+      "Senior_%": 50.0,
+      "Paperless_%": 100.0,
+      "Bank_transfer_%": 0.0,
+      "Credit_card_%": 100.0,
+      "Electronic_check_%": 0.0,
+      "Month_to_month_%": 34.146,
+      "One_year_%": 30.488,
+      "Two_year_%": 35.366,
+      "Churners": 14.0,
+      "Churn_rate_%": 17.073,
+      "MRR": 8924.0,
+      "Churned_MRR": 1634.0,
+      "MRR_share_%": 15.706,
+      "Churned_MRR_share_%": 23.757
+    }
+  ],
+  "segment_names": {
+    "0": "Bank-Transfer Regulars",
+    "1": "Electronic-Check Payers",
+    "2": "Paper-Billed Card Users",
+    "3": "Digital Card Users"
+  },
+  "segment_tests": {
+    "Monthly charge differs by segment (ANOVA p)": 0.5102844390011884,
+    "Tenure differs by segment (ANOVA p)": 0.9346017290364137,
+    "Senior share differs by segment (chi-square p)": 0.6187907606898433,
+    "Churn rate differs by segment (chi-square p)": 0.11469844825894161
+  },
+  "churn_ci": {
+    "Electronic-Check Payers": [
+      0.07100212258869046,
+      0.16779618990695888
+    ],
+    "Bank-Transfer Regulars": [
+      0.03906636095096318,
+      0.11962454619172173
+    ],
+    "Paper-Billed Card Users": [
+      0.05757153241744339,
+      0.18122164130321652
+    ],
+    "Digital Card Users": [
+      0.10451594667058835,
+      0.266417390881429
+    ]
+  },
+  "tree_rules": {
+    "Bank-Transfer Regulars": "|--- Tenure <= 12.00\n|   |--- MonthlyCharges <= 52.00\n|   |   |--- class: 0\n|   |--- MonthlyCharges >  52.00\n|   |   |--- Contract_One year <= 0.50\n|   |   |   |--- class: 1\n|   |   |--- Contract_One year >  0.50\n|   |   |   |--- class: 1\n|--- Tenure >  12.00\n|   |--- PaperlessBilling_Yes <= 0.50\n|   |   |--- class: 0\n|   |--- PaperlessBilling_Yes >  0.50\n|   |   |--- class: 0\n",
+    "Electronic-Check Payers": "|--- Tenure <= 10.50\n|   |--- MonthlyCharges <= 47.50\n|   |   |--- class: 0\n|   |--- MonthlyCharges >  47.50\n|   |   |--- MonthlyCharges <= 85.00\n|   |   |   |--- class: 1\n|   |   |--- MonthlyCharges >  85.00\n|   |   |   |--- class: 1\n|--- Tenure >  10.50\n|   |--- PaperlessBilling_Yes <= 0.50\n|   |   |--- class: 0\n|   |--- PaperlessBilling_Yes >  0.50\n|   |   |--- class: 0\n",
+    "Paper-Billed Card Users": "|--- Tenure <= 12.00\n|   |--- Contract_Month-to-month <= 0.50\n|   |   |--- MonthlyCharges <= 96.50\n|   |   |   |--- class: 0\n|   |   |--- MonthlyCharges >  96.50\n|   |   |   |--- class: 1\n|   |--- Contract_Month-to-month >  0.50\n|   |   |--- class: 1\n|--- Tenure >  12.00\n|   |--- class: 0\n",
+    "Digital Card Users": "|--- Tenure <= 12.00\n|   |--- Contract_One year <= 0.50\n|   |   |--- Tenure <= 6.50\n|   |   |   |--- class: 1\n|   |   |--- Tenure >  6.50\n|   |   |   |--- class: 1\n|   |--- Contract_One year >  0.50\n|   |   |--- class: 1\n|--- Tenure >  12.00\n|   |--- Contract_Two year <= 0.50\n|   |   |--- class: 0\n|   |--- Contract_Two year >  0.50\n|   |   |--- class: 0\n"
+  },
+  "seg_sizes": [
+    {
+      "index": "Electronic-Check Payers",
+      "customers": 163,
+      "churners": 18,
+      "churners_per_feature": 1.6
+    },
+    {
+      "index": "Bank-Transfer Regulars",
+      "customers": 159,
+      "churners": 11,
+      "churners_per_feature": 1.0
+    },
+    {
+      "index": "Paper-Billed Card Users",
+      "customers": 96,
+      "churners": 10,
+      "churners_per_feature": 0.9
+    },
+    {
+      "index": "Digital Card Users",
+      "customers": 82,
+      "churners": 14,
+      "churners_per_feature": 1.3
+    }
+  ],
+  "results": [
+    {
+      "Segment": "Electronic-Check Payers",
+      "Model": "Global RF (default)",
+      "n": 163,
+      "churners": 18,
+      "accuracy": 0.9714,
+      "precision": 0.954,
+      "recall": 0.7778,
+      "f1": 0.8567,
+      "roc_auc": 0.9971,
+      "avg_precision": 0.9746,
+      "TN": 144.3333,
+      "FP": 0.6667,
+      "FN": 4.0,
+      "TP": 14.0,
+      "accuracy_sd": 0.0094,
+      "precision_sd": 0.0399,
+      "recall_sd": 0.0556,
+      "f1_sd": 0.0488,
+      "roc_auc_sd": 0.0014,
+      "avg_precision_sd": 0.0117
+    },
+    {
+      "Segment": "Electronic-Check Payers",
+      "Model": "Segment RF (default)",
+      "n": 163,
+      "churners": 18,
+      "accuracy": 0.9509,
+      "precision": 0.941,
+      "recall": 0.5926,
+      "f1": 0.7252,
+      "roc_auc": 0.9937,
+      "avg_precision": 0.9488,
+      "TN": 144.3333,
+      "FP": 0.6667,
+      "FN": 7.3333,
+      "TP": 10.6667,
+      "accuracy_sd": 0.0106,
+      "precision_sd": 0.0524,
+      "recall_sd": 0.0849,
+      "f1_sd": 0.0718,
+      "roc_auc_sd": 0.0017,
+      "avg_precision_sd": 0.0137
+    },
+    {
+      "Segment": "Electronic-Check Payers",
+      "Model": "Segment Decision Tree (depth 3)",
+      "n": 163,
+      "churners": 18,
+      "accuracy": 0.9489,
+      "precision": 0.6986,
+      "recall": 0.9444,
+      "f1": 0.8028,
+      "roc_auc": 0.9527,
+      "avg_precision": 0.7343,
+      "TN": 137.6667,
+      "FP": 7.3333,
+      "FN": 1.0,
+      "TP": 17.0,
+      "accuracy_sd": 0.0071,
+      "precision_sd": 0.0202,
+      "recall_sd": 0.0556,
+      "f1_sd": 0.0302,
+      "roc_auc_sd": 0.0305,
+      "avg_precision_sd": 0.0459
+    },
+    {
+      "Segment": "Electronic-Check Payers",
+      "Model": "Segment RF (tuned)",
+      "n": 163,
+      "churners": 18,
+      "accuracy": 0.9734,
+      "precision": 0.9077,
+      "recall": 0.8519,
+      "f1": 0.8726,
+      "roc_auc": 0.9932,
+      "avg_precision": 0.9486,
+      "TN": 143.3333,
+      "FP": 1.6667,
+      "FN": 2.6667,
+      "TP": 15.3333,
+      "accuracy_sd": 0.0094,
+      "precision_sd": 0.044,
+      "recall_sd": 0.1398,
+      "f1_sd": 0.0559,
+      "roc_auc_sd": 0.0023,
+      "avg_precision_sd": 0.0116
+    },
+    {
+      "Segment": "Electronic-Check Payers",
+      "Model": "Global RF (tuned)",
+      "n": 163,
+      "churners": 18,
+      "accuracy": 0.9775,
+      "precision": 0.8772,
+      "recall": 0.9259,
+      "f1": 0.9009,
+      "roc_auc": 0.9962,
+      "avg_precision": 0.9684,
+      "TN": 142.6667,
+      "FP": 2.3333,
+      "FN": 1.3333,
+      "TP": 16.6667,
+      "accuracy_sd": 0.0071,
+      "precision_sd": 0.0304,
+      "recall_sd": 0.0321,
+      "f1_sd": 0.0312,
+      "roc_auc_sd": 0.0031,
+      "avg_precision_sd": 0.0275
+    },
+    {
+      "Segment": "Bank-Transfer Regulars",
+      "Model": "Global RF (default)",
+      "n": 159,
+      "churners": 11,
+      "accuracy": 0.9769,
+      "precision": 0.9259,
+      "recall": 0.7273,
+      "f1": 0.814,
+      "roc_auc": 0.9884,
+      "avg_precision": 0.8757,
+      "TN": 147.3333,
+      "FP": 0.6667,
+      "FN": 3.0,
+      "TP": 8.0,
+      "accuracy_sd": 0.0036,
+      "precision_sd": 0.0642,
+      "recall_sd": 0.0,
+      "f1_sd": 0.0243,
+      "roc_auc_sd": 0.0004,
+      "avg_precision_sd": 0.0173
+    },
+    {
+      "Segment": "Bank-Transfer Regulars",
+      "Model": "Segment RF (default)",
+      "n": 159,
+      "churners": 11,
+      "accuracy": 0.9644,
+      "precision": 0.9048,
+      "recall": 0.5455,
+      "f1": 0.6797,
+      "roc_auc": 0.9757,
+      "avg_precision": 0.8179,
+      "TN": 147.3333,
+      "FP": 0.6667,
+      "FN": 5.0,
+      "TP": 6.0,
+      "accuracy_sd": 0.0036,
+      "precision_sd": 0.0825,
+      "recall_sd": 0.0,
+      "f1_sd": 0.0226,
+      "roc_auc_sd": 0.0036,
+      "avg_precision_sd": 0.0188
+    },
+    {
+      "Segment": "Bank-Transfer Regulars",
+      "Model": "Segment Decision Tree (depth 3)",
+      "n": 159,
+      "churners": 11,
+      "accuracy": 0.9413,
+      "precision": 0.5979,
+      "recall": 0.6364,
+      "f1": 0.6056,
+      "roc_auc": 0.8098,
+      "avg_precision": 0.6046,
+      "TN": 142.6667,
+      "FP": 5.3333,
+      "FN": 4.0,
+      "TP": 7.0,
+      "accuracy_sd": 0.0192,
+      "precision_sd": 0.1602,
+      "recall_sd": 0.0909,
+      "f1_sd": 0.0828,
+      "roc_auc_sd": 0.044,
+      "avg_precision_sd": 0.0875
+    },
+    {
+      "Segment": "Bank-Transfer Regulars",
+      "Model": "Segment RF (tuned)",
+      "n": 159,
+      "churners": 11,
+      "accuracy": 0.9644,
+      "precision": 0.8426,
+      "recall": 0.6061,
+      "f1": 0.7031,
+      "roc_auc": 0.9659,
+      "avg_precision": 0.7997,
+      "TN": 146.6667,
+      "FP": 1.3333,
+      "FN": 4.3333,
+      "TP": 6.6667,
+      "accuracy_sd": 0.0096,
+      "precision_sd": 0.137,
+      "recall_sd": 0.0525,
+      "f1_sd": 0.0731,
+      "roc_auc_sd": 0.0105,
+      "avg_precision_sd": 0.0225
+    },
+    {
+      "Segment": "Bank-Transfer Regulars",
+      "Model": "Global RF (tuned)",
+      "n": 159,
+      "churners": 11,
+      "accuracy": 0.9623,
+      "precision": 0.7146,
+      "recall": 0.7576,
+      "f1": 0.7352,
+      "roc_auc": 0.9867,
+      "avg_precision": 0.8835,
+      "TN": 144.6667,
+      "FP": 3.3333,
+      "FN": 2.6667,
+      "TP": 8.3333,
+      "accuracy_sd": 0.0063,
+      "precision_sd": 0.0431,
+      "recall_sd": 0.0525,
+      "f1_sd": 0.044,
+      "roc_auc_sd": 0.003,
+      "avg_precision_sd": 0.0223
+    },
+    {
+      "Segment": "Paper-Billed Card Users",
+      "Model": "Global RF (default)",
+      "n": 96,
+      "churners": 10,
+      "accuracy": 0.9583,
+      "precision": 0.8472,
+      "recall": 0.7333,
+      "f1": 0.7856,
+      "roc_auc": 0.9899,
+      "avg_precision": 0.911,
+      "TN": 84.6667,
+      "FP": 1.3333,
+      "FN": 2.6667,
+      "TP": 7.3333,
+      "accuracy_sd": 0.0104,
+      "precision_sd": 0.0605,
+      "recall_sd": 0.0577,
+      "f1_sd": 0.0531,
+      "roc_auc_sd": 0.0029,
+      "avg_precision_sd": 0.0271
+    },
+    {
+      "Segment": "Paper-Billed Card Users",
+      "Model": "Segment RF (default)",
+      "n": 96,
+      "churners": 10,
+      "accuracy": 0.9444,
+      "precision": 0.8778,
+      "recall": 0.5333,
+      "f1": 0.6606,
+      "roc_auc": 0.9812,
+      "avg_precision": 0.8606,
+      "TN": 85.3333,
+      "FP": 0.6667,
+      "FN": 4.6667,
+      "TP": 5.3333,
+      "accuracy_sd": 0.0217,
+      "precision_sd": 0.1072,
+      "recall_sd": 0.1528,
+      "f1_sd": 0.1483,
+      "roc_auc_sd": 0.0062,
+      "avg_precision_sd": 0.0484
+    },
+    {
+      "Segment": "Paper-Billed Card Users",
+      "Model": "Segment Decision Tree (depth 3)",
+      "n": 96,
+      "churners": 10,
+      "accuracy": 0.9271,
+      "precision": 0.6104,
+      "recall": 0.8,
+      "f1": 0.6905,
+      "roc_auc": 0.8777,
+      "avg_precision": 0.6431,
+      "TN": 81.0,
+      "FP": 5.0,
+      "FN": 2.0,
+      "TP": 8.0,
+      "accuracy_sd": 0.018,
+      "precision_sd": 0.0562,
+      "recall_sd": 0.1732,
+      "f1_sd": 0.1031,
+      "roc_auc_sd": 0.0955,
+      "avg_precision_sd": 0.2318
+    },
+    {
+      "Segment": "Paper-Billed Card Users",
+      "Model": "Segment RF (tuned)",
+      "n": 96,
+      "churners": 10,
+      "accuracy": 0.9236,
+      "precision": 0.6389,
+      "recall": 0.6333,
+      "f1": 0.6332,
+      "roc_auc": 0.9744,
+      "avg_precision": 0.8238,
+      "TN": 82.3333,
+      "FP": 3.6667,
+      "FN": 3.6667,
+      "TP": 6.3333,
+      "accuracy_sd": 0.0217,
+      "precision_sd": 0.1211,
+      "recall_sd": 0.1155,
+      "f1_sd": 0.1053,
+      "roc_auc_sd": 0.0099,
+      "avg_precision_sd": 0.0611
+    },
+    {
+      "Segment": "Paper-Billed Card Users",
+      "Model": "Global RF (tuned)",
+      "n": 96,
+      "churners": 10,
+      "accuracy": 0.9618,
+      "precision": 0.7564,
+      "recall": 0.9333,
+      "f1": 0.8353,
+      "roc_auc": 0.9853,
+      "avg_precision": 0.8747,
+      "TN": 83.0,
+      "FP": 3.0,
+      "FN": 0.6667,
+      "TP": 9.3333,
+      "accuracy_sd": 0.006,
+      "precision_sd": 0.0111,
+      "recall_sd": 0.0577,
+      "f1_sd": 0.0297,
+      "roc_auc_sd": 0.0013,
+      "avg_precision_sd": 0.0101
+    },
+    {
+      "Segment": "Digital Card Users",
+      "Model": "Global RF (default)",
+      "n": 82,
+      "churners": 14,
+      "accuracy": 0.935,
+      "precision": 0.8611,
+      "recall": 0.7381,
+      "f1": 0.7949,
+      "roc_auc": 0.9902,
+      "avg_precision": 0.9542,
+      "TN": 66.3333,
+      "FP": 1.6667,
+      "FN": 3.6667,
+      "TP": 10.3333,
+      "accuracy_sd": 0.0141,
+      "precision_sd": 0.0481,
+      "recall_sd": 0.0412,
+      "f1_sd": 0.0444,
+      "roc_auc_sd": 0.0006,
+      "avg_precision_sd": 0.0042
+    },
+    {
+      "Segment": "Digital Card Users",
+      "Model": "Segment RF (default)",
+      "n": 82,
+      "churners": 14,
+      "accuracy": 0.9309,
+      "precision": 0.8376,
+      "recall": 0.7381,
+      "f1": 0.7844,
+      "roc_auc": 0.9727,
+      "avg_precision": 0.9061,
+      "TN": 66.0,
+      "FP": 2.0,
+      "FN": 3.6667,
+      "TP": 10.3333,
+      "accuracy_sd": 0.007,
+      "precision_sd": 0.0074,
+      "recall_sd": 0.0412,
+      "f1_sd": 0.0263,
+      "roc_auc_sd": 0.0077,
+      "avg_precision_sd": 0.0306
+    },
+    {
+      "Segment": "Digital Card Users",
+      "Model": "Segment Decision Tree (depth 3)",
+      "n": 82,
+      "churners": 14,
+      "accuracy": 0.9431,
+      "precision": 0.7691,
+      "recall": 0.9524,
+      "f1": 0.8508,
+      "roc_auc": 0.9624,
+      "avg_precision": 0.8551,
+      "TN": 64.0,
+      "FP": 4.0,
+      "FN": 0.6667,
+      "TP": 13.3333,
+      "accuracy_sd": 0.007,
+      "precision_sd": 0.0075,
+      "recall_sd": 0.0412,
+      "f1_sd": 0.021,
+      "roc_auc_sd": 0.0331,
+      "avg_precision_sd": 0.1383
+    },
+    {
+      "Segment": "Digital Card Users",
+      "Model": "Segment RF (tuned)",
+      "n": 82,
+      "churners": 14,
+      "accuracy": 0.939,
+      "precision": 0.8462,
+      "recall": 0.7857,
+      "f1": 0.8148,
+      "roc_auc": 0.9751,
+      "avg_precision": 0.9323,
+      "TN": 66.0,
+      "FP": 2.0,
+      "FN": 3.0,
+      "TP": 11.0,
+      "accuracy_sd": 0.0,
+      "precision_sd": 0.0,
+      "recall_sd": 0.0,
+      "f1_sd": 0.0,
+      "roc_auc_sd": 0.0131,
+      "avg_precision_sd": 0.0071
+    },
+    {
+      "Segment": "Digital Card Users",
+      "Model": "Global RF (tuned)",
+      "n": 82,
+      "churners": 14,
+      "accuracy": 0.9512,
+      "precision": 0.8307,
+      "recall": 0.9048,
+      "f1": 0.8631,
+      "roc_auc": 0.9867,
+      "avg_precision": 0.9447,
+      "TN": 65.3333,
+      "FP": 2.6667,
+      "FN": 1.3333,
+      "TP": 12.6667,
+      "accuracy_sd": 0.0,
+      "precision_sd": 0.0458,
+      "recall_sd": 0.0825,
+      "f1_sd": 0.0103,
+      "roc_auc_sd": 0.0068,
+      "avg_precision_sd": 0.0237
+    },
+    {
+      "Segment": "All customers",
+      "Model": "Global RF (default)",
+      "n": 500,
+      "churners": 53,
+      "accuracy": 0.9647,
+      "precision": 0.9018,
+      "recall": 0.7484,
+      "f1": 0.8179,
+      "roc_auc": 0.9924,
+      "avg_precision": 0.9349,
+      "TN": 442.6667,
+      "FP": 4.3333,
+      "FN": 13.3333,
+      "TP": 39.6667,
+      "accuracy_sd": 0.005,
+      "precision_sd": 0.0329,
+      "recall_sd": 0.0218,
+      "f1_sd": 0.0252,
+      "roc_auc_sd": 0.0006,
+      "avg_precision_sd": 0.0035
+    },
+    {
+      "Segment": "All customers",
+      "Model": "Segment RF (default)",
+      "n": 500,
+      "churners": 53,
+      "accuracy": 0.9507,
+      "precision": 0.8905,
+      "recall": 0.6101,
+      "f1": 0.7239,
+      "roc_auc": 0.9833,
+      "avg_precision": 0.8903,
+      "TN": 443.0,
+      "FP": 4.0,
+      "FN": 20.6667,
+      "TP": 32.3333,
+      "accuracy_sd": 0.0012,
+      "precision_sd": 0.023,
+      "recall_sd": 0.0109,
+      "f1_sd": 0.0043,
+      "roc_auc_sd": 0.0018,
+      "avg_precision_sd": 0.0073
+    },
+    {
+      "Segment": "All customers",
+      "Model": "Segment Decision Tree (depth 3)",
+      "n": 500,
+      "churners": 53,
+      "accuracy": 0.9413,
+      "precision": 0.6783,
+      "recall": 0.8553,
+      "f1": 0.7554,
+      "roc_auc": 0.9125,
+      "avg_precision": 0.722,
+      "TN": 425.3333,
+      "FP": 21.6667,
+      "FN": 7.6667,
+      "TP": 45.3333,
+      "accuracy_sd": 0.005,
+      "precision_sd": 0.0302,
+      "recall_sd": 0.0545,
+      "f1_sd": 0.0186,
+      "roc_auc_sd": 0.0277,
+      "avg_precision_sd": 0.0686
+    },
+    {
+      "Segment": "All customers",
+      "Model": "Segment RF (tuned)",
+      "n": 500,
+      "churners": 53,
+      "accuracy": 0.9553,
+      "precision": 0.8187,
+      "recall": 0.7421,
+      "f1": 0.7783,
+      "roc_auc": 0.9776,
+      "avg_precision": 0.8865,
+      "TN": 438.3333,
+      "FP": 8.6667,
+      "FN": 13.6667,
+      "TP": 39.3333,
+      "accuracy_sd": 0.0092,
+      "precision_sd": 0.0363,
+      "recall_sd": 0.0607,
+      "f1_sd": 0.0491,
+      "roc_auc_sd": 0.0087,
+      "avg_precision_sd": 0.0188
+    },
+    {
+      "Segment": "All customers",
+      "Model": "Global RF (tuned)",
+      "n": 500,
+      "churners": 53,
+      "accuracy": 0.9653,
+      "precision": 0.8067,
+      "recall": 0.8868,
+      "f1": 0.8445,
+      "roc_auc": 0.99,
+      "avg_precision": 0.9233,
+      "TN": 435.6667,
+      "FP": 11.3333,
+      "FN": 6.0,
+      "TP": 47.0,
+      "accuracy_sd": 0.0031,
+      "precision_sd": 0.0282,
+      "recall_sd": 0.0189,
+      "f1_sd": 0.0099,
+      "roc_auc_sd": 0.0018,
+      "avg_precision_sd": 0.0116
+    }
+  ],
+  "global_vs_segment": [
+    {
+      "Segment": "Bank-Transfer Regulars",
+      "metric": "roc_auc",
+      "global_tuned": 0.9867,
+      "segment_tuned": 0.9659,
+      "difference_global_minus_segment": 0.0208
+    },
+    {
+      "Segment": "Bank-Transfer Regulars",
+      "metric": "f1",
+      "global_tuned": 0.7352,
+      "segment_tuned": 0.7031,
+      "difference_global_minus_segment": 0.0321
+    },
+    {
+      "Segment": "Electronic-Check Payers",
+      "metric": "roc_auc",
+      "global_tuned": 0.9962,
+      "segment_tuned": 0.9932,
+      "difference_global_minus_segment": 0.0029
+    },
+    {
+      "Segment": "Electronic-Check Payers",
+      "metric": "f1",
+      "global_tuned": 0.9009,
+      "segment_tuned": 0.8726,
+      "difference_global_minus_segment": 0.0283
+    },
+    {
+      "Segment": "Paper-Billed Card Users",
+      "metric": "roc_auc",
+      "global_tuned": 0.9853,
+      "segment_tuned": 0.9744,
+      "difference_global_minus_segment": 0.0109
+    },
+    {
+      "Segment": "Paper-Billed Card Users",
+      "metric": "f1",
+      "global_tuned": 0.8353,
+      "segment_tuned": 0.6332,
+      "difference_global_minus_segment": 0.2021
+    },
+    {
+      "Segment": "Digital Card Users",
+      "metric": "roc_auc",
+      "global_tuned": 0.9867,
+      "segment_tuned": 0.9751,
+      "difference_global_minus_segment": 0.0116
+    },
+    {
+      "Segment": "Digital Card Users",
+      "metric": "f1",
+      "global_tuned": 0.8631,
+      "segment_tuned": 0.8148,
+      "difference_global_minus_segment": 0.0483
+    },
+    {
+      "Segment": "All customers",
+      "metric": "roc_auc",
+      "global_tuned": 0.99,
+      "segment_tuned": 0.9776,
+      "difference_global_minus_segment": 0.0124
+    },
+    {
+      "Segment": "All customers",
+      "metric": "f1",
+      "global_tuned": 0.8445,
+      "segment_tuned": 0.7783,
+      "difference_global_minus_segment": 0.0662
+    }
+  ],
+  "auc_diff_bootstrap": {
+    "mean": 0.006642789420474175,
+    "ci_low": -0.0003794996379926585,
+    "ci_high": 0.014319353876826181
+  },
+  "best_params": [
+    {
+      "Model": "Bank-Transfer Regulars",
+      "max_depth": 3,
+      "max_features": "sqrt",
+      "min_samples_leaf": 3,
+      "n_estimators": 100,
+      "best_CV_AUC": 0.9777,
+      "default_CV_AUC": 0.9677
+    },
+    {
+      "Model": "Electronic-Check Payers",
+      "max_depth": 6,
+      "max_features": "sqrt",
+      "min_samples_leaf": 3,
+      "n_estimators": 100,
+      "best_CV_AUC": 0.9948,
+      "default_CV_AUC": 0.9931
+    },
+    {
+      "Model": "Paper-Billed Card Users",
+      "max_depth": 3,
+      "max_features": "sqrt",
+      "min_samples_leaf": 3,
+      "n_estimators": 250,
+      "best_CV_AUC": 0.9768,
+      "default_CV_AUC": 0.9621
+    },
+    {
+      "Model": "Digital Card Users",
+      "max_depth": 3,
+      "max_features": "sqrt",
+      "min_samples_leaf": 3,
+      "n_estimators": 100,
+      "best_CV_AUC": 1.0,
+      "default_CV_AUC": 0.9833
+    },
+    {
+      "Model": "Global",
+      "max_depth": 3,
+      "max_features": "sqrt",
+      "min_samples_leaf": 3,
+      "n_estimators": 250,
+      "best_CV_AUC": 0.9956,
+      "default_CV_AUC": 0.9929
+    }
+  ],
+  "validation_curve": {
+    "Bank-Transfer Regulars": {
+      "depths": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        12
+      ],
+      "train": [
+        0.9941279336593395,
+        0.9988748041589517,
+        0.9988748041589517,
+        0.9998116760828626,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "val": [
+        0.9866666666666667,
+        0.9674712643678163,
+        0.9610344827586207,
+        0.9677011494252874,
+        0.9677011494252874,
+        0.9677011494252874,
+        0.9677011494252874
+      ]
+    },
+    "Electronic-Check Payers": {
+      "depths": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        12
+      ],
+      "train": [
+        0.9985837438423644,
+        0.9995238095238095,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "val": [
+        0.9896551724137931,
+        0.9913793103448276,
+        0.9896551724137931,
+        0.993103448275862,
+        0.993103448275862,
+        0.9887931034482758,
+        0.9887931034482758
+      ]
+    },
+    "Paper-Billed Card Users": {
+      "depths": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        12
+      ],
+      "train": [
+        0.993813938618926,
+        0.9981884057971016,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "val": [
+        0.9003267973856209,
+        0.8905228758169935,
+        0.9424836601307189,
+        0.9473856209150326,
+        0.9415032679738562,
+        0.9415032679738562,
+        0.9415032679738562
+      ]
+    },
+    "Digital Card Users": {
+      "depths": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        12
+      ],
+      "train": [
+        0.9979981634527089,
+        0.9996694214876033,
+        0.9996694214876033,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "val": [
+        0.9869047619047618,
+        0.9773809523809524,
+        0.980952380952381,
+        0.9726190476190476,
+        0.9690476190476189,
+        0.9690476190476189,
+        0.9690476190476189
+      ]
+    },
+    "Global": {
+      "depths": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        12
+      ],
+      "train": [
+        0.995567573528047,
+        0.9961430096268726,
+        0.9973130878959353,
+        0.9980963335054692,
+        0.9999340388357499,
+        1.0,
+        1.0
+      ],
+      "val": [
+        0.9961040744523892,
+        0.994398025195778,
+        0.995286914084667,
+        0.9951758029735558,
+        0.9934876858472365,
+        0.9937099080694587,
+        0.9932833957553058
+      ]
+    }
+  },
+  "nested_choices": [
+    {
+      "Model": "Bank-Transfer Regulars",
+      "max_depth": {
+        "6.0": 9,
+        "3.0": 4,
+        "None": 2
+      },
+      "min_samples_leaf": {
+        "3": 10,
+        "1": 5
+      },
+      "n_estimators": {
+        "100": 9,
+        "250": 6
+      }
+    },
+    {
+      "Model": "Digital Card Users",
+      "max_depth": {
+        "3.0": 11,
+        "6.0": 4
+      },
+      "min_samples_leaf": {
+        "3": 8,
+        "1": 7
+      },
+      "n_estimators": {
+        "250": 9,
+        "100": 6
+      }
+    },
+    {
+      "Model": "Electronic-Check Payers",
+      "max_depth": {
+        "3.0": 8,
+        "6.0": 7
+      },
+      "min_samples_leaf": {
+        "3": 9,
+        "1": 6
+      },
+      "n_estimators": {
+        "250": 9,
+        "100": 6
+      }
+    },
+    {
+      "Model": "Global",
+      "max_depth": {
+        "3.0": 8,
+        "6.0": 4,
+        "None": 3
+      },
+      "min_samples_leaf": {
+        "1": 8,
+        "3": 7
+      },
+      "n_estimators": {
+        "250": 9,
+        "100": 6
+      }
+    },
+    {
+      "Model": "Paper-Billed Card Users",
+      "max_depth": {
+        "6.0": 9,
+        "3.0": 6
+      },
+      "min_samples_leaf": {
+        "1": 8,
+        "3": 7
+      },
+      "n_estimators": {
+        "250": 10,
+        "100": 5
+      }
+    }
+  ],
+  "tuning_effect": [
+    {
+      "Segment": "Electronic-Check Payers",
+      "roc_auc": -0.0004,
+      "f1": 0.1474,
+      "recall": 0.2593,
+      "precision": -0.0333
+    },
+    {
+      "Segment": "Bank-Transfer Regulars",
+      "roc_auc": -0.0098,
+      "f1": 0.0234,
+      "recall": 0.0606,
+      "precision": -0.0622
+    },
+    {
+      "Segment": "Paper-Billed Card Users",
+      "roc_auc": -0.0068,
+      "f1": -0.0274,
+      "recall": 0.1,
+      "precision": -0.2389
+    },
+    {
+      "Segment": "Digital Card Users",
+      "roc_auc": 0.0025,
+      "f1": 0.0304,
+      "recall": 0.0476,
+      "precision": 0.0085
+    },
+    {
+      "Segment": "All customers",
+      "roc_auc": -0.0057,
+      "f1": 0.0544,
+      "recall": 0.1321,
+      "precision": -0.0719
+    }
+  ],
+  "permutation_importance": [
+    {
+      "Bank-Transfer Regulars": 0.36846,
+      "Electronic-Check Payers": 0.46851,
+      "Paper-Billed Card Users": 0.40987,
+      "Digital Card Users": 0.37077,
+      "Global": 0.35942
+    },
+    {
+      "Bank-Transfer Regulars": -0.00283,
+      "Electronic-Check Payers": 0.00874,
+      "Paper-Billed Card Users": 0.01392,
+      "Digital Card Users": 0.02894,
+      "Global": 0.00891
+    },
+    {
+      "Bank-Transfer Regulars": 0.00409,
+      "Electronic-Check Payers": 0.01241,
+      "Paper-Billed Card Users": 0.02007,
+      "Digital Card Users": 0.01238,
+      "Global": 0.0061
+    },
+    {
+      "Bank-Transfer Regulars": -0.00678,
+      "Electronic-Check Payers": 0.00103,
+      "Paper-Billed Card Users": 0.00817,
+      "Digital Card Users": 0.01095,
+      "Global": 0.00471
+    },
+    {
+      "Bank-Transfer Regulars": 0.00046,
+      "Electronic-Check Payers": 0.00172,
+      "Paper-Billed Card Users": 0.01052,
+      "Digital Card Users": 0.0019,
+      "Global": 0.0002
+    },
+    {
+      "Bank-Transfer Regulars": -0.00046,
+      "Electronic-Check Payers": 0.00414,
+      "Paper-Billed Card Users": 0.00118,
+      "Digital Card Users": 0.00619,
+      "Global": 0.00095
+    },
+    {
+      "Bank-Transfer Regulars": 0.0,
+      "Electronic-Check Payers": 0.00138,
+      "Paper-Billed Card Users": 0.0,
+      "Digital Card Users": 0.0,
+      "Global": 0.00021
+    },
+    {
+      "Bank-Transfer Regulars": -0.00046,
+      "Electronic-Check Payers": 0.00172,
+      "Paper-Billed Card Users": 0.0,
+      "Digital Card Users": 0.0,
+      "Global": 0.00021
+    },
+    {
+      "Bank-Transfer Regulars": 0.0,
+      "Electronic-Check Payers": 0.0,
+      "Paper-Billed Card Users": 0.0,
+      "Digital Card Users": 0.0,
+      "Global": 0.00046
+    },
+    {
+      "Bank-Transfer Regulars": 0.0,
+      "Electronic-Check Payers": 0.0,
+      "Paper-Billed Card Users": 0.0,
+      "Digital Card Users": 0.0,
+      "Global": 0.00039
+    },
+    {
+      "Bank-Transfer Regulars": 0.0,
+      "Electronic-Check Payers": 0.0,
+      "Paper-Billed Card Users": 0.0,
+      "Digital Card Users": 0.0,
+      "Global": -0.00018
+    }
+  ],
+  "impact": [
+    {
+      "Segment": "Electronic-Check Payers",
+      "Strategy": "Contact everyone (no model)",
+      "customers": 163,
+      "churners": 18,
+      "flagged": 163.0,
+      "true_churners_flagged": 18.0,
+      "cost": 19143.0,
+      "revenue_saved": 8910.0,
+      "net_benefit": -10233.0,
+      "roi": -0.53
+    },
+    {
+      "Segment": "Electronic-Check Payers",
+      "Strategy": "Global RF (tuned)",
+      "customers": 163,
+      "churners": 18,
+      "flagged": 19.0,
+      "true_churners_flagged": 16.67,
+      "cost": 2556.67,
+      "revenue_saved": 8148.0,
+      "net_benefit": 5591.33,
+      "roi": 2.19
+    },
+    {
+      "Segment": "Electronic-Check Payers",
+      "Strategy": "Segment RF (tuned)",
+      "customers": 163,
+      "churners": 18,
+      "flagged": 17.0,
+      "true_churners_flagged": 15.33,
+      "cost": 2319.0,
+      "revenue_saved": 7586.4,
+      "net_benefit": 5267.4,
+      "roi": 2.28
+    },
+    {
+      "Segment": "Bank-Transfer Regulars",
+      "Strategy": "Contact everyone (no model)",
+      "customers": 159,
+      "churners": 11,
+      "flagged": 159.0,
+      "true_churners_flagged": 11.0,
+      "cost": 18252.0,
+      "revenue_saved": 5342.4,
+      "net_benefit": -12909.6,
+      "roi": -0.71
+    },
+    {
+      "Segment": "Bank-Transfer Regulars",
+      "Strategy": "Global RF (tuned)",
+      "customers": 159,
+      "churners": 11,
+      "flagged": 11.67,
+      "true_churners_flagged": 8.33,
+      "cost": 1652.67,
+      "revenue_saved": 4140.0,
+      "net_benefit": 2487.33,
+      "roi": 1.5
+    },
+    {
+      "Segment": "Bank-Transfer Regulars",
+      "Strategy": "Segment RF (tuned)",
+      "customers": 159,
+      "churners": 11,
+      "flagged": 8.0,
+      "true_churners_flagged": 6.67,
+      "cost": 1151.33,
+      "revenue_saved": 3616.8,
+      "net_benefit": 2465.47,
+      "roi": 2.16
+    },
+    {
+      "Segment": "Paper-Billed Card Users",
+      "Strategy": "Contact everyone (no model)",
+      "customers": 96,
+      "churners": 10,
+      "flagged": 96.0,
+      "true_churners_flagged": 10.0,
+      "cost": 10499.0,
+      "revenue_saved": 4626.0,
+      "net_benefit": -5873.0,
+      "roi": -0.56
+    },
+    {
+      "Segment": "Paper-Billed Card Users",
+      "Strategy": "Global RF (tuned)",
+      "customers": 96,
+      "churners": 10,
+      "flagged": 12.33,
+      "true_churners_flagged": 9.33,
+      "cost": 1630.0,
+      "revenue_saved": 4374.0,
+      "net_benefit": 2744.0,
+      "roi": 1.68
+    },
+    {
+      "Segment": "Paper-Billed Card Users",
+      "Strategy": "Segment RF (tuned)",
+      "customers": 96,
+      "churners": 10,
+      "flagged": 10.0,
+      "true_churners_flagged": 6.33,
+      "cost": 1320.0,
+      "revenue_saved": 3224.4,
+      "net_benefit": 1904.4,
+      "roi": 1.45
+    },
+    {
+      "Segment": "Digital Card Users",
+      "Strategy": "Contact everyone (no model)",
+      "customers": 82,
+      "churners": 14,
+      "flagged": 82.0,
+      "true_churners_flagged": 14.0,
+      "cost": 8924.0,
+      "revenue_saved": 5882.4,
+      "net_benefit": -3041.6,
+      "roi": -0.34
+    },
+    {
+      "Segment": "Digital Card Users",
+      "Strategy": "Global RF (tuned)",
+      "customers": 82,
+      "churners": 14,
+      "flagged": 15.33,
+      "true_churners_flagged": 12.67,
+      "cost": 1780.67,
+      "revenue_saved": 5316.0,
+      "net_benefit": 3535.33,
+      "roi": 1.99
+    },
+    {
+      "Segment": "Digital Card Users",
+      "Strategy": "Segment RF (tuned)",
+      "customers": 82,
+      "churners": 14,
+      "flagged": 13.0,
+      "true_churners_flagged": 11.0,
+      "cost": 1486.0,
+      "revenue_saved": 4406.4,
+      "net_benefit": 2920.4,
+      "roi": 1.97
+    },
+    {
+      "Segment": "All customers",
+      "Strategy": "Contact everyone (no model)",
+      "customers": 500,
+      "churners": 53,
+      "flagged": 500.0,
+      "true_churners_flagged": 53.0,
+      "cost": 56818.0,
+      "revenue_saved": 24760.8,
+      "net_benefit": -32057.2,
+      "roi": -0.56
+    },
+    {
+      "Segment": "All customers",
+      "Strategy": "Global RF (tuned)",
+      "customers": 500,
+      "churners": 53,
+      "flagged": 58.33,
+      "true_churners_flagged": 47.0,
+      "cost": 7620.0,
+      "revenue_saved": 21978.0,
+      "net_benefit": 14358.0,
+      "roi": 1.89
+    },
+    {
+      "Segment": "All customers",
+      "Strategy": "Segment RF (tuned)",
+      "customers": 500,
+      "churners": 53,
+      "flagged": 48.0,
+      "true_churners_flagged": 39.33,
+      "cost": 6276.33,
+      "revenue_saved": 18834.0,
+      "net_benefit": 12557.67,
+      "roi": 2.0
+    }
+  ],
+  "impact_assumptions": {
+    "save_rate": 0.3,
+    "incentive_months": 1.0,
+    "horizon_months": 12
+  },
+  "sensitivity": [
+    {
+      "save_rate": 0.1,
+      "net_benefit": -294.0,
+      "cost": 7620.0,
+      "roi": -0.038
+    },
+    {
+      "save_rate": 0.2,
+      "net_benefit": 7032.0,
+      "cost": 7620.0,
+      "roi": 0.924
+    },
+    {
+      "save_rate": 0.3,
+      "net_benefit": 14358.0,
+      "cost": 7620.0,
+      "roi": 1.886
+    },
+    {
+      "save_rate": 0.4,
+      "net_benefit": 21684.0,
+      "cost": 7620.0,
+      "roi": 2.847
+    },
+    {
+      "save_rate": 0.5,
+      "net_benefit": 29010.0,
+      "cost": 7620.0,
+      "roi": 3.809
+    }
+  ],
+  "risk_tiers": [
+    {
+      "Segment": "Bank-Transfer Regulars",
+      "Low": 137,
+      "Medium": 13,
+      "High": 9
+    },
+    {
+      "Segment": "Digital Card Users",
+      "Low": 59,
+      "Medium": 9,
+      "High": 14
+    },
+    {
+      "Segment": "Electronic-Check Payers",
+      "Low": 136,
+      "Medium": 11,
+      "High": 16
+    },
+    {
+      "Segment": "Paper-Billed Card Users",
+      "Low": 76,
+      "Medium": 11,
+      "High": 9
+    }
+  ],
+  "best_model_overall": "Global RF (tuned)"
+}
