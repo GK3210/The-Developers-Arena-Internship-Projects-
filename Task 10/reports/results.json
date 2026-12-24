@@ -1,0 +1,1062 @@
+{
+  "n_rows": 500,
+  "n_cols": 9,
+  "n_churned": 53,
+  "churn_rate": 0.106,
+  "missing": 0,
+  "duplicates": 0,
+  "contract_counts": {
+    "One year": 186,
+    "Month-to-month": 170,
+    "Two year": 144
+  },
+  "payment_counts": {
+    "Credit Card": 178,
+    "Electronic Check": 163,
+    "Bank Transfer": 159
+  },
+  "paperless_counts": {
+    "No": 257,
+    "Yes": 243
+  },
+  "senior_counts": {
+    "0": 251,
+    "1": 249
+  },
+  "cat_rates": {
+    "Contract": [
+      {
+        "Contract": "Month-to-month",
+        "mean": 0.20588235294117646,
+        "sum": 35,
+        "count": 170
+      },
+      {
+        "Contract": "One year",
+        "mean": 0.043010752688172046,
+        "sum": 8,
+        "count": 186
+      },
+      {
+        "Contract": "Two year",
+        "mean": 0.06944444444444445,
+        "sum": 10,
+        "count": 144
+      }
+    ],
+    "PaymentMethod": [
+      {
+        "PaymentMethod": "Bank Transfer",
+        "mean": 0.06918238993710692,
+        "sum": 11,
+        "count": 159
+      },
+      {
+        "PaymentMethod": "Credit Card",
+        "mean": 0.1348314606741573,
+        "sum": 24,
+        "count": 178
+      },
+      {
+        "PaymentMethod": "Electronic Check",
+        "mean": 0.11042944785276074,
+        "sum": 18,
+        "count": 163
+      }
+    ],
+    "PaperlessBilling": [
+      {
+        "PaperlessBilling": "No",
+        "mean": 0.10116731517509728,
+        "sum": 26,
+        "count": 257
+      },
+      {
+        "PaperlessBilling": "Yes",
+        "mean": 0.1111111111111111,
+        "sum": 27,
+        "count": 243
+      }
+    ],
+    "SeniorCitizen": [
+      {
+        "SeniorCitizen": 0,
+        "mean": 0.11155378486055777,
+        "sum": 28,
+        "count": 251
+      },
+      {
+        "SeniorCitizen": 1,
+        "mean": 0.10040160642570281,
+        "sum": 25,
+        "count": 249
+      }
+    ]
+  },
+  "totalcharges_consistent": 0.064,
+  "max_churn_tenure": 11,
+  "n_train": 400,
+  "n_test": 100,
+  "train_churners": 42,
+  "test_churners": 11,
+  "encoding_tables": {
+    "label": [
+      {
+        "PaymentMethod": "Bank Transfer",
+        "label_code": 0
+      },
+      {
+        "PaymentMethod": "Credit Card",
+        "label_code": 1
+      },
+      {
+        "PaymentMethod": "Electronic Check",
+        "label_code": 2
+      }
+    ],
+    "ordinal": [
+      {
+        "Contract": "Month-to-month",
+        "ordinal_code": 0
+      },
+      {
+        "Contract": "One year",
+        "ordinal_code": 1
+      },
+      {
+        "Contract": "Two year",
+        "ordinal_code": 2
+      }
+    ]
+  },
+  "encoding_cv": [
+    {
+      "Encoding": "Ordinal (explicit order)",
+      "Model": "Logistic regression",
+      "CV_AUC": 0.7042563249869589,
+      "SD": 0.105321391947812
+    },
+    {
+      "Encoding": "Ordinal (explicit order)",
+      "Model": "Decision tree (depth 3)",
+      "CV_AUC": 0.6721089267083985,
+      "SD": 0.07927977906961109
+    },
+    {
+      "Encoding": "Label (arbitrary codes)",
+      "Model": "Logistic regression",
+      "CV_AUC": 0.5988067292644758,
+      "SD": 0.10114614829735205
+    },
+    {
+      "Encoding": "Label (arbitrary codes)",
+      "Model": "Decision tree (depth 3)",
+      "CV_AUC": 0.6931533646322379,
+      "SD": 0.09351619233861784
+    },
+    {
+      "Encoding": "One-hot",
+      "Model": "Logistic regression",
+      "CV_AUC": 0.7469173839332292,
+      "SD": 0.09401753005773356
+    },
+    {
+      "Encoding": "One-hot",
+      "Model": "Decision tree (depth 3)",
+      "CV_AUC": 0.6721089267083985,
+      "SD": 0.07927977906961109
+    },
+    {
+      "Encoding": "Frequency",
+      "Model": "Logistic regression",
+      "CV_AUC": 0.6050534689619198,
+      "SD": 0.09463345030857749
+    },
+    {
+      "Encoding": "Frequency",
+      "Model": "Decision tree (depth 3)",
+      "CV_AUC": 0.6929447052686489,
+      "SD": 0.09352442682041727
+    },
+    {
+      "Encoding": "Target (cross-fitted)",
+      "Model": "Logistic regression",
+      "CV_AUC": 0.7097287428273343,
+      "SD": 0.11656943024338705
+    },
+    {
+      "Encoding": "Target (cross-fitted)",
+      "Model": "Decision tree (depth 3)",
+      "CV_AUC": 0.6864615936358894,
+      "SD": 0.09407771344024443
+    }
+  ],
+  "scaling_stats": [
+    {
+      "feature": "MonthlyCharges",
+      "scaler": "none (raw)",
+      "min": 20.0,
+      "max": 199.0,
+      "mean": 113.4925,
+      "std": 52.3526
+    },
+    {
+      "feature": "MonthlyCharges",
+      "scaler": "Min-Max",
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.5223,
+      "std": 0.2921
+    },
+    {
+      "feature": "MonthlyCharges",
+      "scaler": "Standard",
+      "min": -1.7881,
+      "max": 1.6353,
+      "mean": -0.0,
+      "std": 1.0
+    },
+    {
+      "feature": "MonthlyCharges",
+      "scaler": "Robust",
+      "min": -1.0383,
+      "max": 0.918,
+      "mean": -0.0165,
+      "std": 0.5714
+    },
+    {
+      "feature": "TotalCharges",
+      "scaler": "none (raw)",
+      "min": 159.0,
+      "max": 7992.0,
+      "mean": 4267.43,
+      "std": 2255.0754
+    },
+    {
+      "feature": "TotalCharges",
+      "scaler": "Min-Max",
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.5245,
+      "std": 0.2875
+    },
+    {
+      "feature": "TotalCharges",
+      "scaler": "Standard",
+      "min": -1.8241,
+      "max": 1.6537,
+      "mean": -0.0,
+      "std": 1.0
+    },
+    {
+      "feature": "TotalCharges",
+      "scaler": "Robust",
+      "min": -1.0196,
+      "max": 0.9298,
+      "mean": 0.0028,
+      "std": 0.5605
+    },
+    {
+      "feature": "ChargePerTenureMonth",
+      "scaler": "none (raw)",
+      "min": 0.3134,
+      "max": 188.0,
+      "mean": 8.6534,
+      "std": 20.2791
+    },
+    {
+      "feature": "ChargePerTenureMonth",
+      "scaler": "Min-Max",
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.0444,
+      "std": 0.1079
+    },
+    {
+      "feature": "ChargePerTenureMonth",
+      "scaler": "Standard",
+      "min": -0.4118,
+      "max": 8.855,
+      "mean": -0.0,
+      "std": 1.0
+    },
+    {
+      "feature": "ChargePerTenureMonth",
+      "scaler": "Robust",
+      "min": -0.6162,
+      "max": 42.0857,
+      "mean": 1.2813,
+      "std": 4.6081
+    }
+  ],
+  "scaler_model_cv": {
+    "Logistic regression": {
+      "none": 0.9877,
+      "minmax": 0.9916,
+      "standard": 0.9907,
+      "robust": 0.9908
+    },
+    "KNN (k=15)": {
+      "none": 0.8877,
+      "minmax": 0.993,
+      "standard": 0.9811,
+      "robust": 0.9865
+    },
+    "SVM (RBF)": {
+      "none": 0.9142,
+      "minmax": 0.9858,
+      "standard": 0.9846,
+      "robust": 0.9849
+    },
+    "Random forest": {
+      "none": 0.9913,
+      "minmax": 0.9914,
+      "standard": 0.9913,
+      "robust": 0.9915
+    }
+  },
+  "outlier_table": [
+    {
+      "feature": "Tenure",
+      "origin": "raw",
+      "skew": -0.0993,
+      "IQR_outliers": 0,
+      "Z>3_outliers": 0,
+      "churn_rate_in_IQR_outliers": NaN
+    },
+    {
+      "feature": "MonthlyCharges",
+      "origin": "raw",
+      "skew": -0.0863,
+      "IQR_outliers": 0,
+      "Z>3_outliers": 0,
+      "churn_rate_in_IQR_outliers": NaN
+    },
+    {
+      "feature": "TotalCharges",
+      "origin": "raw",
+      "skew": -0.0398,
+      "IQR_outliers": 0,
+      "Z>3_outliers": 0,
+      "churn_rate_in_IQR_outliers": NaN
+    },
+    {
+      "feature": "EstimatedLifetimeValue",
+      "origin": "engineered",
+      "skew": 0.8076,
+      "IQR_outliers": 2,
+      "Z>3_outliers": 0,
+      "churn_rate_in_IQR_outliers": 0.0
+    },
+    {
+      "feature": "PaymentEfficiency",
+      "origin": "engineered",
+      "skew": 6.0042,
+      "IQR_outliers": 54,
+      "Z>3_outliers": 9,
+      "churn_rate_in_IQR_outliers": 0.463
+    },
+    {
+      "feature": "BillingGap",
+      "origin": "engineered",
+      "skew": -0.5237,
+      "IQR_outliers": 8,
+      "Z>3_outliers": 1,
+      "churn_rate_in_IQR_outliers": 0.0
+    },
+    {
+      "feature": "ChargePerTenureMonth",
+      "origin": "engineered",
+      "skew": 6.1061,
+      "IQR_outliers": 52,
+      "Z>3_outliers": 8,
+      "churn_rate_in_IQR_outliers": 0.6731
+    },
+    {
+      "feature": "AvgMonthlySpend",
+      "origin": "engineered",
+      "skew": 6.336,
+      "IQR_outliers": 49,
+      "Z>3_outliers": 10,
+      "churn_rate_in_IQR_outliers": 0.5918
+    },
+    {
+      "feature": "LogTotalCharges",
+      "origin": "engineered",
+      "skew": -1.4418,
+      "IQR_outliers": 14,
+      "Z>3_outliers": 8,
+      "churn_rate_in_IQR_outliers": 0.1429
+    }
+  ],
+  "injected": {
+    "iqr": 5,
+    "z": 5
+  },
+  "outlier_story": {
+    "n_outliers": 52,
+    "pct_rows": 0.13,
+    "churn_in": 0.6730769230769231,
+    "churn_out": 0.020114942528735632,
+    "share_of_all_churners": 0.8333333333333334,
+    "median_tenure_in": 4.5,
+    "median_tenure_out": 42.0
+  },
+  "row_removal": {
+    "auc": 0.8667106807511736,
+    "rows_removed": 0.24656250000000002,
+    "churners_removed": 0.9672905525846703
+  },
+  "outlier_strategies": {
+    "Do nothing": 0.9888,
+    "Cap at IQR fences (1.5)": 0.9907,
+    "Cap at mean +/- 3 SD (Z-score)": 0.9902,
+    "Remove outlier rows (drops 25% of rows, 97% of churners)": 0.8667
+  },
+  "log_skew": {
+    "PaymentEfficiency": {
+      "raw_skew": 6.004,
+      "log1p_skew": 1.609
+    },
+    "ChargePerTenureMonth": {
+      "raw_skew": 6.106,
+      "log1p_skew": 1.369
+    },
+    "AvgMonthlySpend": {
+      "raw_skew": 6.336,
+      "log1p_skew": 0.33
+    }
+  },
+  "fe_catalog": [
+    {
+      "name": "EstimatedLifetimeValue",
+      "family": "Combination",
+      "formula": "Tenure x MonthlyCharges",
+      "why": "Customer Lifetime Value proxy: revenue the customer should have generated so far."
+    },
+    {
+      "name": "PaymentEfficiency",
+      "family": "Ratio",
+      "formula": "TotalCharges / (Tenure x MonthlyCharges)",
+      "why": "Billed amount relative to what the plan implies; flags billing irregularities (note: TotalCharges is unreliable in this dataset)."
+    },
+    {
+      "name": "AvgMonthlySpend",
+      "family": "Ratio",
+      "formula": "TotalCharges / Tenure",
+      "why": "Average amount actually paid per month of tenure."
+    },
+    {
+      "name": "BillingGap",
+      "family": "Difference",
+      "formula": "TotalCharges - Tenure x MonthlyCharges",
+      "why": "Absolute under- or over-billing in currency units."
+    },
+    {
+      "name": "ChargePerTenureMonth",
+      "family": "Ratio",
+      "formula": "MonthlyCharges / Tenure",
+      "why": "Bill intensity relative to relationship length: high for new customers on expensive plans."
+    },
+    {
+      "name": "LogTotalCharges",
+      "family": "Transformation",
+      "formula": "log(1 + TotalCharges)",
+      "why": "Reduces skew of the cumulative amount."
+    },
+    {
+      "name": "IsNewCustomer",
+      "family": "Flag",
+      "formula": "Tenure <= 12",
+      "why": "First-year customers are the high-risk group."
+    },
+    {
+      "name": "TenureGroup",
+      "family": "Binning",
+      "formula": "0-12 / 13-24 / 25-48 / 49+ months",
+      "why": "Lifecycle stage; captures non-linear tenure effects."
+    },
+    {
+      "name": "IsHighCharge",
+      "family": "Flag",
+      "formula": "MonthlyCharges > 75th percentile of training data",
+      "why": "High-bill customers; threshold learned on training data only."
+    },
+    {
+      "name": "IsAutoPay",
+      "family": "Flag",
+      "formula": "PaymentMethod in {Credit Card, Bank Transfer}",
+      "why": "Automatic payment vs manual electronic cheque."
+    },
+    {
+      "name": "SeniorMonthToMonth",
+      "family": "Interaction",
+      "formula": "SeniorCitizen x (Contract == Month-to-month)",
+      "why": "Senior customers without a commitment."
+    },
+    {
+      "name": "NewMonthToMonth",
+      "family": "Interaction",
+      "formula": "IsNewCustomer x (Contract == Month-to-month)",
+      "why": "New customer with no commitment: the strongest risk pocket seen in exploration."
+    }
+  ],
+  "flag_rates": {
+    "IsNewCustomer": {
+      "rate when 0": 0.0,
+      "rate when 1": 0.6364,
+      "customers with 1": 66.0
+    },
+    "IsHighCharge": {
+      "rate when 0": 0.0997,
+      "rate when 1": 0.1212,
+      "customers with 1": 99.0
+    },
+    "IsAutoPay": {
+      "rate when 0": 0.1168,
+      "rate when 1": 0.0989,
+      "customers with 1": 263.0
+    },
+    "SeniorMonthToMonth": {
+      "rate when 0": 0.0876,
+      "rate when 1": 0.1884,
+      "customers with 1": 69.0
+    },
+    "NewMonthToMonth": {
+      "rate when 0": 0.035,
+      "rate when 1": 1.0,
+      "customers with 1": 29.0
+    }
+  },
+  "fe_gain": {
+    "base_auc": 0.9806452138758477,
+    "gains": {
+      "TenureGroup": 0.01108,
+      "IsNewCustomer": 0.01063,
+      "NewMonthToMonth": 0.00706,
+      "ChargePerTenureMonth": 0.00101,
+      "IsHighCharge": 0.0008,
+      "EstimatedLifetimeValue": 0.00039,
+      "IsAutoPay": 0.00022,
+      "BillingGap": -0.00023,
+      "SeniorMonthToMonth": -0.00057,
+      "LogTotalCharges": -0.00065,
+      "PaymentEfficiency": -0.00291,
+      "AvgMonthlySpend": -0.00353
+    },
+    "all_auc": 0.9907912754303599
+  },
+  "high_corr_pairs": [
+    [
+      "Tenure",
+      "TenureGroup",
+      0.949
+    ],
+    [
+      "TotalCharges",
+      "LogTotalCharges",
+      0.944
+    ],
+    [
+      "PaymentMethod_Electronic Check",
+      "IsAutoPay",
+      -1.0
+    ]
+  ],
+  "target_corr": {
+    "NewMonthToMonth": 0.8163,
+    "IsNewCustomer": 0.7705,
+    "ChargePerTenureMonth": 0.6402,
+    "TenureGroup": -0.6005,
+    "AvgMonthlySpend": 0.556,
+    "Tenure": -0.5134,
+    "PaymentEfficiency": 0.4387,
+    "EstimatedLifetimeValue": -0.3677,
+    "BillingGap": 0.2854,
+    "Contract_Month-to-month": 0.2626,
+    "Contract_One year": -0.1796,
+    "SeniorMonthToMonth": 0.1242,
+    "MonthlyCharges": 0.1081,
+    "PaymentMethod_Bank Transfer": -0.0885,
+    "Contract_Two year": -0.0802,
+    "PaymentMethod_Credit Card": 0.0583,
+    "SeniorCitizen": -0.036,
+    "LogTotalCharges": -0.0343,
+    "IsHighCharge": 0.0303,
+    "IsAutoPay": -0.0278,
+    "PaymentMethod_Electronic Check": 0.0278,
+    "TotalCharges": -0.016,
+    "PaperlessBilling": 0.0077
+  },
+  "selection_ranks": {
+    "TenureGroup": {
+      "abs_corr": 4.0,
+      "ANOVA_F": 4.0,
+      "mutual_info": 3.0,
+      "RF_importance": 1.0,
+      "L1_abs_coef": 1.0,
+      "RFE_rank": 1,
+      "mean_rank": 2.33
+    },
+    "IsNewCustomer": {
+      "abs_corr": 2.0,
+      "ANOVA_F": 2.0,
+      "mutual_info": 1.0,
+      "RF_importance": 3.0,
+      "L1_abs_coef": 6.0,
+      "RFE_rank": 1,
+      "mean_rank": 2.5
+    },
+    "NewMonthToMonth": {
+      "abs_corr": 1.0,
+      "ANOVA_F": 1.0,
+      "mutual_info": 4.0,
+      "RF_importance": 7.0,
+      "L1_abs_coef": 2.0,
+      "RFE_rank": 1,
+      "mean_rank": 2.67
+    },
+    "ChargePerTenureMonth": {
+      "abs_corr": 3.0,
+      "ANOVA_F": 3.0,
+      "mutual_info": 5.0,
+      "RF_importance": 4.0,
+      "L1_abs_coef": 3.0,
+      "RFE_rank": 1,
+      "mean_rank": 3.17
+    },
+    "Tenure": {
+      "abs_corr": 6.0,
+      "ANOVA_F": 6.0,
+      "mutual_info": 2.0,
+      "RF_importance": 2.0,
+      "L1_abs_coef": 6.0,
+      "RFE_rank": 8,
+      "mean_rank": 5.0
+    },
+    "EstimatedLifetimeValue": {
+      "abs_corr": 8.0,
+      "ANOVA_F": 8.0,
+      "mutual_info": 6.0,
+      "RF_importance": 5.0,
+      "L1_abs_coef": 6.0,
+      "RFE_rank": 3,
+      "mean_rank": 6.0
+    },
+    "AvgMonthlySpend": {
+      "abs_corr": 5.0,
+      "ANOVA_F": 5.0,
+      "mutual_info": 7.0,
+      "RF_importance": 6.0,
+      "L1_abs_coef": 6.0,
+      "RFE_rank": 13,
+      "mean_rank": 7.0
+    },
+    "BillingGap": {
+      "abs_corr": 9.0,
+      "ANOVA_F": 9.0,
+      "mutual_info": 9.0,
+      "RF_importance": 9.0,
+      "L1_abs_coef": 6.0,
+      "RFE_rank": 5,
+      "mean_rank": 7.83
+    },
+    "Contract_Month-to-month": {
+      "abs_corr": 10.0,
+      "ANOVA_F": 10.0,
+      "mutual_info": 10.0,
+      "RF_importance": 11.0,
+      "L1_abs_coef": 6.0,
+      "RFE_rank": 1,
+      "mean_rank": 8.0
+    },
+    "PaymentEfficiency": {
+      "abs_corr": 7.0,
+      "ANOVA_F": 7.0,
+      "mutual_info": 8.0,
+      "RF_importance": 8.0,
+      "L1_abs_coef": 6.0,
+      "RFE_rank": 14,
+      "mean_rank": 8.33
+    },
+    "Contract_One year": {
+      "abs_corr": 11.0,
+      "ANOVA_F": 11.0,
+      "mutual_info": 11.0,
+      "RF_importance": 14.0,
+      "L1_abs_coef": 4.0,
+      "RFE_rank": 1,
+      "mean_rank": 8.67
+    },
+    "MonthlyCharges": {
+      "abs_corr": 13.0,
+      "ANOVA_F": 13.0,
+      "mutual_info": 13.0,
+      "RF_importance": 10.0,
+      "L1_abs_coef": 5.0,
+      "RFE_rank": 1,
+      "mean_rank": 9.17
+    },
+    "PaymentMethod_Bank Transfer": {
+      "abs_corr": 14.0,
+      "ANOVA_F": 14.0,
+      "mutual_info": 16.0,
+      "RF_importance": 17.0,
+      "L1_abs_coef": 6.0,
+      "RFE_rank": 1,
+      "mean_rank": 11.33
+    },
+    "Contract_Two year": {
+      "abs_corr": 15.0,
+      "ANOVA_F": 15.0,
+      "mutual_info": 12.0,
+      "RF_importance": 15.0,
+      "L1_abs_coef": 6.0,
+      "RFE_rank": 16,
+      "mean_rank": 13.17
+    },
+    "IsHighCharge": {
+      "abs_corr": 19.0,
+      "ANOVA_F": 19.0,
+      "mutual_info": 16.0,
+      "RF_importance": 18.0,
+      "L1_abs_coef": 6.0,
+      "RFE_rank": 2,
+      "mean_rank": 13.33
+    },
+    "SeniorCitizen": {
+      "abs_corr": 17.0,
+      "ANOVA_F": 17.0,
+      "mutual_info": 16.0,
+      "RF_importance": 19.0,
+      "L1_abs_coef": 6.0,
+      "RFE_rank": 6,
+      "mean_rank": 13.5
+    },
+    "LogTotalCharges": {
+      "abs_corr": 18.0,
+      "ANOVA_F": 18.0,
+      "mutual_info": 16.0,
+      "RF_importance": 13.0,
+      "L1_abs_coef": 6.0,
+      "RFE_rank": 11,
+      "mean_rank": 13.67
+    },
+    "SeniorMonthToMonth": {
+      "abs_corr": 12.0,
+      "ANOVA_F": 12.0,
+      "mutual_info": 14.0,
+      "RF_importance": 23.0,
+      "L1_abs_coef": 6.0,
+      "RFE_rank": 15,
+      "mean_rank": 13.67
+    },
+    "PaymentMethod_Credit Card": {
+      "abs_corr": 16.0,
+      "ANOVA_F": 16.0,
+      "mutual_info": 16.0,
+      "RF_importance": 21.0,
+      "L1_abs_coef": 6.0,
+      "RFE_rank": 10,
+      "mean_rank": 14.17
+    },
+    "PaperlessBilling": {
+      "abs_corr": 23.0,
+      "ANOVA_F": 23.0,
+      "mutual_info": 15.0,
+      "RF_importance": 16.0,
+      "L1_abs_coef": 6.0,
+      "RFE_rank": 4,
+      "mean_rank": 14.5
+    },
+    "TotalCharges": {
+      "abs_corr": 22.0,
+      "ANOVA_F": 22.0,
+      "mutual_info": 16.0,
+      "RF_importance": 12.0,
+      "L1_abs_coef": 6.0,
+      "RFE_rank": 12,
+      "mean_rank": 15.0
+    },
+    "PaymentMethod_Electronic Check": {
+      "abs_corr": 20.0,
+      "ANOVA_F": 20.0,
+      "mutual_info": 16.0,
+      "RF_importance": 20.0,
+      "L1_abs_coef": 6.0,
+      "RFE_rank": 9,
+      "mean_rank": 15.17
+    },
+    "IsAutoPay": {
+      "abs_corr": 20.0,
+      "ANOVA_F": 21.0,
+      "mutual_info": 16.0,
+      "RF_importance": 22.0,
+      "L1_abs_coef": 6.0,
+      "RFE_rank": 7,
+      "mean_rank": 15.33
+    }
+  },
+  "k_curve": {
+    "k": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "auc": [
+      0.9898535309076681,
+      0.9923647789514867,
+      0.9912081866197184,
+      0.9898107394366198,
+      0.9894977503912363,
+      0.9902093114241002,
+      0.9897667253521127,
+      0.9891578638497653,
+      0.9893143583724571,
+      0.9893143583724571,
+      0.9899916862284822,
+      0.9905296361502348,
+      0.9905296361502348,
+      0.9907032472613458,
+      0.9908255086071988,
+      0.9901652973395931,
+      0.9901481807511738,
+      0.9906518974960876,
+      0.9904611697965571,
+      0.9903046752738653,
+      0.990669014084507,
+      0.990669014084507
+    ],
+    "all_features_auc": 0.990669014084507,
+    "l1_selector_auc": 0.9906959115805947
+  },
+  "selected_features": [
+    "MonthlyCharges",
+    "ChargePerTenureMonth",
+    "TenureGroup",
+    "Contract_One year",
+    "NewMonthToMonth"
+  ],
+  "dropped_features": [
+    "Tenure",
+    "TotalCharges",
+    "EstimatedLifetimeValue",
+    "PaymentEfficiency",
+    "BillingGap",
+    "AvgMonthlySpend",
+    "LogTotalCharges",
+    "PaperlessBilling",
+    "PaymentMethod_Bank Transfer",
+    "PaymentMethod_Credit Card",
+    "PaymentMethod_Electronic Check",
+    "Contract_Month-to-month",
+    "Contract_Two year",
+    "SeniorCitizen",
+    "IsNewCustomer",
+    "IsHighCharge",
+    "IsAutoPay",
+    "SeniorMonthToMonth"
+  ],
+  "cv_models": [
+    {
+      "Model": "Logistic regression (L2)",
+      "auc": 0.9908,
+      "ap": 0.9322,
+      "f1": 0.8028,
+      "recall": 0.9704,
+      "precision": 0.6905,
+      "auc_sd": 0.0057
+    },
+    {
+      "Model": "Logistic regression + L1 selector",
+      "auc": 0.9908,
+      "ap": 0.9244,
+      "f1": 0.8141,
+      "recall": 0.9852,
+      "precision": 0.6981,
+      "auc_sd": 0.0065
+    },
+    {
+      "Model": "Random forest",
+      "auc": 0.9932,
+      "ap": 0.9505,
+      "f1": 0.8051,
+      "recall": 0.788,
+      "precision": 0.855,
+      "auc_sd": 0.0074
+    },
+    {
+      "Model": "Gradient boosting",
+      "auc": 0.9838,
+      "ap": 0.9355,
+      "f1": 0.8143,
+      "recall": 0.7972,
+      "precision": 0.8564,
+      "auc_sd": 0.0226
+    },
+    {
+      "Model": "Baseline: raw features only (logistic)",
+      "auc": 0.9808,
+      "ap": 0.8765,
+      "f1": 0.6812,
+      "recall": 0.9472,
+      "precision": 0.5385,
+      "auc_sd": 0.0102
+    }
+  ],
+  "paired": {
+    "mean_diff": 0.010041731872717818,
+    "sd": 0.007715485505795954,
+    "folds_better": 13,
+    "n_folds": 15,
+    "p_value": 0.0002479097093794076
+  },
+  "best_model": "Random forest",
+  "test": {
+    "ROC_AUC": 0.9979570990806946,
+    "Avg_precision": 0.9860139860139859,
+    "F1": 0.7777777777777778,
+    "Precision": 1.0,
+    "Recall": 0.6363636363636364,
+    "Accuracy": 0.96
+  },
+  "test_baseline": {
+    "ROC_AUC": 0.9816138917262514,
+    "Avg_precision": 0.8859070222706587,
+    "F1": 0.7586206896551724,
+    "Precision": 0.6111111111111112,
+    "Recall": 1.0,
+    "Accuracy": 0.93
+  },
+  "confusion": [
+    [
+      89,
+      0
+    ],
+    [
+      4,
+      7
+    ]
+  ],
+  "thresholds": [
+    {
+      "threshold": 0.2,
+      "flagged": 14,
+      "precision": 0.786,
+      "recall": 1.0
+    },
+    {
+      "threshold": 0.3,
+      "flagged": 13,
+      "precision": 0.846,
+      "recall": 1.0
+    },
+    {
+      "threshold": 0.4,
+      "flagged": 10,
+      "precision": 1.0,
+      "recall": 0.909
+    },
+    {
+      "threshold": 0.5,
+      "flagged": 7,
+      "precision": 1.0,
+      "recall": 0.636
+    },
+    {
+      "threshold": 0.6,
+      "flagged": 6,
+      "precision": 1.0,
+      "recall": 0.545
+    },
+    {
+      "threshold": 0.7,
+      "flagged": 6,
+      "precision": 1.0,
+      "recall": 0.545
+    },
+    {
+      "threshold": 0.8,
+      "flagged": 6,
+      "precision": 1.0,
+      "recall": 0.545
+    }
+  ],
+  "threshold_tuned": {
+    "threshold": 0.33,
+    "oof_f2": 0.9234234234234234,
+    "test": {
+      "ROC_AUC": 0.9979570990806946,
+      "Avg_precision": 0.9860139860139859,
+      "F1": 0.9090909090909091,
+      "Precision": 0.9090909090909091,
+      "Recall": 0.9090909090909091,
+      "Accuracy": 0.98
+    },
+    "confusion": [
+      [
+        88,
+        1
+      ],
+      [
+        1,
+        10
+      ]
+    ]
+  },
+  "ablation": {
+    "no_tenure_auc": 0.7247293948878455,
+    "with_tenure_auc": 0.9908026864893063
+  },
+  "e2e_ok": true,
+  "risk_tiers": {
+    "Low": 447,
+    "High": 52,
+    "Medium": 1
+  },
+  "n_features_after_encoding": 23,
+  "feature_columns": [
+    "Tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "EstimatedLifetimeValue",
+    "PaymentEfficiency",
+    "BillingGap",
+    "ChargePerTenureMonth",
+    "AvgMonthlySpend",
+    "LogTotalCharges",
+    "TenureGroup",
+    "PaperlessBilling",
+    "PaymentMethod_Bank Transfer",
+    "PaymentMethod_Credit Card",
+    "PaymentMethod_Electronic Check",
+    "Contract_Month-to-month",
+    "Contract_One year",
+    "Contract_Two year",
+    "SeniorCitizen",
+    "IsNewCustomer",
+    "IsHighCharge",
+    "IsAutoPay",
+    "SeniorMonthToMonth",
+    "NewMonthToMonth"
+  ]
+}

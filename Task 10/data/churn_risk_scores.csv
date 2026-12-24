@@ -1,0 +1,501 @@
+CustomerID,Tenure,MonthlyCharges,Contract,churn_probability,risk_tier
+C00014,8,158,Month-to-month,1.0,High
+C00401,6,198,Month-to-month,0.9967,High
+C00137,10,134,Month-to-month,0.9967,High
+C00470,6,115,Month-to-month,0.9967,High
+C00217,10,152,Month-to-month,0.9933,High
+C00271,8,160,Month-to-month,0.99,High
+C00107,3,59,Month-to-month,0.9867,High
+C00181,4,135,Month-to-month,0.9867,High
+C00424,5,93,Month-to-month,0.9867,High
+C00055,9,157,Month-to-month,0.98,High
+C00012,7,110,Month-to-month,0.9767,High
+C00390,4,105,Month-to-month,0.9767,High
+C00435,8,152,Month-to-month,0.9767,High
+C00338,6,161,Month-to-month,0.9733,High
+C00309,9,149,Month-to-month,0.97,High
+C00174,5,145,Month-to-month,0.97,High
+C00471,2,194,Month-to-month,0.97,High
+C00125,4,177,Month-to-month,0.9667,High
+C00214,7,142,Month-to-month,0.9667,High
+C00428,3,178,Month-to-month,0.9667,High
+C00393,6,63,Month-to-month,0.9633,High
+C00074,2,152,Month-to-month,0.9633,High
+C00397,5,39,Month-to-month,0.9633,High
+C00385,1,188,Month-to-month,0.96,High
+C00348,3,129,Month-to-month,0.9567,High
+C00488,9,72,Month-to-month,0.9567,High
+C00032,10,196,Month-to-month,0.9567,High
+C00132,3,79,Month-to-month,0.9533,High
+C00346,10,89,Month-to-month,0.9433,High
+C00283,2,56,Month-to-month,0.94,High
+C00324,9,55,Month-to-month,0.9233,High
+C00077,4,43,Month-to-month,0.92,High
+C00263,1,39,Month-to-month,0.92,High
+C00353,6,137,One year,0.9167,High
+C00131,2,125,Month-to-month,0.8967,High
+C00130,8,174,Two year,0.8933,High
+C00480,11,160,Two year,0.8833,High
+C00464,10,168,One year,0.8833,High
+C00062,10,195,Two year,0.8633,High
+C00019,7,156,One year,0.8533,High
+C00455,10,34,Month-to-month,0.8467,High
+C00172,10,115,One year,0.8267,High
+C00252,9,138,Two year,0.8133,High
+C00140,2,184,One year,0.8067,High
+C00099,10,143,Two year,0.8033,High
+C00151,5,105,One year,0.7867,High
+C00105,3,115,Two year,0.7833,High
+C00458,1,186,Two year,0.7833,High
+C00362,5,134,One year,0.7767,High
+C00499,1,185,Two year,0.7733,High
+C00147,6,133,One year,0.76,High
+C00069,2,102,Two year,0.7033,High
+C00142,11,115,Two year,0.7,Medium
+C00493,2,114,One year,0.2933,Low
+C00042,7,148,Two year,0.27,Low
+C00414,2,158,Two year,0.23,Low
+C00334,11,185,One year,0.22,Low
+C00446,8,168,Two year,0.2133,Low
+C00178,3,180,One year,0.2,Low
+C00091,3,188,Two year,0.1933,Low
+C00079,8,95,One year,0.19,Low
+C00266,6,115,Two year,0.1867,Low
+C00199,3,63,Two year,0.1267,Low
+C00423,5,172,One year,0.1133,Low
+C00278,3,72,One year,0.1033,Low
+C00066,3,140,One year,0.1033,Low
+C00295,6,59,Two year,0.0967,Low
+C00287,11,60,One year,0.0967,Low
+C00158,1,86,Two year,0.0933,Low
+C00216,8,102,One year,0.0833,Low
+C00368,10,81,One year,0.0733,Low
+C00497,2,49,Two year,0.0633,Low
+C00391,3,79,One year,0.0567,Low
+C00306,11,88,One year,0.05,Low
+C00354,7,54,One year,0.0467,Low
+C00337,9,24,Two year,0.0433,Low
+C00456,1,30,Two year,0.04,Low
+C00001,6,64,One year,0.04,Low
+C00408,5,44,One year,0.0367,Low
+C00340,4,20,Two year,0.0367,Low
+C00104,7,39,One year,0.0333,Low
+C00430,10,21,One year,0.03,Low
+C00233,12,52,Two year,0.03,Low
+C00407,3,75,One year,0.03,Low
+C00182,13,64,Month-to-month,0.0133,Low
+C00128,13,137,One year,0.01,Low
+C00117,14,187,Two year,0.01,Low
+C00134,15,28,Month-to-month,0.0067,Low
+C00097,15,40,Month-to-month,0.0067,Low
+C00293,13,140,One year,0.0067,Low
+C00301,14,176,One year,0.0067,Low
+C00416,48,151,Two year,0.0033,Low
+C00004,53,29,Month-to-month,0.0033,Low
+C00433,14,162,Two year,0.0033,Low
+C00169,13,99,Month-to-month,0.0033,Low
+C00242,16,196,Two year,0.0033,Low
+C00071,69,153,Month-to-month,0.0033,Low
+C00284,13,94,Month-to-month,0.0033,Low
+C00297,15,163,Month-to-month,0.0033,Low
+C00198,37,34,Month-to-month,0.0033,Low
+C00204,15,55,Two year,0.0033,Low
+C00236,13,115,Two year,0.0033,Low
+C00243,28,33,Two year,0.0033,Low
+C00119,56,83,Month-to-month,0.0033,Low
+C00106,21,75,Two year,0.0033,Low
+C00010,14,120,One year,0.0033,Low
+C00500,27,181,Month-to-month,0.0,Low
+C00007,66,99,Two year,0.0,Low
+C00008,61,128,Month-to-month,0.0,Low
+C00009,64,124,Month-to-month,0.0,Low
+C00011,59,57,One year,0.0,Low
+C00013,53,86,Month-to-month,0.0,Low
+C00015,53,58,Month-to-month,0.0,Low
+C00016,65,77,Month-to-month,0.0,Low
+C00017,19,187,Two year,0.0,Low
+C00018,42,101,One year,0.0,Low
+C00070,53,21,One year,0.0,Low
+C00425,52,47,Two year,0.0,Low
+C00426,54,61,Month-to-month,0.0,Low
+C00427,34,191,One year,0.0,Low
+C00429,36,169,One year,0.0,Low
+C00431,70,156,Two year,0.0,Low
+C00432,62,116,One year,0.0,Low
+C00434,67,21,Two year,0.0,Low
+C00059,36,38,One year,0.0,Low
+C00060,26,182,Month-to-month,0.0,Low
+C00061,23,187,Month-to-month,0.0,Low
+C00063,53,128,One year,0.0,Low
+C00064,25,176,One year,0.0,Low
+C00065,65,180,One year,0.0,Low
+C00067,53,61,One year,0.0,Low
+C00068,62,62,Two year,0.0,Low
+C00050,49,121,One year,0.0,Low
+C00051,71,172,Month-to-month,0.0,Low
+C00052,31,154,Two year,0.0,Low
+C00053,53,48,One year,0.0,Low
+C00054,49,68,Month-to-month,0.0,Low
+C00056,47,54,Two year,0.0,Low
+C00057,58,121,One year,0.0,Low
+C00058,59,72,Month-to-month,0.0,Low
+C00041,42,20,Two year,0.0,Low
+C00043,63,89,One year,0.0,Low
+C00044,42,123,Month-to-month,0.0,Low
+C00045,34,93,Two year,0.0,Low
+C00046,32,170,Two year,0.0,Low
+C00047,22,46,Month-to-month,0.0,Low
+C00048,37,162,Month-to-month,0.0,Low
+C00049,56,49,Month-to-month,0.0,Low
+C00154,37,158,Two year,0.0,Low
+C00155,68,40,Month-to-month,0.0,Low
+C00156,26,148,One year,0.0,Low
+C00157,26,78,Two year,0.0,Low
+C00159,47,182,One year,0.0,Low
+C00160,30,154,One year,0.0,Low
+C00161,51,78,Month-to-month,0.0,Low
+C00162,13,90,One year,0.0,Low
+C00144,65,47,One year,0.0,Low
+C00145,21,173,Two year,0.0,Low
+C00146,29,42,One year,0.0,Low
+C00148,34,24,Two year,0.0,Low
+C00149,20,114,One year,0.0,Low
+C00150,42,132,Month-to-month,0.0,Low
+C00152,45,139,Month-to-month,0.0,Low
+C00153,21,156,Two year,0.0,Low
+C00485,50,74,Month-to-month,0.0,Low
+C00486,66,67,Month-to-month,0.0,Low
+C00135,64,101,Month-to-month,0.0,Low
+C00136,52,152,Two year,0.0,Low
+C00138,30,188,Two year,0.0,Low
+C00139,27,67,Month-to-month,0.0,Low
+C00141,46,112,Two year,0.0,Low
+C00143,64,167,Month-to-month,0.0,Low
+C00476,44,24,Two year,0.0,Low
+C00477,14,131,Two year,0.0,Low
+C00478,29,117,Two year,0.0,Low
+C00479,32,59,Month-to-month,0.0,Low
+C00481,69,58,One year,0.0,Low
+C00482,32,199,Month-to-month,0.0,Low
+C00483,13,189,Two year,0.0,Low
+C00484,27,147,Two year,0.0,Low
+C00167,23,110,Two year,0.0,Low
+C00168,42,80,One year,0.0,Low
+C00170,24,84,One year,0.0,Low
+C00171,22,61,Two year,0.0,Low
+C00173,62,160,Month-to-month,0.0,Low
+C00175,20,76,Two year,0.0,Low
+C00176,68,67,Two year,0.0,Low
+C00177,42,50,One year,0.0,Low
+C00121,30,107,One year,0.0,Low
+C00122,15,147,One year,0.0,Low
+C00123,41,114,Two year,0.0,Low
+C00124,27,50,Two year,0.0,Low
+C00126,62,183,Two year,0.0,Low
+C00127,31,62,One year,0.0,Low
+C00129,20,179,Month-to-month,0.0,Low
+C00133,48,92,Two year,0.0,Low
+C00111,41,88,One year,0.0,Low
+C00112,55,87,Two year,0.0,Low
+C00113,15,102,Month-to-month,0.0,Low
+C00114,31,111,Month-to-month,0.0,Low
+C00115,33,160,One year,0.0,Low
+C00116,70,164,One year,0.0,Low
+C00118,35,98,Two year,0.0,Low
+C00120,62,75,One year,0.0,Low
+C00163,64,185,One year,0.0,Low
+C00164,60,171,Month-to-month,0.0,Low
+C00165,69,48,One year,0.0,Low
+C00166,40,105,One year,0.0,Low
+C00103,44,78,One year,0.0,Low
+C00108,18,56,One year,0.0,Low
+C00109,48,152,One year,0.0,Low
+C00110,32,24,Two year,0.0,Low
+C00208,70,171,Month-to-month,0.0,Low
+C00209,46,199,Month-to-month,0.0,Low
+C00210,65,82,Two year,0.0,Low
+C00211,65,113,Month-to-month,0.0,Low
+C00212,51,160,Two year,0.0,Low
+C00213,44,59,Month-to-month,0.0,Low
+C00215,59,29,One year,0.0,Low
+C00218,67,182,Two year,0.0,Low
+C00197,37,152,One year,0.0,Low
+C00200,42,143,One year,0.0,Low
+C00201,50,170,Two year,0.0,Low
+C00202,50,169,One year,0.0,Low
+C00203,29,189,One year,0.0,Low
+C00205,69,40,Month-to-month,0.0,Low
+C00206,69,94,Month-to-month,0.0,Low
+C00207,57,32,One year,0.0,Low
+C00189,31,100,One year,0.0,Low
+C00190,52,185,Two year,0.0,Low
+C00191,46,51,One year,0.0,Low
+C00192,43,31,Month-to-month,0.0,Low
+C00193,65,158,One year,0.0,Low
+C00194,71,138,Month-to-month,0.0,Low
+C00195,27,121,One year,0.0,Low
+C00196,30,133,Month-to-month,0.0,Low
+C00179,68,193,One year,0.0,Low
+C00180,52,39,Two year,0.0,Low
+C00183,56,151,Two year,0.0,Low
+C00184,61,29,One year,0.0,Low
+C00185,47,130,Month-to-month,0.0,Low
+C00186,59,93,Month-to-month,0.0,Low
+C00187,47,199,Two year,0.0,Low
+C00188,49,163,One year,0.0,Low
+C00247,43,130,One year,0.0,Low
+C00248,60,48,One year,0.0,Low
+C00249,48,79,One year,0.0,Low
+C00250,58,90,Two year,0.0,Low
+C00251,24,48,Month-to-month,0.0,Low
+C00253,55,71,Two year,0.0,Low
+C00254,26,182,Month-to-month,0.0,Low
+C00255,31,88,Two year,0.0,Low
+C00237,61,51,One year,0.0,Low
+C00238,33,151,Month-to-month,0.0,Low
+C00239,21,138,Two year,0.0,Low
+C00240,56,108,Two year,0.0,Low
+C00241,69,121,One year,0.0,Low
+C00244,53,123,One year,0.0,Low
+C00245,23,104,Two year,0.0,Low
+C00246,15,60,Month-to-month,0.0,Low
+C00227,57,123,Month-to-month,0.0,Low
+C00228,53,183,Two year,0.0,Low
+C00229,24,32,One year,0.0,Low
+C00230,32,149,Two year,0.0,Low
+C00231,33,99,One year,0.0,Low
+C00232,20,151,One year,0.0,Low
+C00234,61,24,One year,0.0,Low
+C00235,65,94,One year,0.0,Low
+C00219,45,177,One year,0.0,Low
+C00220,33,198,Two year,0.0,Low
+C00221,57,118,Two year,0.0,Low
+C00222,67,37,Month-to-month,0.0,Low
+C00223,31,70,Month-to-month,0.0,Low
+C00224,19,43,One year,0.0,Low
+C00225,40,156,One year,0.0,Low
+C00226,24,142,One year,0.0,Low
+C00286,48,80,Month-to-month,0.0,Low
+C00288,42,83,One year,0.0,Low
+C00289,22,58,One year,0.0,Low
+C00290,57,123,One year,0.0,Low
+C00291,63,177,One year,0.0,Low
+C00292,65,59,Two year,0.0,Low
+C00294,70,128,Month-to-month,0.0,Low
+C00072,68,153,One year,0.0,Low
+C00275,66,196,Month-to-month,0.0,Low
+C00276,49,94,One year,0.0,Low
+C00277,58,174,Two year,0.0,Low
+C00279,66,128,One year,0.0,Low
+C00280,57,43,Two year,0.0,Low
+C00281,17,25,Two year,0.0,Low
+C00282,18,158,Two year,0.0,Low
+C00285,26,171,Two year,0.0,Low
+C00265,34,172,Two year,0.0,Low
+C00267,29,92,Month-to-month,0.0,Low
+C00268,69,177,Two year,0.0,Low
+C00269,19,63,Two year,0.0,Low
+C00270,43,81,Two year,0.0,Low
+C00272,43,85,One year,0.0,Low
+C00273,29,64,One year,0.0,Low
+C00274,67,142,Month-to-month,0.0,Low
+C00256,29,178,Two year,0.0,Low
+C00257,65,30,Month-to-month,0.0,Low
+C00258,50,120,Two year,0.0,Low
+C00259,54,191,Two year,0.0,Low
+C00260,31,85,One year,0.0,Low
+C00261,49,41,Two year,0.0,Low
+C00262,44,176,Two year,0.0,Low
+C00264,71,156,One year,0.0,Low
+C00296,66,44,One year,0.0,Low
+C00298,66,136,Month-to-month,0.0,Low
+C00299,47,193,Two year,0.0,Low
+C00300,26,93,One year,0.0,Low
+C00302,65,84,Month-to-month,0.0,Low
+C00303,58,128,Month-to-month,0.0,Low
+C00304,21,179,One year,0.0,Low
+C00305,61,61,Month-to-month,0.0,Low
+C00093,18,29,Month-to-month,0.0,Low
+C00094,55,193,Two year,0.0,Low
+C00095,21,140,One year,0.0,Low
+C00096,20,150,Month-to-month,0.0,Low
+C00098,42,172,Month-to-month,0.0,Low
+C00100,39,84,One year,0.0,Low
+C00101,66,170,Month-to-month,0.0,Low
+C00102,50,130,One year,0.0,Low
+C00084,50,141,Month-to-month,0.0,Low
+C00085,51,136,Two year,0.0,Low
+C00086,63,29,Two year,0.0,Low
+C00087,43,103,One year,0.0,Low
+C00088,40,108,One year,0.0,Low
+C00089,41,177,One year,0.0,Low
+C00090,21,126,One year,0.0,Low
+C00092,42,122,Two year,0.0,Low
+C00073,13,125,Two year,0.0,Low
+C00075,70,77,Two year,0.0,Low
+C00076,35,170,One year,0.0,Low
+C00078,41,109,Two year,0.0,Low
+C00080,47,138,Two year,0.0,Low
+C00081,35,139,Two year,0.0,Low
+C00082,30,162,One year,0.0,Low
+C00083,27,142,Two year,0.0,Low
+C00333,31,40,One year,0.0,Low
+C00335,43,70,Month-to-month,0.0,Low
+C00336,18,188,Month-to-month,0.0,Low
+C00339,28,95,One year,0.0,Low
+C00341,68,46,Month-to-month,0.0,Low
+C00342,58,142,One year,0.0,Low
+C00343,67,67,Month-to-month,0.0,Low
+C00344,32,80,Two year,0.0,Low
+C00325,57,80,One year,0.0,Low
+C00326,45,125,One year,0.0,Low
+C00327,51,98,Two year,0.0,Low
+C00328,57,115,Month-to-month,0.0,Low
+C00329,29,90,One year,0.0,Low
+C00330,50,151,One year,0.0,Low
+C00331,25,180,Two year,0.0,Low
+C00332,55,84,Month-to-month,0.0,Low
+C00316,39,166,One year,0.0,Low
+C00317,61,99,Month-to-month,0.0,Low
+C00318,38,63,Month-to-month,0.0,Low
+C00319,34,90,Month-to-month,0.0,Low
+C00320,43,63,Two year,0.0,Low
+C00321,25,156,One year,0.0,Low
+C00322,52,60,Two year,0.0,Low
+C00323,18,147,Month-to-month,0.0,Low
+C00307,20,107,Two year,0.0,Low
+C00308,55,169,Two year,0.0,Low
+C00310,41,98,One year,0.0,Low
+C00311,58,72,Month-to-month,0.0,Low
+C00312,61,177,Month-to-month,0.0,Low
+C00313,32,100,One year,0.0,Low
+C00314,46,192,Month-to-month,0.0,Low
+C00315,28,185,One year,0.0,Low
+C00375,29,20,One year,0.0,Low
+C00376,33,196,One year,0.0,Low
+C00377,36,192,One year,0.0,Low
+C00378,31,181,Two year,0.0,Low
+C00379,41,76,Two year,0.0,Low
+C00380,21,180,One year,0.0,Low
+C00381,68,67,Two year,0.0,Low
+C00382,67,64,One year,0.0,Low
+C00366,17,124,Month-to-month,0.0,Low
+C00367,33,101,Two year,0.0,Low
+C00369,37,58,Month-to-month,0.0,Low
+C00370,32,148,Two year,0.0,Low
+C00371,20,49,One year,0.0,Low
+C00372,14,27,Two year,0.0,Low
+C00373,57,126,Month-to-month,0.0,Low
+C00374,40,130,One year,0.0,Low
+C00357,47,46,One year,0.0,Low
+C00358,66,184,Month-to-month,0.0,Low
+C00359,46,119,Month-to-month,0.0,Low
+C00360,49,168,Two year,0.0,Low
+C00361,45,118,Two year,0.0,Low
+C00363,30,138,One year,0.0,Low
+C00364,48,53,Two year,0.0,Low
+C00365,17,24,One year,0.0,Low
+C00345,65,29,One year,0.0,Low
+C00347,65,178,One year,0.0,Low
+C00349,32,138,One year,0.0,Low
+C00350,54,181,Month-to-month,0.0,Low
+C00351,57,187,One year,0.0,Low
+C00352,34,38,Month-to-month,0.0,Low
+C00355,39,170,Month-to-month,0.0,Low
+C00356,44,68,Two year,0.0,Low
+C00417,51,83,Two year,0.0,Low
+C00418,59,183,One year,0.0,Low
+C00419,35,113,Month-to-month,0.0,Low
+C00420,18,53,Month-to-month,0.0,Low
+C00421,39,146,One year,0.0,Low
+C00422,14,158,One year,0.0,Low
+C00039,50,84,Month-to-month,0.0,Low
+C00040,26,151,Two year,0.0,Low
+C00405,25,184,Month-to-month,0.0,Low
+C00406,45,104,Month-to-month,0.0,Low
+C00409,48,46,Month-to-month,0.0,Low
+C00410,48,149,Month-to-month,0.0,Low
+C00411,23,134,One year,0.0,Low
+C00412,48,95,One year,0.0,Low
+C00413,64,131,Two year,0.0,Low
+C00415,48,87,One year,0.0,Low
+C00395,61,116,One year,0.0,Low
+C00396,57,134,Month-to-month,0.0,Low
+C00398,59,95,Two year,0.0,Low
+C00399,62,159,One year,0.0,Low
+C00400,53,27,Two year,0.0,Low
+C00402,45,199,Month-to-month,0.0,Low
+C00403,69,115,One year,0.0,Low
+C00404,20,37,Month-to-month,0.0,Low
+C00383,24,185,Two year,0.0,Low
+C00384,47,187,One year,0.0,Low
+C00386,25,90,Month-to-month,0.0,Low
+C00387,70,168,One year,0.0,Low
+C00388,42,156,Two year,0.0,Low
+C00389,42,126,Month-to-month,0.0,Low
+C00392,56,147,Month-to-month,0.0,Low
+C00394,22,65,Month-to-month,0.0,Low
+C00005,16,185,One year,0.0,Low
+C00494,68,128,Month-to-month,0.0,Low
+C00495,22,164,One year,0.0,Low
+C00496,50,128,Month-to-month,0.0,Low
+C00003,27,31,Two year,0.0,Low
+C00498,46,198,Month-to-month,0.0,Low
+C00002,21,113,Month-to-month,0.0,Low
+C00020,26,105,Month-to-month,0.0,Low
+C00453,36,67,Month-to-month,0.0,Low
+C00454,68,24,One year,0.0,Low
+C00487,57,165,Month-to-month,0.0,Low
+C00006,55,44,Two year,0.0,Low
+C00489,66,156,Month-to-month,0.0,Low
+C00490,56,52,One year,0.0,Low
+C00491,44,30,One year,0.0,Low
+C00492,54,123,Month-to-month,0.0,Low
+C00444,59,126,One year,0.0,Low
+C00445,58,150,One year,0.0,Low
+C00447,13,190,Month-to-month,0.0,Low
+C00448,50,190,Month-to-month,0.0,Low
+C00449,59,165,One year,0.0,Low
+C00450,15,113,Two year,0.0,Low
+C00451,64,57,One year,0.0,Low
+C00452,19,192,One year,0.0,Low
+C00436,29,151,Month-to-month,0.0,Low
+C00437,30,100,Month-to-month,0.0,Low
+C00438,68,93,Month-to-month,0.0,Low
+C00439,46,76,One year,0.0,Low
+C00440,60,47,Month-to-month,0.0,Low
+C00441,61,26,One year,0.0,Low
+C00442,52,70,Two year,0.0,Low
+C00443,29,85,Two year,0.0,Low
+C00466,38,59,One year,0.0,Low
+C00467,46,37,Two year,0.0,Low
+C00468,23,23,One year,0.0,Low
+C00469,53,146,One year,0.0,Low
+C00472,52,55,Month-to-month,0.0,Low
+C00473,45,187,One year,0.0,Low
+C00474,13,106,Two year,0.0,Low
+C00475,19,82,Month-to-month,0.0,Low
+C00038,62,166,Two year,0.0,Low
+C00457,31,160,One year,0.0,Low
+C00459,53,102,Month-to-month,0.0,Low
+C00460,28,187,One year,0.0,Low
+C00461,49,80,Month-to-month,0.0,Low
+C00462,40,158,One year,0.0,Low
+C00463,56,143,One year,0.0,Low
+C00465,63,125,Month-to-month,0.0,Low
+C00029,36,175,One year,0.0,Low
+C00030,34,190,One year,0.0,Low
+C00031,28,101,One year,0.0,Low
+C00033,43,182,One year,0.0,Low
+C00034,32,195,One year,0.0,Low
+C00035,60,44,One year,0.0,Low
+C00036,50,116,Month-to-month,0.0,Low
+C00037,37,42,Month-to-month,0.0,Low
+C00021,38,137,Month-to-month,0.0,Low
+C00022,25,120,Two year,0.0,Low
+C00023,60,40,One year,0.0,Low
+C00024,30,100,Two year,0.0,Low
+C00025,25,193,Month-to-month,0.0,Low
+C00026,47,181,One year,0.0,Low
+C00027,60,101,Month-to-month,0.0,Low
+C00028,20,56,One year,0.0,Low
