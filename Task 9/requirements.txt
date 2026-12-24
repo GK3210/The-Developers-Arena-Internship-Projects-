@@ -1,0 +1,12 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+jupyter
+nbconvert
+nbformat
+ipykernel
+# Only needed to rebuild the PDF/markdown report (src/build_report.py)
+reportlab>=4.0
+pillow>=10.0

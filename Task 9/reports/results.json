@@ -1,0 +1,252 @@
+{
+  "n_rows": 300,
+  "n_cols": 8,
+  "missing": 0,
+  "duplicates": 0,
+  "price_mean": 24883658.333333332,
+  "price_median": 22365000.0,
+  "price_min": 3695000.0,
+  "price_max": 58700000.0,
+  "loc_counts": {
+    "Suburb": 105,
+    "Rural": 98,
+    "City Center": 97
+  },
+  "type_counts": {
+    "House": 107,
+    "Villa": 102,
+    "Apartment": 91
+  },
+  "corr_price": {
+    "Area": 0.796,
+    "Bedrooms": 0.202,
+    "Bathrooms": -0.03,
+    "Age": -0.131
+  },
+  "ppsf": {
+    "City Center": 12526.0,
+    "Rural": 6442.0,
+    "Suburb": 9681.0
+  },
+  "features": [
+    "Area",
+    "Bedrooms",
+    "Bathrooms",
+    "Age",
+    "Location_Rural",
+    "Location_Suburb",
+    "Property_Type_House",
+    "Property_Type_Villa"
+  ],
+  "n_train": 240,
+  "n_test": 60,
+  "simple_b0": 3162013.155608624,
+  "simple_b1": 7889.31495636646,
+  "simple_r2": 0.5986323407470491,
+  "simple_mae": 6008382.406257716,
+  "scratch_ne_r2": 0.9406371185116491,
+  "scratch_gd_r2": 0.940637118511223,
+  "gd_final_loss": 0.042070736744192996,
+  "scratch_vs_sklearn_maxdiff": 2.1959422156214714e-05,
+  "lr_coef": {
+    "Area": 7558.95649167638,
+    "Bedrooms": 1585708.7444747158,
+    "Bathrooms": 454594.0378991751,
+    "Age": -82443.6798574727,
+    "Location_Rural": -16728131.05198928,
+    "Location_Suburb": -8633012.007442925,
+    "Property_Type_House": -607903.6682394426,
+    "Property_Type_Villa": 63724.97255953726
+  },
+  "lr_intercept": 9180515.514387628,
+  "baseline": {
+    "MAE": 2188736.343703811,
+    "MSE": 8454330868276.6,
+    "RMSE": 2907633.207314258,
+    "R2": 0.9406371185112241,
+    "MAPE_%": 13.155133492644513
+  },
+  "tree_params": {
+    "max_depth": null,
+    "min_samples_leaf": 1
+  },
+  "models": [
+    {
+      "Model": "Linear Regression",
+      "MAE": 2188736.343703811,
+      "MSE": 8454330868276.6,
+      "RMSE": 2907633.207314258,
+      "R2": 0.9406371185112241,
+      "MAPE_%": 13.155133492644513,
+      "CV_R2_mean": 0.9528885659248976,
+      "CV_R2_std": 0.007677545987612882
+    },
+    {
+      "Model": "Polynomial (degree 2)",
+      "MAE": 1.893689235051473e-08,
+      "MSE": 5.522203065192836e-16,
+      "RMSE": 2.349936821532195e-08,
+      "R2": 1.0,
+      "MAPE_%": 1.0365363793832372e-13,
+      "CV_R2_mean": 1.0,
+      "CV_R2_std": 0.0
+    },
+    {
+      "Model": "Decision Tree (tuned)",
+      "MAE": 2280000.0,
+      "MSE": 9164761041666.666,
+      "RMSE": 3027335.6341289063,
+      "R2": 0.935648766050682,
+      "MAPE_%": 11.87894466048717,
+      "CV_R2_mean": 0.9415893111976115,
+      "CV_R2_std": 0.006062332876547223
+    },
+    {
+      "Model": "Random Forest",
+      "MAE": 1479948.1944444445,
+      "MSE": 4141659664369.213,
+      "RMSE": 2035106.7943400939,
+      "R2": 0.9709189460817836,
+      "MAPE_%": 6.381442408281826,
+      "CV_R2_mean": 0.9688043905244428,
+      "CV_R2_std": 0.004278043884461586
+    },
+    {
+      "Model": "Gradient Boosting",
+      "MAE": 1374521.966955393,
+      "MSE": 4383629337458.5566,
+      "RMSE": 2093711.8563590732,
+      "R2": 0.9692199332029077,
+      "MAPE_%": 6.028905588083444,
+      "CV_R2_mean": 0.9831968691145162,
+      "CV_R2_std": 0.00634347813319872
+    }
+  ],
+  "degrees": [
+    {
+      "degree": 1,
+      "n_features": 8,
+      "CV_R2": 0.9528885659248978,
+      "test_R2": 0.9406371185112229,
+      "test_MAE": 2188736.3437038097
+    },
+    {
+      "degree": 2,
+      "n_features": 44,
+      "CV_R2": 1.0,
+      "test_R2": 1.0,
+      "test_MAE": 1.893689235051473e-08
+    },
+    {
+      "degree": 3,
+      "n_features": 164,
+      "CV_R2": 1.0,
+      "test_R2": 1.0,
+      "test_MAE": 1.893689235051473e-08
+    },
+    {
+      "degree": 4,
+      "n_features": 494,
+      "CV_R2": 0.9994775731379631,
+      "test_R2": 0.9998580384854459,
+      "test_MAE": 78751.72191682598
+    }
+  ],
+  "best_by_cv": "Polynomial (degree 2)",
+  "final": {
+    "MAE": 1.893689235051473e-08,
+    "MSE": 5.522203065192836e-16,
+    "RMSE": 2.349936821532195e-08,
+    "R2": 1.0,
+    "MAPE_%": 1.0365363793832372e-13
+  },
+  "importance": [
+    {
+      "feature": "Area",
+      "impurity_importance": 0.6923651491178632,
+      "permutation_importance": 1.4246534782705376,
+      "perm_std": 0.24693349228169145
+    },
+    {
+      "feature": "Location_Rural",
+      "impurity_importance": 0.20160871092213367,
+      "permutation_importance": 0.7836936559029614,
+      "perm_std": 0.125655477876068
+    },
+    {
+      "feature": "Location_Suburb",
+      "impurity_importance": 0.07376379930194454,
+      "permutation_importance": 0.14433933742783583,
+      "perm_std": 0.025527015956790616
+    },
+    {
+      "feature": "Bedrooms",
+      "impurity_importance": 0.01986368281200162,
+      "permutation_importance": 0.04825993651935394,
+      "perm_std": 0.007628108210658404
+    },
+    {
+      "feature": "Age",
+      "impurity_importance": 0.008486103076686673,
+      "permutation_importance": 0.006706526426301792,
+      "perm_std": 0.0018123483583317702
+    },
+    {
+      "feature": "Bathrooms",
+      "impurity_importance": 0.00206596504296891,
+      "permutation_importance": 0.00042422813605884623,
+      "perm_std": 0.0005882110903179006
+    },
+    {
+      "feature": "Property_Type_Villa",
+      "impurity_importance": 0.0010692222662015457,
+      "permutation_importance": 0.00015198029145549647,
+      "perm_std": 0.00034445002627085886
+    },
+    {
+      "feature": "Property_Type_House",
+      "impurity_importance": 0.0007773674601999273,
+      "permutation_importance": 0.00015054194116447632,
+      "perm_std": 0.00021214190695885817
+    }
+  ],
+  "byloc": [
+    {
+      "Location": "Rural",
+      "n": 98,
+      "per_sqft": 4999.999999999987,
+      "per_bedroom": 1000000.0000000005,
+      "per_bathroom": 499999.9999999999,
+      "per_year_age": -49999.99999999998,
+      "intercept": 3.166496753692627e-08,
+      "R2": 1.0
+    },
+    {
+      "Location": "Suburb",
+      "n": 105,
+      "per_sqft": 7500.000000000193,
+      "per_bedroom": 1499999.9999999988,
+      "per_bathroom": 749999.9999999997,
+      "per_year_age": -75000.00000000015,
+      "intercept": -5.252659320831299e-07,
+      "R2": 1.0
+    },
+    {
+      "Location": "City Center",
+      "n": 97,
+      "per_sqft": 10000.000000000224,
+      "per_bedroom": 1999999.9999999995,
+      "per_bathroom": 1000000.0000000005,
+      "per_year_age": -99999.99999999996,
+      "intercept": -6.221234798431396e-07,
+      "R2": 1.0
+    }
+  ],
+  "multiplier": {
+    "Rural": 1.0,
+    "Suburb": 1.5000000000000424,
+    "City Center": 2.0000000000000497
+  },
+  "formula_maxdiff": 0.0,
+  "example_pred": 21750000.0
+}
