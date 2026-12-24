@@ -1,0 +1,70 @@
+{
+  "model_name": "Customer churn risk scorer",
+  "version": "1.0.0",
+  "trained_at": "2026-12-22",
+  "algorithm": "Logistic regression",
+  "calibration": "Uncalibrated",
+  "best_params": {
+    "C": 0.05876055877407071
+  },
+  "training_rows": 500,
+  "churners": 53,
+  "input_features": [
+    "Tenure",
+    "MonthlyCharges",
+    "Contract",
+    "PaymentMethod",
+    "PaperlessBilling",
+    "SeniorCitizen"
+  ],
+  "engineered_features": [
+    "Tenure",
+    "MonthlyCharges",
+    "SeniorCitizen",
+    "PaperlessBilling",
+    "Contract_Month-to-month",
+    "Contract_One year",
+    "Contract_Two year",
+    "PaymentMethod_Bank Transfer",
+    "PaymentMethod_Credit Card",
+    "PaymentMethod_Electronic Check",
+    "TenureGroup",
+    "IsNewCustomer",
+    "LogChargePerTenureMonth",
+    "IsAutoPay",
+    "NewMonthToMonth"
+  ],
+  "test_metrics_train_only_fit": {
+    "roc_auc": 0.9939,
+    "pr_auc": 0.9517,
+    "brier": 0.0289,
+    "log_loss": 0.0958,
+    "threshold": 0.2778,
+    "accuracy": 0.97,
+    "precision": 0.9,
+    "recall": 0.8182,
+    "f1": 0.8571,
+    "TN": 88,
+    "FP": 1,
+    "FN": 2,
+    "TP": 9
+  },
+  "test_confidence_intervals": {
+    "roc_auc": [
+      0.9796069218289972,
+      1.0
+    ],
+    "pr_auc": [
+      0.8492063492063491,
+      1.0
+    ]
+  },
+  "cv_pr_auc_tuned": 0.9577,
+  "intended_use": "Rank customers by churn risk and decide who receives a retention offer.",
+  "not_for": "Automated decisions without human review; populations different from the training data; regulated credit or employment decisions.",
+  "known_limitations": [
+    "Trained on 500 customers with only 53 churners; estimates are uncertain.",
+    "Every churner in the training data has tenure of 11 months or less; the model has not seen churn among long-tenure customers.",
+    "Data appears synthetic; re-validate on real data before relying on it."
+  ]
+}

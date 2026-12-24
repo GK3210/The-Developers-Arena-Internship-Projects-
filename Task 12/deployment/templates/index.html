@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Churn Risk Scorer</title>
+<style>
+:root{--navy:#1F3A5F;--teal:#2A9D8F;--red:#E4572E;--amber:#F4A261;--bg:#F6F8FB;--card:#fff;--ink:#22303F;--mute:#667085;--line:#E1E6EE}
+*{box-sizing:border-box}body{margin:0;font-family:Segoe UI,Calibri,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+header{background:var(--navy);color:#fff;padding:22px 20px}header h1{margin:0;font-size:1.5rem}header p{margin:4px 0 0;color:#CADCFC;font-size:.95rem}
+main{max-width:1080px;margin:0 auto;padding:20px;display:grid;grid-template-columns:minmax(300px,380px) 1fr;gap:20px}
+@media(max-width:820px){main{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}.card h2{margin:0 0 12px;font-size:1.05rem;color:var(--navy)}
+label{display:block;font-size:.85rem;color:var(--mute);margin:10px 0 3px}input,select{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:6px;font-size:.95rem;background:#fff}
+button{cursor:pointer;border:0;border-radius:6px;padding:9px 14px;font-size:.95rem}.primary{background:var(--teal);color:#fff;width:100%;margin-top:14px;font-weight:600}.ghost{background:#EEF2F7;color:var(--navy);margin:8px 6px 0 0;font-size:.85rem}
+.gauge{height:16px;background:#EEF2F7;border-radius:8px;overflow:hidden;margin:8px 0}.gauge>div{height:100%;width:0;background:var(--teal);transition:width .4s}
+.big{font-size:2.4rem;font-weight:700;line-height:1}.pill{display:inline-block;padding:3px 12px;border-radius:12px;color:#fff;font-weight:600;font-size:.85rem;margin-left:8px;vertical-align:middle}
+.High{background:var(--red)}.Medium{background:var(--amber)}.Low{background:var(--teal)}
+ul{margin:6px 0 0 18px;padding:0}li{margin:3px 0}.up{color:var(--red);font-weight:600}.down{color:var(--teal);font-weight:600}
+.err{background:#FDECEA;border:1px solid #F5C2BC;color:#8A2A1B;padding:10px;border-radius:6px;margin-top:10px;display:none}
+table{border-collapse:collapse;width:100%;font-size:.85rem;margin-top:10px}th,td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:left}th{color:var(--mute)}
+.small{font-size:.8rem;color:var(--mute)}.muted{color:var(--mute)}
+</style></head><body>
+<header><h1>Customer Churn Risk Scorer</h1><p>Model v{{ info.version }} ({{ info.algorithm }}, trained {{ info.trained_at }}) &middot; decision threshold {{ '%.0f' % (info.decision_threshold*100) }}%</p></header>
+<main>
+<section class="card"><h2>Customer details</h2>
+<div><button class="ghost" type="button" onclick="fill('new_month_to_month')">Example: new, month-to-month</button><button class="ghost" type="button" onclick="fill('established_two_year')">Example: established, two-year</button></div>
+<form id="f" onsubmit="return score(event)">
+<label for="Tenure">Tenure (months)</label><input id="Tenure" type="number" min="0" max="120" step="1" required value="4">
+<label for="MonthlyCharges">Monthly charge</label><input id="MonthlyCharges" type="number" min="0" max="1000" step="1" required value="120">
+<label for="Contract">Contract</label><select id="Contract">{% for c in categories.Contract %}<option>{{ c }}</option>{% endfor %}</select>
+<label for="PaymentMethod">Payment method</label><select id="PaymentMethod">{% for c in categories.PaymentMethod %}<option>{{ c }}</option>{% endfor %}</select>
+<label for="PaperlessBilling">Paperless billing</label><select id="PaperlessBilling">{% for c in categories.PaperlessBilling %}<option>{{ c }}</option>{% endfor %}</select>
+<label for="SeniorCitizen">Senior citizen</label><select id="SeniorCitizen"><option value="0">No</option><option value="1">Yes</option></select>
+<button class="primary" type="submit">Score customer</button></form><div class="err" id="err"></div></section>
+<div>
+<section class="card" id="result" aria-live="polite"><h2>Result</h2><p class="muted">Enter customer details and press <b>Score customer</b>.</p></section>
+<section class="card" style="margin-top:20px"><h2>Batch scoring (CSV)</h2>
+<p class="small">Upload a CSV with columns <code>Tenure, MonthlyCharges, Contract, PaymentMethod, PaperlessBilling, SeniorCitizen</code> (optional <code>CustomerID</code>, up to 1,000 rows). Get a ranked retention call list.</p>
+<input type="file" id="csv" accept=".csv"> <button class="ghost" type="button" onclick="batch()">Score file</button> <button class="ghost" type="button" id="dl" style="display:none" onclick="download()">Download results CSV</button>
+<div class="err" id="err2"></div><div id="batch"></div></section>
+<p class="small">Decision support only: scores rank customers by risk to help prioritise retention outreach; they are not a substitute for human judgement. Trained on {{ info.training_rows }} customers ({{ info.churners }} churners); see the model card for limitations.</p>
+</div></main>
+<script>
+const EX={{ examples|tojson }}; const F=["Tenure","MonthlyCharges","Contract","PaymentMethod","PaperlessBilling","SeniorCitizen"]; let last=[];
+function fill(k){F.forEach(f=>document.getElementById(f).value=EX[k][f]);}
+function body(){const o={};F.forEach(f=>{const v=document.getElementById(f).value;o[f]=["Tenure","MonthlyCharges","SeniorCitizen"].includes(f)?Number(v):v});return o}
+function show(id,msg){const e=document.getElementById(id);e.style.display=msg?"block":"none";e.textContent=msg||""}
+async function score(ev){ev.preventDefault();show("err","");
+ try{const r=await fetch("/api/predict",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body())});const d=await r.json();
+ if(!r.ok){show("err",(d.details||[d.error]).join("; "));return false}
+ const pct=(d.churn_probability*100).toFixed(1);const col=d.risk_tier==="High"?"#E4572E":d.risk_tier==="Medium"?"#F4A261":"#2A9D8F";
+ document.getElementById("result").innerHTML=`<h2>Result</h2><div><span class="big">${pct}%</span><span class="pill ${d.risk_tier}">${d.risk_tier} risk</span></div>
+ <div class="gauge"><div style="width:${Math.min(100,pct)}%;background:${col}"></div></div>
+ <p><b>${d.contact?"Contact this customer.":"No incentive recommended."}</b> Expected net benefit if contacted: <b>${d.expected_net_benefit_if_contacted.toLocaleString()}</b> <span class="small">(under the stated assumptions)</span></p>
+ <h3 style="margin:12px 0 0;font-size:.95rem">Why this score</h3><ul>${d.top_risk_drivers.map(x=>`<li>${x.feature}: ${x.value} <span class="${x.effect_points>0?"up":"down"}">${x.effect_points>0?"+":""}${x.effect_points} pts</span> <span class="small">(${x.direction})</span></li>`).join("")}</ul>
+ <h3 style="margin:12px 0 0;font-size:.95rem">Recommended actions</h3><ul>${d.recommended_actions.map(a=>`<li>${a}</li>`).join("")}</ul>`}
+ catch(e){show("err","Could not reach the service: "+e)}return false}
+async function batch(){show("err2","");const f=document.getElementById("csv").files[0];if(!f){show("err2","Choose a CSV file first.");return}
+ const fd=new FormData();fd.append("file",f);const r=await fetch("/api/score_csv",{method:"POST",body:fd});const d=await r.json();
+ if(!r.ok){show("err2",(d.details||[d.error]).join("; "));return}
+ last=d.results.slice().sort((a,b)=>b.churn_probability-a.churn_probability);
+ document.getElementById("batch").innerHTML=`<p><b>${d.count}</b> customers scored, <b>${d.contact_count}</b> flagged for contact.</p><table><tr><th>#</th><th>Customer</th><th>Probability</th><th>Tier</th><th>Contact</th></tr>`+
+ last.slice(0,15).map((x,i)=>`<tr><td>${i+1}</td><td>${x.customer_id||"row"}</td><td>${(x.churn_probability*100).toFixed(1)}%</td><td>${x.risk_tier}</td><td>${x.contact?"yes":"no"}</td></tr>`).join("")+`</table>${last.length>15?'<p class="small">Top 15 shown; download for all rows.</p>':""}`;
+ document.getElementById("dl").style.display="inline-block"}
+function download(){const h="customer_id,churn_probability,risk_tier,contact,expected_net_benefit_if_contacted";const rows=last.map(x=>[x.customer_id||"",x.churn_probability,x.risk_tier,x.contact,x.expected_net_benefit_if_contacted].join(","));
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([[h,...rows].join("\n")],{type:"text/csv"}));a.download="churn_scores.csv";a.click()}
+</script></body></html>
